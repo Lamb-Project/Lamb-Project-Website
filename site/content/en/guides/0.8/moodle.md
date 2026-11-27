@@ -34,7 +34,7 @@ The steps below set up the LAMB activity tool once for the whole Moodle site. Te
 4. Set **Tool configuration usage** to **Show in activity chooser and as a preconfigured tool** so teachers can find it in their course.
 5. Choose a **Default launch container**. The demonstration uses **Existing window**. Test the container you choose with a teacher and a student account before courses use it.
 6. Under **Privacy**:
-   - **Share launcher's email with tool: Always.** On a teacher's first launch, LAMB finds the teacher's LAMB account by this email. Without it, a teacher whose LAMB account uses an ordinary email and password sees a page asking them to contact the administrator.
+   - **Share launcher's email with tool: Always.** On a teacher's first launch, LAMB finds the teacher's LAMB account by this email. Without it, a teacher whose LAMB account uses an ordinary email and password sees a page asking them to contact the administrator. **In LAMB 0.9** LAMB no longer finds the teacher by this email, and LLM access still uses it for each teacher's allowance: keep the setting.
    - **Share launcher's name with tool: Always.** LAMB uses it as the display name.
    - **Accept grades from the tool.** Needed only for File Evaluation, which sends grades back to Moodle when the teacher syncs them. Choose **Always**, or **As specified in Deep Linking definition or Delegate to teacher** to let each teacher decide in the activity. Moodle sends the grade return details only when this is on.
 7. Leave the **Services** section as it is and **Save changes**.
@@ -62,6 +62,8 @@ The steps below set up the LAMB activity tool once for the whole Moodle site. Te
 7. Test as a student with a demonstration account. Before a teacher completes setup, a student sees a waiting page. After setup, the student opens the activity with the assistants the teacher selected. For File Evaluation, grades do not reach Moodle on their own: after reviewing them, choose **Sync Grades to Moodle** in the instructor view, then check that the grade arrives in the Moodle gradebook.
 
 A teacher must already have a LAMB account to set up an activity. LAMB finds it by the email Moodle sends, or by the account created when the teacher first used Creator access from Moodle.
+
+**In LAMB 0.9** a password account is not matched by the email. A teacher gets the account in one of two ways: by opening the organization's Creator link from Moodle once (the third entry path in the table above), or by entering a creator code on the first launch of an activity. A teacher who has such accounts in several organizations chooses among them on the setup page. See [Give teachers their account with a creator code](/en/guides/0.9/creator-codes/).
 
 ### The other two paths in brief
 

@@ -14,7 +14,7 @@ Screenshots come from an automated run on LAMB 0.8 on 16 October 2026, with a sy
 
 The system administrator has deployed the gateway that ships with LAMB 0.8 as an optional add-on, and has connected your organization to it. The admin screens call the gateway **Proxy**. On the **LLM access** tab, the **Proxy** line says **connected, reachable** and **Models the proxy serves** lists its models. If it says "not connected", ask your system administrator.
 
-Teachers need a LAMB account in the organization before they can set up a LAMB activity in a course: they open the organization's LAMB Creator link from the LMS once. [Choose your LMS entry path](/en/guides/0.8/lti/) explains the links.
+Teachers need a LAMB account in the organization before they can set up a LAMB activity in a course: they open the organization's LAMB Creator link from the LMS once. In LAMB 0.9, a [creator code](/en/guides/0.9/creator-codes/) entered on the first launch of an activity gives the same account. [Choose your LMS entry path](/en/guides/0.8/lti/) explains the links.
 
 ## Organization admin: set the rules
 

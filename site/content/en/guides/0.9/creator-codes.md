@@ -12,7 +12,7 @@ The screenshots are real captures of the 0.9 release candidate with invented org
 ## Before you start {#before-you-start}
 
 - Your institution runs **LAMB 0.9** and its LMS has the LAMB activity tool. [Connect LAMB and Moodle](/en/guides/0.8/moodle/) shows the setup with LTI 1.1; the [0.9 release notes](/en/releases/0.9/#lti-13) cover LTI 1.3.
-- The codes belong to an **organization** other than the system organization. The system organization issues no codes.
+- The codes belong to an **organization**. The system organization can have codes too, which suits an installation that has no other organization. An account created with one of its codes is an ordinary user, not an administrator.
 - Administrators need the administrator role in that organization. Teachers need the instructor role in the LMS course.
 
 A code works only for a person the LMS presents as an instructor, and only on the page LAMB returns when that person opens an activity. A student cannot use it, and nobody can use it from outside the LMS. Within those limits, every instructor who has the code can join your organization while the code is active: use the expiry date, the use limit and the **Disable** button to stay in control.
@@ -51,10 +51,12 @@ Where the text appears depends on how the LMS is connected:
 
    {{< capture src="/images/guides/0.9/creator-codes-in-creator.png" alt="LAMB Creator, Learning Assistants page, for Robin Vale in Tutorial University: Engineering; a bar reads You came from the activity in Databases 101 with the button Back to the activity" caption="Straight into LAMB Creator, with the way back to the activity. Demonstration data." details="#screenshots" >}}
 
-4. [Create an assistant](/en/guides/0.8/first-assistant/) and publish it. An activity needs at least one published assistant.
-5. Select **Back to the activity**, choose the activity type and the assistants, and save. [Connect LAMB and Moodle](/en/guides/0.8/moodle/) walks through the setup page.
+4. [Create an assistant](/en/guides/0.8/first-assistant/) and publish it. An activity with assistants needs at least one that is published.
+5. Select **Back to the activity**. The page now offers the kinds of activity you can create in your organization. Choose one, tick the assistants and save. [Connect LAMB and Moodle](/en/guides/0.8/moodle/) walks through the setup page.
 
-   {{< capture src="/images/guides/0.9/creator-codes-activity.png" alt="LAMB Activity Setup for the course Databases 101: the organization Tutorial University: Engineering, the link Add an organization with a creator code, the button Open LAMB Creator, the activity types and a notice that no published assistants were found" caption="Back in the activity. Until an assistant is published, the page says so and offers LAMB Creator. Demonstration data." details="#screenshots" >}}
+   {{< capture src="/images/guides/0.9/creator-codes-activity.png" alt="LAMB Activity Setup for the course Databases 101: the organization Tutorial University: Engineering with one published assistant, the link Add an organization with a creator code, the button Open LAMB Creator, one activity type, AI Chat Activity, and the assistant databases_tutor ticked" caption="Back in the activity, with one assistant published: a chat activity can be created. Demonstration data." details="#screenshots" >}}
+
+The page shows only what you can create, and hides the rest. Until you publish an assistant it says that nothing can be created in the organization yet. **File Evaluation** appears when one of your published assistants has a rubric. **LLM access** appears when your organization has set it up and your allowance leaves room.
 
 The code is asked once. From then on, opening this or any other LAMB activity from the same LMS takes you to the activity.
 
@@ -74,6 +76,7 @@ The page keeps the field and says why.
 | This code has reached its limit of uses. | As many teachers as it allowed have used it. | Ask for a current code. |
 | Too many attempts. Wait a few minutes, then open the activity from your LMS again. | Five refused attempts in fifteen minutes. | Wait fifteen minutes and open the activity again. |
 | You already have an account in this organization. Go back and choose it. | The code is for an organization you already belong to. | Go back and choose that organization. |
+| An account for this LMS user already exists in this organization, obtained from another LMS. Ask your LAMB administrator. | Someone with the same user number in another LMS has that account. | Ask your administrator. |
 | This code belongs to an organization that your LMS is not connected to. | With LTI 1.3, the code must be of an organization enabled for your LMS. | Ask your administrator. |
 | Your LAMB account in this organization is disabled. | An administrator disabled your account. | Ask your administrator. |
 | Session expired. | The page was open for more than fifteen minutes. | Open the activity from the LMS again. |
@@ -89,7 +92,7 @@ A teacher can have an account in several organizations of the same LAMB, for exa
 2. Enter the other organization's code and select **Add this organization**.
 3. The setup page now lists your organizations. Choose the one this activity belongs to: its assistants are the ones you can offer in it. **This cannot be changed later.**
 
-   {{< capture src="/images/guides/0.9/creator-codes-two-organizations.png" alt="LAMB Activity Setup with Choose Organization: Tutorial University: Engineering and Tutorial University: Education, the second one selected, and the warning This cannot be changed later" caption="One activity belongs to one organization. Demonstration data." details="#screenshots" >}}
+   {{< capture src="/images/guides/0.9/creator-codes-two-organizations.png" alt="LAMB Activity Setup with Choose Organization: Tutorial University: Engineering and Tutorial University: Education, the second one selected, the warning This cannot be changed later, and a notice that nothing can be created in that organization yet" caption="One activity belongs to one organization, and each organization offers its own kinds of activity: nothing is published in Education yet. Demonstration data." details="#screenshots" >}}
 
 In LAMB Creator, the organization below your name becomes a menu. **Change organization** takes you to another of your organizations without going back to the LMS.
 
@@ -102,10 +105,16 @@ In LAMB Creator, the organization below your name becomes a menu. **Change organ
 - Each browser tab remembers its own activity. Opening another activity in another tab does not change where the first one returns to.
 - Two tabs do not hold two organizations: when you change organization in one tab, LAMB Creator changes in the other too.
 
+## How LAMB recognises you {#identity}
+
+LAMB recognises you by your user in the LMS, not by your email address. If your institution changes what the LMS shares about you, such as your name or your email, nothing changes for you in LAMB: the same organizations and the same way into LAMB Creator. The same user number arriving from a different LMS is a different person to LAMB.
+
+You need a code only when LAMB has no account for you that came from the LMS. If you once opened your organization's LAMB Creator link from the LMS (the organization's LTI Creator tool), you already have one: with LTI 1.1, an activity opened from the LMS finds it and offers every organization where you have such an account. An LMS connected with LTI 1.3 does not find it and asks for a code.
+
 ## What a code does not do {#limits}
 
 - It does not make anyone an administrator. A system administrator can promote an account afterwards.
-- It does not give a password. Teachers who sign in to LAMB with an email and a password keep doing so: a launch from the LMS does not sign them in to LAMB Creator.
+- It does not give a password. An account that signs in to LAMB with an email and a password is a separate account: it is used on LAMB's login page and takes no part in activities opened from the LMS, even when its email is the one the LMS sends.
 - It is not the organization's sign-up key, which belongs to the sign-up form on LAMB's login page. Each is refused in the other's place.
 - It is separate from the organization's LTI Creator tool, described under "Educator access to Creator" in [Choose your LMS entry path](/en/guides/0.8/lti/). That tool gives an account to whoever opens it from the LMS; a creator code serves teachers who arrive through an activity.
 
@@ -113,4 +122,4 @@ In LAMB Creator, the organization below your name becomes a menu. **Change organ
 
 ## About the screenshots {#screenshots}
 
-The images are real captures of LAMB 0.9 (version label `v0.9-dev.1`), taken on 15 November 2026 from a test deployment running the release candidate. The organizations, the people, the course and the addresses are invented, and the launches from the LMS were signed by a test script as an LMS signs them. No image shows a creator code: the panel that shows a new code once was not photographed.
+The images are real captures of LAMB 0.9 (version label `v0.9-dev.1`), taken on 15 November 2026 from a test deployment running the release candidate. The organizations, the people, the course and the addresses are invented, and the launches from the LMS were signed by a test script as an LMS signs them. No image shows a creator code: the panel that shows a new code once was not photographed. The teacher's assistant was created and published through LAMB's API with her own session.

@@ -34,7 +34,7 @@ Los pasos siguientes configuran la herramienta de actividades de LAMB una sola v
 4. Pon **Tool configuration usage** en **Show in activity chooser and as a preconfigured tool** para que los docentes puedan encontrarla en su curso.
 5. Elige un **Default launch container**. La demostración usa **Existing window**. Prueba el contenedor que elijas con una cuenta de docente y otra de estudiante antes de que los cursos lo usen.
 6. En **Privacy**:
-   - **Share launcher's email with tool: Always.** En el primer lanzamiento de un docente, LAMB encuentra su cuenta de LAMB por este correo electrónico. Sin él, un docente cuya cuenta de LAMB usa un correo y una contraseña normales ve una página que le pide que contacte con el administrador.
+   - **Share launcher's email with tool: Always.** En el primer lanzamiento de un docente, LAMB encuentra su cuenta de LAMB por este correo electrónico. Sin él, un docente cuya cuenta de LAMB usa un correo y una contraseña normales ve una página que le pide que contacte con el administrador. **En LAMB 0.9** LAMB ya no encuentra al docente por este correo, y LLM access lo sigue usando para el límite de cada docente: mantén el ajuste.
    - **Share launcher's name with tool: Always.** LAMB lo usa como nombre visible.
    - **Accept grades from the tool.** Solo hace falta para File Evaluation, que envía las calificaciones a Moodle cuando el docente las sincroniza. Elige **Always**, o **As specified in Deep Linking definition or Delegate to teacher** para que cada docente decida en la actividad. Moodle solo envía los datos para devolver la calificación cuando esta opción está activada.
 7. Deja la sección **Services** como está y elige **Save changes**.
@@ -62,6 +62,8 @@ Los pasos siguientes configuran la herramienta de actividades de LAMB una sola v
 7. Haz una prueba como estudiante con una cuenta de demostración. Antes de que un docente complete la configuración, el estudiante ve una página de espera. Después de la configuración, el estudiante abre la actividad con los asistentes que seleccionó el docente. En File Evaluation, las calificaciones no llegan a Moodle por sí solas: después de revisarlas, elige **Enviar Notas a Moodle** en la vista de docente y comprueba que la calificación llega al libro de calificaciones de Moodle.
 
 Para configurar una actividad, el docente ya debe tener una cuenta de LAMB. LAMB la encuentra por el correo electrónico que envía Moodle, o por la cuenta que se creó cuando el docente usó por primera vez el acceso a Creator desde Moodle.
+
+**En LAMB 0.9** una cuenta con contraseña no se asocia por el correo. El docente obtiene su cuenta de una de dos maneras: abriendo una vez desde Moodle el enlace a Creator de la organización (la tercera vía de entrada de la tabla anterior), o introduciendo un código de creador en el primer lanzamiento de una actividad. Un docente que tiene cuentas así en varias organizaciones elige entre ellas en la página de configuración. Consulta [Da a los docentes su cuenta con un código de creador](/es/guides/0.9/creator-codes/).
 
 ### Las otras dos vías, en breve {#the-other-two-paths-in-brief}
 

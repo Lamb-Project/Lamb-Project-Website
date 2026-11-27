@@ -12,7 +12,7 @@ Les captures són reals, de la versió candidata 0.9, amb organitzacions, person
 ## Abans de començar {#before-you-start}
 
 - La teva institució fa servir **LAMB 0.9** i el seu LMS té l’eina d’activitats de LAMB. [Connecta LAMB i Moodle](/ca/guides/0.8/moodle/) mostra la configuració amb LTI 1.1; les [notes de la versió 0.9](/ca/releases/0.9/#lti-13) tracten LTI 1.3.
-- Els codis són d’una **organització** diferent de l’organització del sistema. L’organització del sistema no emet codis.
+- Els codis són d’una **organització**. L’organització del sistema també pot tenir codis, cosa que serveix a una instal·lació que no en té cap altra. Un compte creat amb un dels seus codis és un usuari normal, no un administrador.
 - Els administradors necessiten el rol d’administrador en aquella organització. Els docents necessiten el rol de professor al curs de l’LMS.
 
 Un codi només serveix a una persona que l’LMS presenta com a docent, i només a la pàgina que LAMB retorna quan aquella persona obre una activitat. Un estudiant no el pot fer servir, i ningú no el pot fer servir des de fora de l’LMS. Dins d’aquests límits, qualsevol docent que tingui el codi pot entrar a la teva organització mentre el codi sigui actiu: fes servir la data de caducitat, el límit d’usos i el botó **Desactiva** per mantenir-ne el control.
@@ -51,10 +51,12 @@ On apareix el text depèn de com estigui connectat l’LMS:
 
    {{< capture src="/images/guides/0.9/creator-codes-in-creator.png" alt="LAMB Creator, pàgina Learning Assistants, per a Robin Vale a Tutorial University: Engineering; una barra diu You came from the activity in Databases 101, amb el botó Back to the activity" caption="Directament a LAMB Creator, amb el camí de tornada a l’activitat. Dades de demostració." details="#screenshots" >}}
 
-4. [Crea un assistent](/ca/guides/0.8/first-assistant/) i publica’l. Una activitat necessita almenys un assistent publicat.
-5. Prem **Torna a l’activitat**, tria el tipus d’activitat i els assistents, i desa. [Connecta LAMB i Moodle](/ca/guides/0.8/moodle/) recorre la pàgina de configuració.
+4. [Crea un assistent](/ca/guides/0.8/first-assistant/) i publica’l. Una activitat amb assistents en necessita almenys un de publicat.
+5. Prem **Torna a l’activitat**. La pàgina ofereix ara els tipus d’activitat que pots crear a la teva organització. Tria’n un, marca els assistents i desa. [Connecta LAMB i Moodle](/ca/guides/0.8/moodle/) recorre la pàgina de configuració.
 
-   {{< capture src="/images/guides/0.9/creator-codes-activity.png" alt="LAMB Activity Setup del curs Databases 101: l’organització Tutorial University: Engineering, l’enllaç Add an organization with a creator code, el botó Open LAMB Creator, els tipus d’activitat i un avís que no s’han trobat assistents publicats" caption="De tornada a l’activitat. Mentre no hi hagi cap assistent publicat, la pàgina ho diu i ofereix LAMB Creator. Dades de demostració." details="#screenshots" >}}
+   {{< capture src="/images/guides/0.9/creator-codes-activity.png" alt="LAMB Activity Setup del curs Databases 101: l’organització Tutorial University: Engineering amb un assistent publicat, l’enllaç Add an organization with a creator code, el botó Open LAMB Creator, un tipus d’activitat, AI Chat Activity, i l’assistent databases_tutor marcat" caption="De tornada a l’activitat, amb un assistent publicat: es pot crear una activitat de xat. Dades de demostració." details="#screenshots" >}}
+
+La pàgina mostra només el que pots crear, i amaga la resta. Mentre no publiquis cap assistent, diu que encara no es pot crear res a l’organització. **File Evaluation** apareix quan un dels teus assistents publicats té una rúbrica. **LLM access** apareix quan la teva organització l’ha configurat i la teva assignació hi deixa marge.
 
 El codi es demana una sola vegada. Des de llavors, obrir aquesta o qualsevol altra activitat de LAMB des del mateix LMS et porta a l’activitat.
 
@@ -74,6 +76,7 @@ La pàgina conserva el camp i diu per què. Els missatges són en anglès.
 | This code has reached its limit of uses. | L’han fet servir tants docents com permetia. | Demana un codi vigent. |
 | Too many attempts. Wait a few minutes, then open the activity from your LMS again. | Cinc intents rebutjats en quinze minuts. | Espera quinze minuts i torna a obrir l’activitat. |
 | You already have an account in this organization. Go back and choose it. | El codi és d’una organització de la qual ja formes part. | Torna enrere i tria aquella organització. |
+| An account for this LMS user already exists in this organization, obtained from another LMS. Ask your LAMB administrator. | Algú amb el mateix número d’usuari en un altre LMS té aquest compte. | Pregunta al teu administrador. |
 | This code belongs to an organization that your LMS is not connected to. | Amb LTI 1.3, el codi ha de ser d’una organització habilitada per al teu LMS. | Pregunta al teu administrador. |
 | Your LAMB account in this organization is disabled. | Un administrador ha desactivat el teu compte. | Pregunta al teu administrador. |
 | Session expired. | La pàgina ha estat oberta més de quinze minuts. | Torna a obrir l’activitat des de l’LMS. |
@@ -89,7 +92,7 @@ Un docent pot tenir compte en diverses organitzacions del mateix LAMB, per exemp
 2. Introdueix el codi de l’altra organització i prem **Add this organization** (afegeix aquesta organització).
 3. La pàgina de configuració mostra ara les teves organitzacions. Tria aquella a la qual pertany aquesta activitat: els seus assistents són els que hi pots oferir. **Després no es pot canviar.**
 
-   {{< capture src="/images/guides/0.9/creator-codes-two-organizations.png" alt="LAMB Activity Setup amb Choose Organization: Tutorial University: Engineering i Tutorial University: Education, la segona seleccionada, i l’advertiment This cannot be changed later" caption="Una activitat pertany a una sola organització. Dades de demostració." details="#screenshots" >}}
+   {{< capture src="/images/guides/0.9/creator-codes-two-organizations.png" alt="LAMB Activity Setup amb Choose Organization: Tutorial University: Engineering i Tutorial University: Education, la segona seleccionada, l’advertiment This cannot be changed later i un avís que encara no es pot crear res en aquella organització" caption="Una activitat pertany a una sola organització, i cada organització ofereix els seus propis tipus d’activitat: a Education encara no hi ha res publicat. Dades de demostració." details="#screenshots" >}}
 
 A LAMB Creator, l’organització que apareix sota el teu nom es converteix en un menú. **Canvia d’organització** et porta a una altra de les teves organitzacions sense tornar a l’LMS.
 
@@ -102,10 +105,16 @@ A LAMB Creator, l’organització que apareix sota el teu nom es converteix en u
 - Cada pestanya del navegador recorda la seva pròpia activitat. Obrir una altra activitat en una altra pestanya no canvia on torna la primera.
 - Dues pestanyes no mantenen dues organitzacions: quan canvies d’organització en una pestanya, LAMB Creator canvia també a l’altra.
 
+## Com et reconeix LAMB {#identity}
+
+LAMB et reconeix pel teu usuari a l’LMS, no per la teva adreça de correu. Si la teva institució canvia el que l’LMS comparteix sobre tu, com ara el nom o el correu, res no canvia per a tu a LAMB: les mateixes organitzacions i la mateixa entrada a LAMB Creator. El mateix número d’usuari que arriba des d’un altre LMS és, per a LAMB, una altra persona.
+
+Només necessites un codi quan LAMB no té cap compte teu que vingui de l’LMS. Si alguna vegada vas obrir des de l’LMS l’enllaç de LAMB Creator de la teva organització (l’eina LTI Creator de l’organització), ja en tens un: amb LTI 1.1, una activitat oberta des de l’LMS el troba i t’ofereix totes les organitzacions on tens un compte així. Un LMS connectat amb LTI 1.3 no el troba i demana un codi.
+
 ## El que un codi no fa {#limits}
 
 - No converteix ningú en administrador. Un administrador del sistema pot promoure un compte després.
-- No dona cap contrasenya. Els docents que entren a LAMB amb un correu i una contrasenya ho continuen fent així: un llançament des de l’LMS no els obre la sessió a LAMB Creator.
+- No dona cap contrasenya. Un compte que entra a LAMB amb un correu i una contrasenya és un compte a part: es fa servir a la pàgina d’inici de sessió de LAMB i no intervé en les activitats que s’obren des de l’LMS, encara que el seu correu sigui el que envia l’LMS.
 - No és la clau de registre de l’organització, que pertany al formulari de registre de la pàgina d’inici de sessió de LAMB. Cadascuna es rebutja al lloc de l’altra.
 - És independent de l’eina LTI Creator de l’organització, descrita a "Accés dels docents al Creator" de [Tria la via d’accés des del teu LMS](/ca/guides/0.8/lti/). Aquella eina dona un compte a qui l’obre des de l’LMS; un codi de creador serveix als docents que arriben a través d’una activitat.
 
@@ -113,4 +122,4 @@ A LAMB Creator, l’organització que apareix sota el teu nom es converteix en u
 
 ## Sobre les captures {#screenshots}
 
-Les imatges són captures reals de LAMB 0.9 (etiqueta de versió `v0.9-dev.1`), fetes el 15 de novembre de 2026 en un desplegament de proves amb la versió candidata. Les organitzacions, les persones, el curs i les adreces són inventats, i els llançaments des de l’LMS els va signar un script de proves tal com els signa un LMS. Cap imatge no mostra un codi de creador: el plafó que mostra una vegada un codi nou no es va fotografiar.
+Les imatges són captures reals de LAMB 0.9 (etiqueta de versió `v0.9-dev.1`), fetes el 15 de novembre de 2026 en un desplegament de proves amb la versió candidata. Les organitzacions, les persones, el curs i les adreces són inventats, i els llançaments des de l’LMS els va signar un script de proves tal com els signa un LMS. Cap imatge no mostra un codi de creador: el plafó que mostra una vegada un codi nou no es va fotografiar. L’assistent de la docent es va crear i publicar a través de l’API de LAMB amb la seva pròpia sessió.

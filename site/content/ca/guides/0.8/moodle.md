@@ -34,7 +34,7 @@ Els passos següents configuren l’eina d’activitats de LAMB una sola vegada 
 4. Posa **Tool configuration usage** a **Show in activity chooser and as a preconfigured tool** perquè els docents la trobin al seu curs.
 5. Tria un **Default launch container**. La demostració fa servir **Existing window**. Prova el contenidor que triïs amb un compte de docent i un d’estudiant abans que els cursos el facin servir.
 6. A **Privacy**:
-   - **Share launcher's email with tool: Always.** En el primer llançament d’un docent, LAMB troba el compte de LAMB del docent per aquest correu electrònic. Sense el correu, un docent el compte de LAMB del qual fa servir un correu i una contrasenya normals veu una pàgina que li demana que es posi en contacte amb l’administrador.
+   - **Share launcher's email with tool: Always.** En el primer llançament d’un docent, LAMB troba el compte de LAMB del docent per aquest correu electrònic. Sense el correu, un docent el compte de LAMB del qual fa servir un correu i una contrasenya normals veu una pàgina que li demana que es posi en contacte amb l’administrador. **A LAMB 0.9** LAMB ja no troba el docent per aquest correu, i LLM access el continua fent servir per al límit de cada docent: mantén l’ajust.
    - **Share launcher's name with tool: Always.** LAMB el fa servir com a nom visible.
    - **Accept grades from the tool.** Només cal per a l’avaluació de fitxers (File Evaluation), que envia les qualificacions a Moodle quan el docent les sincronitza. Tria **Always**, o **As specified in Deep Linking definition or Delegate to teacher** perquè cada docent ho decideixi a l’activitat. Moodle només envia les dades de retorn de qualificacions quan aquesta opció està activada.
 7. Deixa la secció **Services** tal com està i tria **Save changes**.
@@ -62,6 +62,8 @@ Els passos següents configuren l’eina d’activitats de LAMB una sola vegada 
 7. Prova-ho com a estudiant amb un compte de demostració. Abans que un docent completi la configuració, un estudiant veu una pàgina d’espera. Després de la configuració, l’estudiant obre l’activitat amb els assistents que ha seleccionat el docent. Per a l’avaluació de fitxers, les qualificacions no arriben a Moodle soles: després de revisar-les, tria **Enviar Notes a Moodle** a la vista de docent i comprova que la qualificació arriba al llibre de qualificacions de Moodle.
 
 Un docent ha de tenir ja un compte de LAMB per configurar una activitat. LAMB el troba pel correu electrònic que envia Moodle o pel compte que es va crear quan el docent va fer servir per primera vegada l’accés al Creator des de Moodle.
+
+**A LAMB 0.9** un compte amb contrasenya no s’associa pel correu. El docent obté el seu compte d’una de dues maneres: obrint una vegada des de Moodle l’enllaç al Creator de l’organització (la tercera via d’accés de la taula anterior), o introduint un codi de creador en el primer llançament d’una activitat. Un docent que té comptes així en diverses organitzacions tria entre elles a la pàgina de configuració. Consulta [Dona als docents el seu compte amb un codi de creador](/ca/guides/0.9/creator-codes/).
 
 ### Les altres dues vies, en resum {#the-other-two-paths-in-brief}
 

@@ -34,7 +34,7 @@ Hurrengo urratsek LAMBen jarduera-tresna behin konfiguratzen dute Moodle gune os
 4. Ezarri **Tool configuration usage** eremuan **Show in activity chooser and as a preconfigured tool**, irakasleek beren ikastaroan aurki dezaten.
 5. Aukeratu **Default launch container** bat. Erakustaldian **Existing window** erabiltzen da. Probatu aukeratzen duzun edukiontzia irakasle-kontu batekin eta ikasle-kontu batekin, ikastaroek erabili aurretik.
 6. **Privacy** atalean:
-   - **Share launcher's email with tool: Always.** Irakasle batek lehen aldiz abiarazten duenean, LAMBek posta elektroniko horren bidez aurkitzen du irakaslearen LAMB kontua. Hori gabe, LAMB kontuan posta elektroniko eta pasahitz arruntak erabiltzen dituen irakasleak orri bat ikusten du, administratzailearekin harremanetan jartzeko eskatzen diona.
+   - **Share launcher's email with tool: Always.** Irakasle batek lehen aldiz abiarazten duenean, LAMBek posta elektroniko horren bidez aurkitzen du irakaslearen LAMB kontua. Hori gabe, LAMB kontuan posta elektroniko eta pasahitz arruntak erabiltzen dituen irakasleak orri bat ikusten du, administratzailearekin harremanetan jartzeko eskatzen diona. **LAMB 0.9 bertsioan** LAMBek ez du jada irakaslea posta honen bidez aurkitzen, eta LLM access-ek irakasle bakoitzaren mugarako erabiltzen jarraitzen du: mantendu ezarpena.
    - **Share launcher's name with tool: Always.** LAMBek bistaratzeko izen gisa erabiltzen du.
    - **Accept grades from the tool.** File Evaluation jarduerarako bakarrik behar da; jarduera horrek kalifikazioak Moodlera itzultzen ditu irakasleak sinkronizatzen dituenean. Aukeratu **Always**, edo **As specified in Deep Linking definition or Delegate to teacher**, irakasle bakoitzak jardueran erabaki dezan. Moodlek kalifikazioak itzultzeko xehetasunak aukera hau aktibatuta dagoenean bakarrik bidaltzen ditu.
 7. Utzi **Services** atala dagoen bezala eta sakatu **Save changes**.
@@ -62,6 +62,8 @@ Hurrengo urratsek LAMBen jarduera-tresna behin konfiguratzen dute Moodle gune os
 7. Probatu ikasle gisa erakustaldiko kontu batekin. Irakasle batek konfigurazioa osatu aurretik, ikasleak itxaron-orri bat ikusten du. Konfiguratu ondoren, ikasleak jarduera irekitzen du irakasleak hautatutako laguntzaileekin. File Evaluation jardueran, kalifikazioak ez dira berez iristen Moodlera: berrikusi ondoren, aukeratu **Notak Moodle-ra Bidali** irakasle-ikuspegian, eta egiaztatu kalifikazioa Moodleren kalifikazio-liburura iristen dela.
 
 Irakasle batek LAMB kontua izan behar du dagoeneko jarduera bat konfiguratzeko. LAMBek Moodlek bidaltzen duen posta elektronikoaren bidez aurkitzen du, edo irakasleak Moodletik Creator sarbidea lehen aldiz erabili zuenean sortu zen kontuaren bidez.
+
+**LAMB 0.9 bertsioan** pasahitzdun kontu bat ez da postaren bidez lotzen. Irakasleak bi modutan lor dezake kontua: Moodletik erakundearen Creator esteka behin irekiz (goiko taulako hirugarren sarbide-bidea), edo jarduera bat lehen aldiz abiaraztean sortzaile-kode bat sartuz. Horrelako kontuak hainbat erakundetan dituen irakasleak konfigurazio-orrian aukeratzen du haien artean. Ikus [Eman irakasleei beren kontua sortzaile-kode batekin](/eu/guides/0.9/creator-codes/).
 
 ### Beste bi bideak, laburki {#the-other-two-paths-in-brief}
 

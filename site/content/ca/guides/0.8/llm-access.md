@@ -14,7 +14,7 @@ Les captures provenen d’una execució automatitzada sobre LAMB 0.8 el 16 d’o
 
 L’administrador del sistema ha desplegat la passarel·la que s’inclou amb LAMB 0.8 com a complement opcional i hi ha connectat la teva organització. Les pantalles d’administració anomenen la passarel·la **Proxy**. A la pestanya **LLM access**, la línia **Proxy** diu **connected, reachable** i **Models the proxy serves** n’enumera els models. Si diu «not connected», pregunta-ho a l’administrador del sistema.
 
-Els docents necessiten un compte de LAMB a l’organització abans de poder configurar una activitat de LAMB en un curs: han d’obrir una vegada, des de l’LMS, l’enllaç de LAMB Creator de l’organització. [Tria la via d’accés des del teu LMS](/ca/guides/0.8/lti/) explica els enllaços.
+Els docents necessiten un compte de LAMB a l’organització abans de poder configurar una activitat de LAMB en un curs: han d’obrir una vegada, des de l’LMS, l’enllaç de LAMB Creator de l’organització. A LAMB 0.9, un [codi de creador](/ca/guides/0.9/creator-codes/) introduït en el primer llançament d’una activitat dona el mateix compte. [Tria la via d’accés des del teu LMS](/ca/guides/0.8/lti/) explica els enllaços.
 
 ## Administrador de l’organització: defineix les regles {#organization-admin-set-the-rules}
 

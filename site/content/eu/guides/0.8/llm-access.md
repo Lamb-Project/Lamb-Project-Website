@@ -14,7 +14,7 @@ Pantaila-argazkiak LAMB 0.8n 2026ko urriaren 16an egindako exekuzio automatizatu
 
 Sistema-administratzaileak LAMB 0.8rekin aukerako gehigarri gisa datorren atebidea hedatu du, eta zure erakundea hari konektatu dio. Administrazio-pantailek **Proxy** deitzen diote atebideari. **LLM access** fitxan, **Proxy** lerroak **connected, reachable** dio, eta **Models the proxy serves** atalak bere ereduak zerrendatzen ditu. "not connected" badio, galdetu zure sistema-administratzaileari.
 
-Irakasleek erakundean LAMB kontu bat behar dute ikastaro batean LAMB jarduera bat konfiguratu aurretik: behin ireki behar dute erakundearen LAMB Creator esteka LMStik. [Aukeratu zure LMSaren sarbide-bidea](/eu/guides/0.8/lti/) gidak azaltzen ditu estekak.
+Irakasleek erakundean LAMB kontu bat behar dute ikastaro batean LAMB jarduera bat konfiguratu aurretik: behin ireki behar dute erakundearen LAMB Creator esteka LMStik. LAMB 0.9 bertsioan, jarduera bat lehen aldiz abiaraztean sartutako [sortzaile-kode](/eu/guides/0.9/creator-codes/) batek kontu bera ematen du. [Aukeratu zure LMSaren sarbide-bidea](/eu/guides/0.8/lti/) gidak azaltzen ditu estekak.
 
 ## Erakundeko administratzailea: ezarri arauak {#organization-admin-set-the-rules}
 
