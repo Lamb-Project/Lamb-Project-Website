@@ -109,7 +109,7 @@ A LAMB Creator, l’organització que apareix sota el teu nom es converteix en u
 
 LAMB et reconeix pel teu usuari a l’LMS, no per la teva adreça de correu. Si la teva institució canvia el que l’LMS comparteix sobre tu, com ara el nom o el correu, res no canvia per a tu a LAMB: les mateixes organitzacions i la mateixa entrada a LAMB Creator. El mateix número d’usuari que arriba des d’un altre LMS és, per a LAMB, una altra persona.
 
-Només necessites un codi quan LAMB no té cap compte teu que vingui de l’LMS. Si alguna vegada vas obrir des de l’LMS l’enllaç de LAMB Creator de la teva organització (l’eina LTI Creator de l’organització), ja en tens un: amb LTI 1.1, una activitat oberta des de l’LMS el troba i t’ofereix totes les organitzacions on tens un compte així. Un LMS connectat amb LTI 1.3 no el troba i demana un codi.
+Només necessites un codi quan LAMB no té cap compte teu que vingui de l’LMS. Si alguna vegada vas obrir des de l’LMS l’enllaç de LAMB Creator de la teva organització (l’eina LTI Creator de l’organització), ja en tens un: una activitat oberta des de l’LMS el troba i t’ofereix les organitzacions on tens un compte així. Tant és que l’LMS faci servir LTI 1.1 o LTI 1.3, i el compte continua sent teu quan l’LMS canvia d’una versió a l’altra. Amb LTI 1.3 només veus les organitzacions habilitades per al teu LMS.
 
 ## El que un codi no fa {#limits}
 

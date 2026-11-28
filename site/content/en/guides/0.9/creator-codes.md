@@ -109,7 +109,7 @@ In LAMB Creator, the organization below your name becomes a menu. **Change organ
 
 LAMB recognises you by your user in the LMS, not by your email address. If your institution changes what the LMS shares about you, such as your name or your email, nothing changes for you in LAMB: the same organizations and the same way into LAMB Creator. The same user number arriving from a different LMS is a different person to LAMB.
 
-You need a code only when LAMB has no account for you that came from the LMS. If you once opened your organization's LAMB Creator link from the LMS (the organization's LTI Creator tool), you already have one: with LTI 1.1, an activity opened from the LMS finds it and offers every organization where you have such an account. An LMS connected with LTI 1.3 does not find it and asks for a code.
+You need a code only when LAMB has no account for you that came from the LMS. If you once opened your organization's LAMB Creator link from the LMS (the organization's LTI Creator tool), you already have one: an activity opened from the LMS finds it and offers the organizations where you have such an account. It makes no difference whether the LMS uses LTI 1.1 or LTI 1.3, and the account stays yours when the LMS changes from one to the other. With LTI 1.3 you see only the organizations enabled for your LMS.
 
 ## What a code does not do {#limits}
 

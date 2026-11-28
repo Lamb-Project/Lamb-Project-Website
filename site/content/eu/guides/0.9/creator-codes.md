@@ -109,7 +109,7 @@ LAMB Creatorren, zure izenaren azpiko erakundea menu bihurtzen da. **Aldatu erak
 
 LAMBek LMSko zure erabiltzailearen bidez ezagutzen zaitu, ez zure helbide elektronikoaren bidez. Zure instituzioak LMSak zuri buruz partekatzen duena aldatzen badu, hala nola izena edo posta, ez da ezer aldatzen zuretzat LAMBen: erakunde berak eta LAMB Creatorrerako sarbide bera. Beste LMS batetik datorren erabiltzaile-zenbaki bera beste pertsona bat da LAMBentzat.
 
-Kodea behar duzu soilik LAMBek LMStik datorren zure konturik ez duenean. Noizbait LMStik zure erakundearen LAMB Creator esteka ireki bazenuen (erakundearen LTI Creator tresna), badaukazu kontu bat: LTI 1.1ekin, LMStik irekitako jarduera batek aurkitzen du, eta horrelako kontua duzun erakunde guztiak eskaintzen dizkizu. LTI 1.3rekin konektatutako LMS batek ez du aurkitzen, eta kode bat eskatzen du.
+Kodea behar duzu soilik LAMBek LMStik datorren zure konturik ez duenean. Noizbait LMStik zure erakundearen LAMB Creator esteka ireki bazenuen (erakundearen LTI Creator tresna), badaukazu kontu bat: LMStik irekitako jarduera batek aurkitzen du, eta horrelako kontua duzun erakundeak eskaintzen dizkizu. Berdin dio LMSak LTI 1.1 edo LTI 1.3 erabiltzen duen, eta kontua zurea da oraindik LMSa bertsio batetik bestera aldatzen denean. LTI 1.3rekin, zure LMSrako gaitutako erakundeak bakarrik ikusten dituzu.
 
 ## Kode batek egiten ez duena {#limits}
 
