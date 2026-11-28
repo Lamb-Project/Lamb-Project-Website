@@ -50,7 +50,7 @@ The steps below set up the LAMB activity tool once for the whole Moodle site. Te
 
 {{< capture src="/images/guides/moodle-add-activity.png" alt="Moodle New External tool form with the activity name Research Methods helper" caption="Naming the new activity in the demonstration course, 17 October 2026." >}}
 
-3. The first launch by a teacher opens **LAMB Activity Setup** for that course. Choose the activity type: **AI Chat Activity** or **File Evaluation**. **LLM access** also appears when your organization has set up model access for learners.
+3. The first launch by a teacher opens **LAMB Activity Setup** for that course. Choose the activity type: **AI Chat Activity** or **File Evaluation** (called **Supervised Assessment** in LAMB 0.9). **LLM access** also appears when your organization has set up model access for learners.
 4. Select the assistants learners can use. Only published assistants appear here, so publish them in LAMB first. For File Evaluation, each selected assistant needs a rubric (RAG processor "Rubric RAG", chosen when the assistant is created), and the activity needs a title and a deadline.
 5. Decide on **Allow instructors to review chat transcripts**. If you turn it on, teachers can read students' conversations with each student's name, and students are told the first time they open the chat. This choice cannot be changed after setup.
 6. Choose **Save & Launch**. You arrive at the activity's instructor view, with its students, chats, assistants and access log.
@@ -64,6 +64,23 @@ The steps below set up the LAMB activity tool once for the whole Moodle site. Te
 A teacher must already have a LAMB account to set up an activity. LAMB finds it by the email Moodle sends, or by the account created when the teacher first used Creator access from Moodle.
 
 **In LAMB 0.9** a password account is not matched by the email. A teacher gets the account in one of two ways: by opening the organization's Creator link from Moodle once (the third entry path in the table above), or by entering a creator code on the first launch of an activity. A teacher who has such accounts in several organizations chooses among them on the setup page. See [Give teachers their account with a creator code](/en/guides/0.9/creator-codes/).
+
+### Grade return: what it needs {#grade-return}
+
+Grades go from LAMB to Moodle when the teacher sends them from a File Evaluation activity. Three things must hold:
+
+1. **The Moodle activity accepts grades,** as set in the two sections above.
+2. **The student opened the activity from Moodle after grades were allowed.** Moodle tells LAMB where a student's grade goes when that student opens the activity. A student who handed in before grades were allowed opens the activity again and, in LAMB 0.8, hands in again.
+3. **LAMB's server can reach Moodle.** Sending a grade is a call from the LAMB server to the address Moodle announces, which is Moodle's own site address. It does not go through the teacher's browser. A Moodle on `localhost`, or on a network the LAMB server cannot reach, receives no grades.
+
+### If something fails {#if-something-fails}
+
+| What you see | What it means | What to do |
+|---|---|---|
+| `Invalid consumer key` when the activity opens | The key in the Moodle tool is not the one LAMB expects. The key saved in LAMB's **LTI Settings** replaces the one in the server's configuration file. | Copy the key and the secret shown in LAMB's LTI Settings into the Moodle tool. |
+| `Invalid OAuth signature` when the activity opens | The secret in the Moodle tool is not LAMB's. Less often, a proxy in front of LAMB does not pass on LAMB's public address. | Check the secret first. |
+| `No lis_outcome_service_url on activity` when sending grades | Moodle did not tell LAMB where to send grades for this activity. | Allow the tool to send grades, then open the activity once from Moodle. |
+| `Connection error` when sending grades | LAMB's server cannot reach Moodle's address. | Give Moodle a site address that the LAMB server can reach. |
 
 ### The other two paths in brief
 

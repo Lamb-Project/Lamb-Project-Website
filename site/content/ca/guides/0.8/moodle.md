@@ -50,7 +50,7 @@ Els passos següents configuren l’eina d’activitats de LAMB una sola vegada 
 
 {{< capture src="/images/guides/moodle-add-activity.png" alt="Formulari de nova eina externa de Moodle amb el nom d’activitat Research Methods helper" caption="Nom de la nova activitat al curs de demostració, 17 d’octubre de 2026." >}}
 
-3. El primer llançament d’un docent obre **LAMB Activity Setup** per a aquell curs. Tria el tipus d’activitat: **AI Chat Activity** o **File Evaluation**. També apareix **LLM access** quan la teva organització ha configurat l’accés dels estudiants als models.
+3. El primer llançament d’un docent obre **LAMB Activity Setup** per a aquell curs. Tria el tipus d’activitat: **AI Chat Activity** o **File Evaluation** (a LAMB 0.9 es diu **Supervised Assessment**, Avaluació supervisada). També apareix **LLM access** quan la teva organització ha configurat l’accés dels estudiants als models.
 4. Selecciona els assistents que poden fer servir els estudiants. Aquí només apareixen assistents publicats, de manera que primer els has de publicar a LAMB. Per a l’avaluació de fitxers, cada assistent seleccionat necessita una rúbrica (processador RAG «Rubric RAG», que es tria quan es crea l’assistent), i l’activitat necessita un títol i una data límit.
 5. Decideix sobre **Allow instructors to review chat transcripts**. Si ho actives, els docents poden llegir les converses dels estudiants amb el nom de cada estudiant, i se’ls avisa la primera vegada que obren el xat. Aquesta opció no es pot canviar després de la configuració.
 6. Tria **Save & Launch**. Arribes a la vista de docent de l’activitat, amb els seus estudiants, xats, assistents i registre d’accés.
@@ -64,6 +64,23 @@ Els passos següents configuren l’eina d’activitats de LAMB una sola vegada 
 Un docent ha de tenir ja un compte de LAMB per configurar una activitat. LAMB el troba pel correu electrònic que envia Moodle o pel compte que es va crear quan el docent va fer servir per primera vegada l’accés al Creator des de Moodle.
 
 **A LAMB 0.9** un compte amb contrasenya no s’associa pel correu. El docent obté el seu compte d’una de dues maneres: obrint una vegada des de Moodle l’enllaç al Creator de l’organització (la tercera via d’accés de la taula anterior), o introduint un codi de creador en el primer llançament d’una activitat. Un docent que té comptes així en diverses organitzacions tria entre elles a la pàgina de configuració. Consulta [Dona als docents el seu compte amb un codi de creador](/ca/guides/0.9/creator-codes/).
+
+### Retorn de qualificacions: què necessita {#grade-return}
+
+Les qualificacions van de LAMB a Moodle quan el docent les envia des d’una activitat File Evaluation. S’han de complir tres coses:
+
+1. **L’activitat de Moodle accepta qualificacions,** tal com es configura als dos apartats anteriors.
+2. **L’estudiant va obrir l’activitat des de Moodle després que es permetessin les qualificacions.** Moodle indica a LAMB on va la qualificació d’un estudiant quan aquell estudiant obre l’activitat. Un estudiant que va lliurar abans que es permetessin les qualificacions torna a obrir l’activitat i, a LAMB 0.8, torna a lliurar.
+3. **El servidor de LAMB pot arribar a Moodle.** Enviar una qualificació és una crida del servidor de LAMB a l’adreça que Moodle anuncia, que és l’adreça del mateix lloc Moodle. No passa pel navegador del docent. Un Moodle a `localhost`, o en una xarxa on el servidor de LAMB no arriba, no rep qualificacions.
+
+### Si alguna cosa falla {#if-something-fails}
+
+| Què veus | Què vol dir | Què cal fer |
+|---|---|---|
+| `Invalid consumer key` en obrir l’activitat | La clau de l’eina a Moodle no és la que LAMB espera. La clau desada a **LTI Settings** de LAMB substitueix la del fitxer de configuració del servidor. | Copia a l’eina de Moodle la clau i el secret que mostra LTI Settings de LAMB. |
+| `Invalid OAuth signature` en obrir l’activitat | El secret de l’eina a Moodle no és el de LAMB. Menys sovint, un servidor intermediari davant de LAMB no transmet l’adreça pública de LAMB. | Comprova primer el secret. |
+| `No lis_outcome_service_url on activity` en enviar qualificacions | Moodle no va indicar a LAMB on enviar les qualificacions d’aquesta activitat. | Permet que l’eina enviï qualificacions i obre l’activitat una vegada des de Moodle. |
+| `Connection error` en enviar qualificacions | El servidor de LAMB no pot arribar a l’adreça de Moodle. | Dona a Moodle una adreça de lloc on el servidor de LAMB pugui arribar. |
 
 ### Les altres dues vies, en resum {#the-other-two-paths-in-brief}
 

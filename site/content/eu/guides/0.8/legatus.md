@@ -22,7 +22,7 @@ Panelaren goiburuan **New conversation**, **History** eta **Ikaskuntza-eszenatok
 
 1. **Sortu laguntzaile bat.** "Sortu Stats Tutor izeneko laguntzaile bat lehen mailako ikasleentzat, nire Statistics notes ezagutza-basetik bakarrik erantzuten duena." LAMB LEGATUSek laguntzailea proposatzen du eta **Create** botoia duen txartel bat erakusten du.
 2. **Hobetu haren jarraibideak.** "Aldatu Stats Tutor-en jarraibideak, ebazpen osoen ordez pistak eman ditzan." Txartelak dio jarraibideak eguneratuko direla, eta **Approve**, **Edit proposal** eta **Cancel** eskaintzen ditu.
-3. **Probatu.** "Sortu hiru proba-kasu Stats Tutor-entzat eta esadazu zein erantzunek ez dituzten apunteak kontuan hartzen." Kasuak proposatzen ditu, ados zaudenean gordetzen ditu, eta exekutatu eta ebalua ditzake. Probak gordetzeak eta exekutatzeak ez du onarpen-txartelik behar.
+3. **Probatu.** "Sortu hiru proba-kasu Stats Tutor-entzat eta esadazu zein erantzunek ez dituzten apunteak kontuan hartzen." Kasuak proposatzen ditu, ados zaudenean gordetzen ditu, eta exekutatu eta ebalua ditzake. Probak gordetzeak eta exekutatzeak ez du onarpen-txartelik behar. **LAMB 0.9n**, probak gordetzeak, exekutatzeak eta ebaluatzeak zure onarpena eskatzen dute, bakoitzak berea; Auto moduan plan bakar batek estal ditzake onarpen bakarrarekin.
 4. **Erabili zure Moodle ikastaroa.** Zure erakundeak Moodle konektorea gaitu badu eta zuk zure kontua konektatu baduzu: "Sortu Unit 1 readings izeneko ezagutza-base bat nire Moodle ikastaroko Readings karpetatik." Ikusi [Konektatu LAMB eta Moodle](/eu/guides/0.8/moodle/).
 
 {{< capture src="/images/guides/legatus-improve-prompt.png" alt="LAMB LEGATUSen onarpen-txartela, laguntzaile baten jarraibideak eguneratzeko" caption="Laguntzaile baten jarraibideak eguneratzeko proposamen bat, onarpenaren zain. Oraindik ez da ezer aldatu." >}}
@@ -43,7 +43,7 @@ Txartelak funtsezko eremuak erakusten ditu eta, zure erakundeak eredu txiki eta 
 
 Elkarrizketan bai edo ez idazteak ere balio du. Proposamen bat zain dagoen bitartean beste zerbait eskatzen baduzu, LAMB LEGATUSek esaten du proposamena oraindik zain dagoela, eta ez du beste ezer egiten txanda horretan. Proposamen bat berrikusten badu, txartel berri bat agertzen da: onartu ikusten duzun txartela, ez espero zenuena. Moodle konektorea gaituta dagoen lekuetan, markatu **Modu aurreratua** Zure Moodle orrian, txartel bakoitzean komando zehatza eta konfigurazio berri osoa ikusteko.
 
-Ekintza hauek txartelik gabe exekutatzen dira: irakurtzea, laguntzaile batekin txateatzea hura egiaztatzeko, probak gehitzea, exekutatzea eta ebaluatzea, errubrika bat sortzea, LAMBeko orri bat zuretzat irekitzea, eta Moodle irakurtzea. Orri bat irekitzeak ez du inoiz betetzen ezta bidaltzen ere.
+Ekintza hauek txartelik gabe exekutatzen dira: irakurtzea, laguntzaile batekin txateatzea hura egiaztatzeko, probak gehitzea, exekutatzea eta ebaluatzea, errubrika bat sortzea, LAMBeko orri bat zuretzat irekitzea, eta Moodle irakurtzea. Orri bat irekitzeak ez du inoiz betetzen ezta bidaltzen ere. **LAMB 0.9n**, probak gehitzea, exekutatzea eta ebaluatzea ez daude jada zerrenda honetan: bakoitzak txartel bat erakusten du, edo plan batek estaltzen ditu Auto moduan (ikusi [0.9 bertsioaren oharrak](/eu/releases/0.9/#legatus-auto)).
 
 Arrazoia erantzukizuna da. Zu zara zure ikasleek erabiltzen dutenaren arduraduna; beraz, zuk onartzen duzun aldaketa da LAMBek egiten duen aldaketa, eta gertatu aurretik ikus dezakezu.
 

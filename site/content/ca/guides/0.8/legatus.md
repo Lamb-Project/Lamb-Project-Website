@@ -22,7 +22,7 @@ La capçalera del tauler té **New conversation**, **History** i **Escenaris d�
 
 1. **Crea un assistent.** «Crea un assistent anomenat Stats Tutor per a estudiants de primer curs que només respongui a partir de la meva base de coneixement Statistics notes.» LAMB LEGATUS proposa l’assistent i mostra una targeta amb un botó **Crear**.
 2. **Millora’n les instruccions.** «Canvia les instruccions de Stats Tutor perquè doni pistes en lloc de solucions completes.» La targeta diu que s’actualitzaran les instruccions i ofereix **Aprovar**, **Editar proposta** i **Cancel·lar**.
-3. **Prova’l.** «Genera tres casos de prova per a Stats Tutor i digues-me quines respostes no tenen en compte els apunts.» Proposa casos, els desa quan hi estàs d’acord i els pot executar i avaluar. Desar i executar proves no necessita cap targeta d’aprovació.
+3. **Prova’l.** «Genera tres casos de prova per a Stats Tutor i digues-me quines respostes no tenen en compte els apunts.» Proposa casos, els desa quan hi estàs d’acord i els pot executar i avaluar. Desar i executar proves no necessita cap targeta d’aprovació. **A LAMB 0.9**, desar, executar i avaluar proves demanen cadascuna la teva aprovació; en el mode Auto un sol pla les pot cobrir amb una aprovació.
 4. **Fes servir el teu curs de Moodle.** Si la teva organització ha activat el connector de Moodle i has connectat el teu compte: «Crea una base de coneixement anomenada Unit 1 readings a partir de la carpeta Readings del meu curs de Moodle.» Consulta [Connecta LAMB i Moodle](/ca/guides/0.8/moodle/).
 
 {{< capture src="/images/guides/legatus-improve-prompt.png" alt="Targeta d’aprovació de LAMB LEGATUS per actualitzar les instruccions d’un assistent" caption="Una proposta per actualitzar les instruccions d’un assistent, pendent d’aprovació. Encara no ha canviat res." >}}
@@ -43,7 +43,7 @@ La targeta mostra els camps clau i, quan la teva organització té un model peti
 
 També funciona escriure sí o no a la conversa. Si demanes una altra cosa mentre hi ha una proposta pendent, LAMB LEGATUS diu que la proposta encara espera i no fa res més en aquell torn. Si revisa una proposta, apareix una targeta nova: aprova la targeta que veus, no la que esperaves. On el connector de Moodle està activat, marca **Mode avançat** a la pàgina **El teu Moodle** per veure l’ordre exacta i la configuració nova completa a cada targeta.
 
-Aquestes accions s’executen sense targeta: llegir, xatejar amb un assistent per comprovar-lo, afegir, executar i avaluar proves, generar una rúbrica, obrir-te una pàgina de LAMB i llegir Moodle. Obrir una pàgina mai no l’omple ni l’envia.
+Aquestes accions s’executen sense targeta: llegir, xatejar amb un assistent per comprovar-lo, afegir, executar i avaluar proves, generar una rúbrica, obrir-te una pàgina de LAMB i llegir Moodle. Obrir una pàgina mai no l’omple ni l’envia. **A LAMB 0.9**, afegir, executar i avaluar proves ja no són en aquesta llista: cadascuna mostra una targeta, o un pla les cobreix en el mode Auto (consulta les [notes de la versió 0.9](/ca/releases/0.9/#legatus-auto)).
 
 El motiu és la responsabilitat. Tu respons del que fan servir els teus estudiants, així que el canvi que aproves és el canvi que fa LAMB, i el pots veure abans que passi.
 

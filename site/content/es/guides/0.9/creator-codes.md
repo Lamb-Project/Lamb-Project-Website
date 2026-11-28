@@ -56,7 +56,7 @@ Dónde aparece el texto depende de cómo esté conectado el LMS:
 
    {{< capture src="/images/guides/0.9/creator-codes-activity.png" alt="LAMB Activity Setup del curso Databases 101: la organización Tutorial University: Engineering con un asistente publicado, el enlace Add an organization with a creator code, el botón Open LAMB Creator, un tipo de actividad, AI Chat Activity, y el asistente databases_tutor marcado" caption="De vuelta en la actividad, con un asistente publicado: se puede crear una actividad de chat. Datos de demostración." details="#screenshots" >}}
 
-La página muestra solo lo que puedes crear, y oculta el resto. Mientras no publiques un asistente, dice que todavía no se puede crear nada en la organización. **File Evaluation** aparece cuando uno de tus asistentes publicados tiene una rúbrica. **LLM access** aparece cuando tu organización lo ha configurado y tu asignación deja margen.
+La página muestra solo lo que puedes crear, y oculta el resto. Mientras no publiques un asistente, dice que todavía no se puede crear nada en la organización. **Supervised Assessment** (Evaluación supervisada; File Evaluation en LAMB 0.8) aparece cuando uno de tus asistentes publicados tiene una rúbrica. **LLM access** aparece cuando tu organización lo ha configurado y tu asignación deja margen.
 
 El código se pide una sola vez. Desde entonces, abrir esta o cualquier otra actividad de LAMB desde el mismo LMS te lleva a la actividad.
 

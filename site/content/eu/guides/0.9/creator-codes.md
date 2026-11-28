@@ -56,7 +56,7 @@ Testua non agertzen den LMSa nola konektatuta dagoen araberakoa da:
 
    {{< capture src="/images/guides/0.9/creator-codes-activity.png" alt="Databases 101 ikastaroaren LAMB Activity Setup orria: Tutorial University: Engineering erakundea argitaratutako laguntzaile batekin, Add an organization with a creator code esteka, Open LAMB Creator botoia, jarduera mota bat, AI Chat Activity, eta databases_tutor laguntzailea markatuta" caption="Jardueran berriro, laguntzaile bat argitaratuta: txat-jarduera bat sor daiteke. Erakusteko datuak." details="#screenshots" >}}
 
-Orriak sor dezakezuna bakarrik erakusten du, eta gainerakoa ezkutatzen du. Laguntzaile bat argitaratu arte, erakundean oraindik ezin dela ezer sortu dio. **File Evaluation** agertzen da zure argitaratutako laguntzaileetako batek errubrika bat duenean. **LLM access** agertzen da zure erakundeak konfiguratu duenean eta zure esleipenak tartea uzten duenean.
+Orriak sor dezakezuna bakarrik erakusten du, eta gainerakoa ezkutatzen du. Laguntzaile bat argitaratu arte, erakundean oraindik ezin dela ezer sortu dio. **Supervised Assessment** (Ebaluazio gainbegiratua; File Evaluation LAMB 0.8n) agertzen da zure argitaratutako laguntzaileetako batek errubrika bat duenean. **LLM access** agertzen da zure erakundeak konfiguratu duenean eta zure esleipenak tartea uzten duenean.
 
 Kodea behin bakarrik eskatzen da. Handik aurrera, LMS beretik jarduera hau edo LAMBen beste edozein jarduera irekitzeak jarduerara eramaten zaitu.
 

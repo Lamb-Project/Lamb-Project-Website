@@ -22,7 +22,7 @@ The panel header has **New conversation**, **History** and **Learning scenarios*
 
 1. **Create an assistant.** "Create an assistant called Stats Tutor for first-year students that answers only from my Statistics notes knowledge base." LAMB LEGATUS proposes the assistant and shows a card with a **Create** button.
 2. **Improve its instructions.** "Change Stats Tutor's instructions so it gives hints instead of full solutions." The card says the instructions will be updated and offers **Approve**, **Edit proposal** and **Cancel**.
-3. **Test it.** "Generate three test cases for Stats Tutor and tell me which answers ignore the notes." It proposes cases, saves them when you agree, and can run and evaluate them. Saving and running tests needs no approval card.
+3. **Test it.** "Generate three test cases for Stats Tutor and tell me which answers ignore the notes." It proposes cases, saves them when you agree, and can run and evaluate them. Saving and running tests needs no approval card. **In LAMB 0.9** saving, running and evaluating tests each ask for your approval; in Auto mode one plan can cover them with one approval.
 4. **Use your Moodle course.** If your organization has enabled the Moodle connector and you have connected your account: "Create a knowledge base called Unit 1 readings from the Readings folder in my Moodle course." See [Connect LAMB and Moodle](/en/guides/0.8/moodle/).
 
 {{< capture src="/images/guides/legatus-improve-prompt.png" alt="LAMB LEGATUS approval card for updating an assistant's instructions" caption="A proposal to update an assistant's instructions, waiting for approval. Nothing has changed yet." >}}
@@ -43,7 +43,7 @@ The card shows the key fields and, when your organization has a small, fast mode
 
 Typing yes or no in the conversation also works. If you ask for something else while a proposal is waiting, LAMB LEGATUS says the proposal is still waiting and does nothing else in that turn. If it revises a proposal, a new card appears: approve the card you see, not the one you expected. Where the Moodle connector is enabled, tick **Advanced mode** on the Your Moodle page to see the exact command and the full new configuration on each card.
 
-These actions run without a card: reading, chatting with an assistant to check it, adding, running and evaluating tests, generating a rubric, opening a LAMB page for you, and reading Moodle. Opening a page never fills it in or submits it.
+These actions run without a card: reading, chatting with an assistant to check it, adding, running and evaluating tests, generating a rubric, opening a LAMB page for you, and reading Moodle. Opening a page never fills it in or submits it. **In LAMB 0.9** adding, running and evaluating tests have left this list: each shows a card, or one plan covers them in Auto mode (see the [0.9 release notes](/en/releases/0.9/#legatus-auto)).
 
 The reason is accountability. You are responsible for what your students use, so the change you approve is the change LAMB makes, and you can see it before it happens.
 

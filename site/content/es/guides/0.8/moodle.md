@@ -50,7 +50,7 @@ Los pasos siguientes configuran la herramienta de actividades de LAMB una sola v
 
 {{< capture src="/images/guides/moodle-add-activity.png" alt="Formulario de nueva Herramienta externa de Moodle con el nombre de actividad Research Methods helper" caption="Nombre de la nueva actividad en el curso de demostración, 17 de octubre de 2026." >}}
 
-3. El primer lanzamiento de un docente abre **LAMB Activity Setup** para ese curso. Elige el tipo de actividad: **AI Chat Activity** o **File Evaluation**. **LLM access** también aparece cuando tu organización ha configurado el acceso a modelos para los estudiantes.
+3. El primer lanzamiento de un docente abre **LAMB Activity Setup** para ese curso. Elige el tipo de actividad: **AI Chat Activity** o **File Evaluation** (en LAMB 0.9 se llama **Supervised Assessment**, Evaluación supervisada). **LLM access** también aparece cuando tu organización ha configurado el acceso a modelos para los estudiantes.
 4. Selecciona los asistentes que pueden usar los estudiantes. Aquí solo aparecen asistentes publicados, así que publícalos antes en LAMB. Para File Evaluation, cada asistente seleccionado necesita una rúbrica (procesador RAG "Rubric RAG", que se elige al crear el asistente), y la actividad necesita un título y una fecha límite.
 5. Decide sobre **Allow instructors to review chat transcripts**. Si lo activas, los docentes pueden leer las conversaciones de los estudiantes con el nombre de cada estudiante, y a los estudiantes se les avisa la primera vez que abren el chat. Esta opción no se puede cambiar después de la configuración.
 6. Elige **Save & Launch**. Llegas a la vista de docente de la actividad, con sus estudiantes, chats, asistentes y registro de accesos.
@@ -64,6 +64,23 @@ Los pasos siguientes configuran la herramienta de actividades de LAMB una sola v
 Para configurar una actividad, el docente ya debe tener una cuenta de LAMB. LAMB la encuentra por el correo electrónico que envía Moodle, o por la cuenta que se creó cuando el docente usó por primera vez el acceso a Creator desde Moodle.
 
 **En LAMB 0.9** una cuenta con contraseña no se asocia por el correo. El docente obtiene su cuenta de una de dos maneras: abriendo una vez desde Moodle el enlace a Creator de la organización (la tercera vía de entrada de la tabla anterior), o introduciendo un código de creador en el primer lanzamiento de una actividad. Un docente que tiene cuentas así en varias organizaciones elige entre ellas en la página de configuración. Consulta [Da a los docentes su cuenta con un código de creador](/es/guides/0.9/creator-codes/).
+
+### Devolución de calificaciones: qué necesita {#grade-return}
+
+Las calificaciones van de LAMB a Moodle cuando el docente las envía desde una actividad File Evaluation. Deben cumplirse tres cosas:
+
+1. **La actividad de Moodle acepta calificaciones,** como se configura en los dos apartados anteriores.
+2. **El estudiante abrió la actividad desde Moodle después de que se permitieran las calificaciones.** Moodle indica a LAMB adónde va la calificación de un estudiante cuando ese estudiante abre la actividad. Un estudiante que entregó antes de que se permitieran las calificaciones abre de nuevo la actividad y, en LAMB 0.8, vuelve a entregar.
+3. **El servidor de LAMB puede llegar a Moodle.** Enviar una calificación es una llamada del servidor de LAMB a la dirección que Moodle anuncia, que es la dirección del propio sitio Moodle. No pasa por el navegador del docente. Un Moodle en `localhost`, o en una red a la que el servidor de LAMB no llega, no recibe calificaciones.
+
+### Si algo falla {#if-something-fails}
+
+| Qué ves | Qué significa | Qué hacer |
+|---|---|---|
+| `Invalid consumer key` al abrir la actividad | La clave de la herramienta en Moodle no es la que LAMB espera. La clave guardada en **LTI Settings** de LAMB sustituye a la del archivo de configuración del servidor. | Copia en la herramienta de Moodle la clave y el secreto que muestra LTI Settings de LAMB. |
+| `Invalid OAuth signature` al abrir la actividad | El secreto de la herramienta en Moodle no es el de LAMB. Con menos frecuencia, un proxy delante de LAMB no transmite la dirección pública de LAMB. | Comprueba primero el secreto. |
+| `No lis_outcome_service_url on activity` al enviar calificaciones | Moodle no indicó a LAMB adónde enviar las calificaciones de esta actividad. | Permite que la herramienta envíe calificaciones y abre la actividad una vez desde Moodle. |
+| `Connection error` al enviar calificaciones | El servidor de LAMB no puede llegar a la dirección de Moodle. | Da a Moodle una dirección de sitio a la que el servidor de LAMB pueda llegar. |
 
 ### Las otras dos vías, en breve {#the-other-two-paths-in-brief}
 

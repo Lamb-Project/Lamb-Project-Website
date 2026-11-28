@@ -44,7 +44,7 @@ Una institució pot configurar l’eina d’activitats de LAMB al seu LMS. El pr
 La versió candidata 0.8 inclou mòduls d’activitat de xat, d’avaluació de fitxers i LLM access. Les opcions disponibles per a un docent depenen de la instal·lació i de la seva configuració. Fes servir les instruccions exactes que et doni l’administrador per al mòdul seleccionat.
 
 - **Xat:** selecciona els assistents publicats previstos i revisa els paràmetres de visibilitat de les converses.
-- **Avaluació de fitxers:** comprova la tasca, els requisits de lliurament, la rúbrica i la revisió del docent abans que es retorni cap qualificació.
+- **Avaluació de fitxers:** comprova la tasca, els requisits de lliurament, la rúbrica i la revisió del docent abans que es retorni cap qualificació. **A LAMB 0.9** aquesta activitat es diu **Supervised Assessment** (Avaluació supervisada).
 - **LLM access:** confirma que l’organització ha configurat l’accés als models i que l’assignació i l’horari del curs corresponen a l’activitat prevista.
 
 Abans que la facin servir els estudiants, prova tant la vista del docent com la de l’estudiant. Per a l’avaluació, comprova la qualificació resultant a l’LMS, a més del llançament. Per a l’accés als models, comprova que l’eina de l’estudiant pot fer una petició autoritzada dins de les condicions configurades.

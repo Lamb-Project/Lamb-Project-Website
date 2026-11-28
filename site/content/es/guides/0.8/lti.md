@@ -44,7 +44,7 @@ Una institución puede configurar la herramienta de actividades de LAMB en su LM
 La versión candidata 0.8 incluye módulos de actividad de chat, de evaluación de archivos y LLM access. Las opciones disponibles para un docente dependen de la instalación y de su configuración. Usa las instrucciones exactas que te proporcione tu administrador para el módulo elegido.
 
 - **Chat:** selecciona los asistentes publicados previstos y revisa los ajustes de visibilidad de las conversaciones.
-- **Evaluación de archivos:** comprueba la tarea, los requisitos de entrega, la rúbrica y la revisión del docente antes de devolver ninguna calificación.
+- **Evaluación de archivos:** comprueba la tarea, los requisitos de entrega, la rúbrica y la revisión del docente antes de devolver ninguna calificación. **En LAMB 0.9** esta actividad se llama **Supervised Assessment** (Evaluación supervisada).
 - **LLM access:** confirma que la organización ha configurado el acceso a modelos y que la asignación y el horario del curso corresponden a la actividad prevista.
 
 Antes de que la usen los estudiantes, prueba tanto la vista de docente como la de estudiante. En la evaluación, comprueba la calificación resultante en el LMS además del lanzamiento. En el acceso a modelos, comprueba que la herramienta del estudiante puede hacer una solicitud autorizada dentro de las condiciones configuradas.

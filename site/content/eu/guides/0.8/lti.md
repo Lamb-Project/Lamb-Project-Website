@@ -44,7 +44,7 @@ Instituzio batek LAMBen jarduera-tresna konfigura dezake bere LMSan. Irakasleare
 0.8 hautagaiak txat-, fitxategien ebaluazio- eta LLM sarbide-jarduerako moduluak ditu. Irakasle batek dituen aukerak instalazioaren eta haren konfigurazioaren araberakoak dira. Erabili zure administratzaileak hautatutako modulurako ematen dituen jarraibide zehatzak.
 
 - **Txata:** hautatu aurreikusitako argitaratutako laguntzaileak eta berrikusi elkarrizketen ikusgarritasun-ezarpenak.
-- **Fitxategien ebaluazioa:** egiaztatu zeregina, bidalketaren baldintzak, errubrika eta irakaslearen berrikuspena, kalifikaziorik itzuli aurretik.
+- **Fitxategien ebaluazioa:** egiaztatu zeregina, bidalketaren baldintzak, errubrika eta irakaslearen berrikuspena, kalifikaziorik itzuli aurretik. **LAMB 0.9n** jarduera honek **Supervised Assessment** (Ebaluazio gainbegiratua) du izena.
 - **LLM sarbidea:** berretsi erakundeak eredu-sarbidea konfiguratu duela eta ikastaroaren kuota eta ordutegia aurreikusitako jarduerarekin bat datozela.
 
 Ikasleek erabili aurretik, probatu irakaslearen ikuspegia eta ikaslearena. Ebaluaziorako, egiaztatu LMSan sortutako kalifikazioa, baita abiaraztea ere. Eredu-sarbiderako, egiaztatu ikaslearen tresnak baimendutako eskaera bat egin dezakeela konfiguratutako baldintzen barruan.

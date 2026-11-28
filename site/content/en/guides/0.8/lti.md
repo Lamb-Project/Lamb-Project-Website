@@ -44,7 +44,7 @@ An institution can configure the LAMB activity tool in its LMS. The first instru
 The 0.8 candidate includes chat, file-evaluation and LLM-access activity modules. The options available to a teacher depend on the installation and its configuration. Use the exact instructions your administrator provides for the selected module.
 
 - **Chat:** select the intended published assistants and review conversation-visibility settings.
-- **File evaluation:** check the task, submission requirements, rubric and instructor review before any grade is returned.
+- **File evaluation:** check the task, submission requirements, rubric and instructor review before any grade is returned. **In LAMB 0.9** this activity is called **Supervised Assessment**.
 - **LLM access:** confirm that the organization has configured model access and that the course allowance and schedule match the intended activity.
 
 Before student use, test both the instructor and learner views. For assessment, check the resulting LMS grade as well as the launch. For model access, check that the learner's tool can make an authorized request within the configured conditions.

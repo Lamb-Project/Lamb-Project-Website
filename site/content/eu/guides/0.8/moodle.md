@@ -50,7 +50,7 @@ Hurrengo urratsek LAMBen jarduera-tresna behin konfiguratzen dute Moodle gune os
 
 {{< capture src="/images/guides/moodle-add-activity.png" alt="Moodleren External tool berriaren formularioa, Research Methods helper jarduera-izenarekin" caption="Jarduera berriari izena ematen erakustaldiko ikastaroan, 2026ko urriaren 17a." >}}
 
-3. Irakasle batek lehen aldiz abiarazten duenean, ikastaro horretarako **LAMB Activity Setup** irekitzen da. Aukeratu jarduera mota: **AI Chat Activity** edo **File Evaluation**. **LLM access** ere agertzen da zure erakundeak ikasleentzako eredu-sarbidea konfiguratu duenean.
+3. Irakasle batek lehen aldiz abiarazten duenean, ikastaro horretarako **LAMB Activity Setup** irekitzen da. Aukeratu jarduera mota: **AI Chat Activity** edo **File Evaluation** (LAMB 0.9n **Supervised Assessment** du izena, Ebaluazio gainbegiratua). **LLM access** ere agertzen da zure erakundeak ikasleentzako eredu-sarbidea konfiguratu duenean.
 4. Hautatu ikasleek erabil ditzaketen laguntzaileak. Argitaratutako laguntzaileak bakarrik agertzen dira hemen; beraz, argitaratu itzazu lehenik LAMBen. File Evaluation jardueran, hautatutako laguntzaile bakoitzak errubrika bat behar du (RAG prozesatzailea "Rubric RAG", laguntzailea sortzean aukeratua), eta jarduerak izenburua eta epemuga behar ditu.
 5. Erabaki **Allow instructors to review chat transcripts** aukera. Aktibatzen baduzu, irakasleek ikasleen elkarrizketak irakur ditzakete ikasle bakoitzaren izenarekin, eta ikasleei txata lehen aldiz irekitzen dutenean jakinarazten zaie. Aukera hau ezin da aldatu konfiguratu ondoren.
 6. Aukeratu **Save & Launch**. Jardueraren irakasle-ikuspegira iristen zara, bere ikasleekin, txatekin, laguntzaileekin eta sarbide-erregistroarekin.
@@ -64,6 +64,23 @@ Hurrengo urratsek LAMBen jarduera-tresna behin konfiguratzen dute Moodle gune os
 Irakasle batek LAMB kontua izan behar du dagoeneko jarduera bat konfiguratzeko. LAMBek Moodlek bidaltzen duen posta elektronikoaren bidez aurkitzen du, edo irakasleak Moodletik Creator sarbidea lehen aldiz erabili zuenean sortu zen kontuaren bidez.
 
 **LAMB 0.9 bertsioan** pasahitzdun kontu bat ez da postaren bidez lotzen. Irakasleak bi modutan lor dezake kontua: Moodletik erakundearen Creator esteka behin irekiz (goiko taulako hirugarren sarbide-bidea), edo jarduera bat lehen aldiz abiaraztean sortzaile-kode bat sartuz. Horrelako kontuak hainbat erakundetan dituen irakasleak konfigurazio-orrian aukeratzen du haien artean. Ikus [Eman irakasleei beren kontua sortzaile-kode batekin](/eu/guides/0.9/creator-codes/).
+
+### Kalifikazioak itzultzea: zer behar den {#grade-return}
+
+Kalifikazioak LAMBetik Moodlera doaz irakasleak File Evaluation jarduera batetik bidaltzen dituenean. Hiru gauza bete behar dira:
+
+1. **Moodleko jarduerak kalifikazioak onartzen ditu,** aurreko bi ataletan konfiguratzen den bezala.
+2. **Ikasleak Moodletik ireki zuen jarduera, kalifikazioak baimendu ondoren.** Ikasle batek jarduera irekitzen duenean esaten dio Moodlek LAMBi nora doan ikasle horren kalifikazioa. Kalifikazioak baimendu aurretik bidali zuen ikasleak jarduera berriro irekitzen du eta, LAMB 0.8n, berriro bidaltzen du.
+3. **LAMBen zerbitzaria Moodlera irits daiteke.** Kalifikazio bat bidaltzea LAMBen zerbitzariak Moodlek iragartzen duen helbidera egiten duen dei bat da; helbide hori Moodle gunearen beraren helbidea da. Ez da irakaslearen nabigatzailetik pasatzen. `localhost`-en dagoen Moodle batek, edo LAMBen zerbitzaria iristen ez den sare batean dagoenak, ez du kalifikaziorik jasotzen.
+
+### Zerbaitek huts egiten badu {#if-something-fails}
+
+| Zer ikusten duzun | Zer esan nahi duen | Zer egin |
+|---|---|---|
+| `Invalid consumer key` jarduera irekitzean | Moodleko tresnaren gakoa ez da LAMBek espero duena. LAMBeko **LTI Settings** atalean gordetako gakoak zerbitzariaren konfigurazio-fitxategikoa ordezkatzen du. | Kopiatu Moodleko tresnan LAMBeko LTI Settings atalak erakusten dituen gakoa eta sekretua. |
+| `Invalid OAuth signature` jarduera irekitzean | Moodleko tresnaren sekretua ez da LAMBena. Gutxiagotan, LAMBen aurreko proxy batek ez du LAMBen helbide publikoa pasatzen. | Egiaztatu lehenik sekretua. |
+| `No lis_outcome_service_url on activity` kalifikazioak bidaltzean | Moodlek ez zion LAMBi esan nora bidali jarduera honen kalifikazioak. | Baimendu tresnak kalifikazioak bidaltzea, eta ireki jarduera behin Moodletik. |
+| `Connection error` kalifikazioak bidaltzean | LAMBen zerbitzaria ezin da Moodleren helbidera iritsi. | Eman Moodleri LAMBen zerbitzaria irits daitekeen gune-helbide bat. |
 
 ### Beste bi bideak, laburki {#the-other-two-paths-in-brief}
 

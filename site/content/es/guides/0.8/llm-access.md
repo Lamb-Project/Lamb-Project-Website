@@ -12,7 +12,7 @@ Las capturas proceden de una ejecución automatizada en LAMB 0.8 el 16 de octubr
 
 ## Antes de empezar {#before-you-start}
 
-El administrador del sistema ha desplegado la pasarela que incluye LAMB 0.8 como complemento opcional y ha conectado tu organización a ella. Las pantallas de administración llaman a la pasarela **Proxy**. En la pestaña **LLM access**, la línea **Proxy** indica **connected, reachable** y **Models the proxy serves** muestra sus modelos. Si indica "not connected", pregunta a tu administrador del sistema.
+El administrador del sistema ha desplegado la pasarela que incluye LAMB 0.8 como complemento opcional ([cómo desplegarla](https://github.com/Lamb-Project/lamb/blob/main/Documentation/installation/token-dealer.md), en inglés) y ha conectado tu organización a ella. Las pantallas de administración llaman a la pasarela **Proxy**. En la pestaña **LLM access**, la línea **Proxy** indica **connected, reachable** y **Models the proxy serves** muestra sus modelos. Si indica "not connected", pregunta a tu administrador del sistema.
 
 Los docentes necesitan una cuenta de LAMB en la organización antes de poder configurar una actividad de LAMB en un curso: abren una vez, desde el LMS, el enlace de LAMB Creator de la organización. En LAMB 0.9, un [código de creador](/es/guides/0.9/creator-codes/) introducido en el primer lanzamiento de una actividad da la misma cuenta. [Elige tu vía de entrada desde el LMS](/es/guides/0.8/lti/) explica los enlaces.
 

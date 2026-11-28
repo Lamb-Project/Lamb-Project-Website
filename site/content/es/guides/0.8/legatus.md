@@ -22,7 +22,7 @@ La cabecera del panel tiene **New conversation**, **History** y **Escenarios de 
 
 1. **Crea un asistente.** "Crea un asistente llamado Stats Tutor para estudiantes de primer curso que responda solo a partir de mi base de conocimiento Statistics notes." LAMB LEGATUS propone el asistente y muestra una tarjeta con un botón **Crear**.
 2. **Mejora sus instrucciones.** "Cambia las instrucciones de Stats Tutor para que dé pistas en lugar de soluciones completas." La tarjeta indica que se actualizarán las instrucciones y ofrece **Aprobar**, **Editar propuesta** y **Cancelar**.
-3. **Pruébalo.** "Genera tres casos de prueba para Stats Tutor y dime qué respuestas no tienen en cuenta los apuntes." Propone casos, los guarda cuando estás de acuerdo, y puede ejecutarlos y evaluarlos. Guardar y ejecutar pruebas no necesita tarjeta de aprobación.
+3. **Pruébalo.** "Genera tres casos de prueba para Stats Tutor y dime qué respuestas no tienen en cuenta los apuntes." Propone casos, los guarda cuando estás de acuerdo, y puede ejecutarlos y evaluarlos. Guardar y ejecutar pruebas no necesita tarjeta de aprobación. **En LAMB 0.9**, guardar, ejecutar y evaluar pruebas piden cada una tu aprobación; en el modo Auto un solo plan puede cubrirlas con una aprobación.
 4. **Usa tu curso de Moodle.** Si tu organización ha activado el conector de Moodle y has conectado tu cuenta: "Crea una base de conocimiento llamada Unit 1 readings a partir de la carpeta Readings de mi curso de Moodle." Consulta [Conecta LAMB y Moodle](/es/guides/0.8/moodle/).
 
 {{< capture src="/images/guides/legatus-improve-prompt.png" alt="Tarjeta de aprobación de LAMB LEGATUS para actualizar las instrucciones de un asistente" caption="Una propuesta para actualizar las instrucciones de un asistente, pendiente de aprobación. Todavía no ha cambiado nada." >}}
@@ -43,7 +43,7 @@ La tarjeta muestra los campos clave y, cuando tu organización tiene un modelo p
 
 También funciona escribir sí o no en la conversación. Si pides otra cosa mientras hay una propuesta pendiente, LAMB LEGATUS te dice que la propuesta sigue esperando y no hace nada más en ese turno. Si revisa una propuesta, aparece una tarjeta nueva: aprueba la tarjeta que ves, no la que esperabas. Donde el conector de Moodle está activado, marca **Modo avanzado** en la página Tu Moodle para ver en cada tarjeta el comando exacto y la nueva configuración completa.
 
-Estas acciones se ejecutan sin tarjeta: leer, chatear con un asistente para comprobarlo, añadir, ejecutar y evaluar pruebas, generar una rúbrica, abrirte una página de LAMB y leer Moodle. Abrir una página nunca la rellena ni la envía.
+Estas acciones se ejecutan sin tarjeta: leer, chatear con un asistente para comprobarlo, añadir, ejecutar y evaluar pruebas, generar una rúbrica, abrirte una página de LAMB y leer Moodle. Abrir una página nunca la rellena ni la envía. **En LAMB 0.9**, añadir, ejecutar y evaluar pruebas ya no están en esta lista: cada una muestra una tarjeta, o un plan las cubre en el modo Auto (consulta las [notas de la versión 0.9](/es/releases/0.9/#legatus-auto)).
 
 El motivo es la rendición de cuentas. Tú eres responsable de lo que usan tus estudiantes, así que el cambio que apruebas es el cambio que hace LAMB, y puedes verlo antes de que ocurra.
 
