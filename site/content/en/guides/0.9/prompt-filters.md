@@ -62,11 +62,12 @@ The screenshots are real captures of the 0.9 release candidate with an invented 
 ## With LAMB LEGATUS or the command line {#legatus-cli}
 
 - **LAMB LEGATUS:** ask it, for example, "Turn on random values for client_interview". It proposes the change and waits for your approval. "Turn off random values" works the same way.
-- **Command line:** `lamb assistant create` and `lamb assistant update` take `--random-filter` to switch the filter on and `--no-random-filter` to switch it off:
+- **Command line:** `lamb assistant create` and `lamb assistant update` take `--random-filter` to switch the filter on and `--no-random-filter` to switch it off, and `lamb assistant preview-filters` shows one possible draw, as **Preview sample** does:
 
   ```text
   lamb assistant update 42 --system-prompt 'Client age: {{RANDOM:25-70}}' --random-filter
   lamb assistant update 42 --no-random-filter
+  lamb assistant preview-filters 42
   ```
 
 ## What it does not do yet {#limits}

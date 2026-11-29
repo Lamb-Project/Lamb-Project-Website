@@ -62,11 +62,12 @@ Pantaila-argazkiak benetakoak dira, 0.9 hautagai-bertsioarenak, asmatutako eraku
 ## LAMB LEGATUSekin edo komando-lerroarekin {#legatus-cli}
 
 - **LAMB LEGATUS:** eskatu, adibidez: "Aktibatu ausazko balioak client_interview laguntzailean". Aldaketa proposatzen du eta zure onarpenaren zain geratzen da. "Desaktibatu ausazko balioak" berdin dabil.
-- **Komando-lerroa:** `lamb assistant create` eta `lamb assistant update` komandoek `--random-filter` onartzen dute iragazkia aktibatzeko eta `--no-random-filter` desaktibatzeko:
+- **Komando-lerroa:** `lamb assistant create` eta `lamb assistant update` komandoek `--random-filter` onartzen dute iragazkia aktibatzeko eta `--no-random-filter` desaktibatzeko, eta `lamb assistant preview-filters` komandoak zozketa posible bat erakusten du, **Ikusi adibidea** botoiak bezala:
 
   ```text
   lamb assistant update 42 --system-prompt 'Client age: {{RANDOM:25-70}}' --random-filter
   lamb assistant update 42 --no-random-filter
+  lamb assistant preview-filters 42
   ```
 
 ## Oraindik egiten ez duena {#limits}

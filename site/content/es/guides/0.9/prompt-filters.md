@@ -62,11 +62,12 @@ Las capturas son reales, de la versión candidata 0.9, con una organización y u
 ## Con LAMB LEGATUS o la línea de comandos {#legatus-cli}
 
 - **LAMB LEGATUS:** pídeselo, por ejemplo: "Activa los valores aleatorios en client_interview". Propone el cambio y espera tu aprobación. "Desactiva los valores aleatorios" funciona igual.
-- **Línea de comandos:** `lamb assistant create` y `lamb assistant update` aceptan `--random-filter` para activar el filtro y `--no-random-filter` para desactivarlo:
+- **Línea de comandos:** `lamb assistant create` y `lamb assistant update` aceptan `--random-filter` para activar el filtro y `--no-random-filter` para desactivarlo, y `lamb assistant preview-filters` muestra un sorteo posible, como **Ver ejemplo**:
 
   ```text
   lamb assistant update 42 --system-prompt 'Client age: {{RANDOM:25-70}}' --random-filter
   lamb assistant update 42 --no-random-filter
+  lamb assistant preview-filters 42
   ```
 
 ## Lo que todavía no hace {#limits}
