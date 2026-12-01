@@ -15,7 +15,7 @@ Fes servir la [línia de codi font de LAMB 0.8](https://github.com/Lamb-Project/
 Les referències següents apunten a la versió candidata revisada per a aquesta edició, `ee28560e`:
 
 - [Instruccions d’instal·lació amb Docker](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployLocal.md).
-- [Referència de desplegament en producció](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployNext.md).
+- [Desplegament en producció a Hetzner Cloud](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployNext.md).
 - [README del repositori](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/README.md).
 
 Alguns documents de desplegament conserven el nom **LAMB NEXT**. Fes servir els fitxers i la configuració de la revisió seleccionada en lloc de tractar aquest nom com una versió diferent. La branca per defecte de la guia general d’instal·lació no substitueix la selecció explícita de la versió candidata 0.8.

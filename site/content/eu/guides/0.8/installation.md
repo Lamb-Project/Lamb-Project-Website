@@ -15,7 +15,7 @@ Erabili [LAMB 0.8 iturburu-lerroa](https://github.com/Lamb-Project/lamb/tree/v0.
 Beheko erreferentziak edizio honetarako aztertutako hautagaiari lotuta daude, `ee28560e`:
 
 - [Docker bidezko instalazio-jarraibideak](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployLocal.md).
-- [Ekoizpen-hedapenerako erreferentzia](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployNext.md).
+- [Ekoizpeneko hedapena Hetzner Cloud-en](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployNext.md).
 - [Biltegiaren README fitxategia](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/README.md).
 
 Hedapen-dokumentu batzuek **LAMB NEXT** izena gordetzen dute. Erabili hautatutako berrikuspenaren fitxategiak eta konfigurazioa, izen hori beste bertsio bat balitz bezala hartu gabe. Instalazio-gida orokorraren adar lehenetsiak ez du ordezten 0.8 hautagaia esplizituki hautatzea.

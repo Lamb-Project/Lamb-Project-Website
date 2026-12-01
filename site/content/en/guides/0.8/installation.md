@@ -15,7 +15,7 @@ Use the [LAMB 0.8 source line](https://github.com/Lamb-Project/lamb/tree/v0.8). 
 The references below are pinned to the candidate reviewed for this edition, `ee28560e`:
 
 - [Docker installation instructions](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployLocal.md).
-- [Production deployment reference](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployNext.md).
+- [Production deployment on Hetzner Cloud](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployNext.md).
 - [Repository README](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/README.md).
 
 Some deployment documents retain the name **LAMB NEXT**. Use the selected revision's files and configuration rather than treating that name as a different release. The general installation guide's default branch is not a substitute for selecting the 0.8 candidate explicitly.
