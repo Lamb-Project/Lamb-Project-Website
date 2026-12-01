@@ -15,7 +15,7 @@ Usa la [línea de código fuente de LAMB 0.8](https://github.com/Lamb-Project/la
 Las referencias siguientes están fijadas a la candidata revisada para esta edición, `ee28560e`:
 
 - [Instrucciones de instalación con Docker](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployLocal.md).
-- [Referencia de despliegue en producción](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployNext.md).
+- [Despliegue en producción en Hetzner Cloud](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployNext.md).
 - [README del repositorio](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/README.md).
 
 Algunos documentos de despliegue conservan el nombre **LAMB NEXT**. Usa los archivos y la configuración de la revisión elegida en lugar de tratar ese nombre como si fuera otra versión. La rama predeterminada de la guía general de instalación no sustituye a elegir explícitamente la candidata 0.8.
