@@ -15,7 +15,7 @@ El teu docent o la teva institució et proporciona l’enllaç a la teva activit
 
 No cal que creïs un compte a cap empresa d’IA per fer servir una activitat de LAMB. Hi entres des del teu curs.
 
-**Fas servir LAMB 0.9?** [Obre el xat del curs](/ca/guides/0.9/student-chat/), [lliura un PDF](/ca/guides/0.9/supervised-assessment/#submit) o [uneix-te a un equip](/ca/guides/0.9/teams/).
+**[Guia de l’estudiant de LAMB 0.9](/ca/guides/0.9/student-activities/)** · [Xat](/ca/guides/0.9/student-chat/) · [Lliurar un PDF](/ca/guides/0.9/student-submission/) · [Entrar en un taller](/ca/guides/0.9/student-workshop/) · [Fer servir una clau del curs](/ca/guides/0.9/student-key/)
 
 ## Què vol oferir-te LAMB {#what-lamb-is-designed-to-give-you}
 

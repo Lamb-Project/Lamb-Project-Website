@@ -2,14 +2,16 @@
 title: "Organiza una evaluación supervisada"
 description: "Recoge un PDF desde el curso, revisa la nota y los comentarios del asistente y envía la calificación del docente a Moodle."
 translationKey: v09-supervised-assessment
-weight: 220
+weight: 370
+needs: "Un [evaluador probado](/es/guides/0.9/evaluator/), permiso para publicarlo y un curso de prueba con un estudiante matriculado."
+result: "Sabes qué ve el estudiante tras la revisión y si la nota llegó al libro de calificaciones del curso."
 ---
 
-**Avance de LAMB 0.9 · Profesorado y alumnado.** El estudiante entrega un PDF en una actividad del campus virtual. El docente decide cuándo evaluar, qué comentarios dar y cuándo enviar la nota. La propuesta del modelo queda en manos del equipo docente.
+Con **Evaluación supervisada** decides cuándo ejecutar la evaluación, qué comentarios dar y cuándo enviar la nota. La propuesta del modelo permanece en privado hasta que revisas el trabajo y decides qué compartir.
 
 ## Antes de abrir el curso {#before}
 
-- Pide a quien administra el campus que [conecte la herramienta de actividades](/es/guides/0.9/first-administration/#activity). Para devolver notas, habilita la calificación y permite que la herramienta externa envíe puntuaciones. Usa el mismo enlace de actividad para docentes y estudiantes.
+- Pide a quien administra el campus que conecte la herramienta de actividades. Para devolver notas, habilita la calificación y permite que la herramienta externa envíe puntuaciones. Usa el mismo enlace de actividad para docentes y estudiantes.
 - Prepara un [asistente publicado con una rúbrica](/es/guides/0.9/rubrics/). Comprueba el modelo y los permisos. La evaluación envía al modelo configurado el texto que extrae del PDF. Puede incluir nombres. Usa un servicio autorizado y elimina los datos personales innecesarios.
 - Prueba todo el ejercicio en un curso de prueba con otra cuenta de estudiante.
 
@@ -22,18 +24,11 @@ weight: 220
 
 {{< capture src="/es/guides/0.9/img/assessment-setup.png" alt="Ejercicio individual de tokenización con el enunciado ya incluido en el asistente y el plazo a las 17:00 en Madrid." caption="El docente ve la hora de Madrid. El mismo instante corresponde a las 11:00 en Bogotá el 21 de enero de 2029." details="#screenshots" >}}
 
-## Estudiante · Entrega el PDF {#submit}
+## Prepara una entrega de prueba {#submit}
 
-Revisa la portada, los encabezados y la firma antes de enviar el archivo. El modelo puede recibir nombres, apellidos, teléfonos y números de identificación incluidos en el texto extraído. Omite los que no exija la tarea. [Qué comprueba la institución](/es/privacy/).
+Facilita a la clase la [guía del estudiante para entregar un PDF](/es/guides/0.9/student-submission/). Explica qué datos identificativos deben omitir. Los nombres, teléfonos e identificadores del texto extraído pueden llegar al modelo. Revisa antes la [política de datos](/es/privacy/).
 
-1. Entra en la actividad desde el curso. Lee el enunciado y comprueba la hora límite local. Exporta un PDF con texto seleccionable. Para esta prueba usa un documento que solo diga `Output: 2`.
-2. Elige `tokens.pdf` y comprueba el nombre del archivo. Puedes añadir una nota al docente. Pulsa **Enviar** y espera la confirmación. Abre de nuevo la actividad para comprobar el archivo entregado.
-
-{{< capture src="/es/guides/0.9/img/assessment-submit.png" alt="El estudiante ha seleccionado tokens.pdf y puede añadir una nota antes de enviarlo." caption="Al elegir el archivo queda preparado. Envíalo y comprueba la confirmación." details="#screenshots" >}}
-
-- **Grupos.** Una persona sube el PDF y comparte el código de grupo en privado. Las demás eligen **Unirse al grupo** e introducen el código. Comprobad los nombres. Solo quien subió el archivo puede sustituirlo.
-- **Sustituciones.** Usa **Reemplazar entrega** solo cuando haga falta otra revisión. La nota anterior puede seguir en el libro de calificaciones hasta que el docente envíe la nueva.
-- **Archivos.** Solo se acepta un PDF real con extensión `.pdf`. Cambiar el nombre de un archivo de Word no sirve. Aquí no hay reconocimiento óptico de caracteres. Un escaneo necesita una capa de texto. Los límites de subida y del modelo dependen de la instalación y del proveedor. Si falla un informe largo, consulta esos límites con la administración.
+Para practicar la revisión, pide a un estudiante de prueba que entregue `tokens.pdf` con el texto `Output: 2` y nada más. Comprueba que ves el archivo en el panel docente. En trabajos de grupo revisa la lista de integrantes. Solo quien hizo la entrega puede sustituir el archivo.
 
 ## Docente · Revisa y guarda {#review}
 

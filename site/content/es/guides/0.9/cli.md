@@ -2,17 +2,19 @@
 title: "Usa Creator desde la línea de órdenes"
 description: "Identifica las credenciales adecuadas y consulta tus recursos sin modificarlos."
 translationKey: v09-cli
-weight: 320
+weight: 220
+needs: "Un terminal, una dirección de LAMB y una cuenta de Creator con contraseña."
+result: "La línea de comandos identifica al usuario correcto y enumera los mismos asistentes que Creator."
 ---
 
 ## Elige el acceso adecuado {#choose}
 
 - Para consultar tus asistentes desde el terminal, usa la CLI de LAMB con una cuenta de Creator que admita contraseña. Si solo tienes acceso desde el curso, sigue en Creator o consulta las opciones de cuenta con la administración.
-- Si una aplicación llama a un asistente publicado, usa una [clave de API limitada](/es/guides/0.9/learning-tool/#key). Si un estudiante conecta un cliente externo a un modelo, usa el [acceso del curso a modelos](/es/guides/0.9/llm-access/#learner).
+- Si una aplicación llama a un asistente publicado, usa una [clave de API limitada](/es/guides/0.9/learning-tool/#key).
 
 ## Instala esta versión {#install}
 
-Desde la [copia del código correspondiente](/es/guides/0.9/installation/#fresh), con Python 3.10 o posterior y `uv` en macOS o Linux, ejecuta estas órdenes en el terminal. Puedes usar una instalación existente sin arrancar un servidor local.
+Desde la [copia del código correspondiente](https://github.com/Lamb-Project/lamb/tree/d6c85bdf54a0f55811dae7ba26eebc3315758cd5), con Python 3.10 o posterior y `uv` en macOS o Linux, ejecuta estas órdenes en el terminal. Puedes usar una instalación existente sin arrancar un servidor local.
 
 ```sh
 cd lamb-cli

@@ -15,7 +15,7 @@ Tu docente o tu institución te proporciona el enlace a tu actividad, normalment
 
 No necesitas crear una cuenta en ninguna empresa de IA para usar una actividad de LAMB. Entras a través de tu curso.
 
-**¿Usas LAMB 0.9?** [Abre el chat del curso](/es/guides/0.9/student-chat/), [entrega un PDF](/es/guides/0.9/supervised-assessment/#submit) o [únete a un equipo](/es/guides/0.9/teams/).
+**[Guía del estudiante de LAMB 0.9](/es/guides/0.9/student-activities/)** · [Chat](/es/guides/0.9/student-chat/) · [Entregar un PDF](/es/guides/0.9/student-submission/) · [Entrar en un taller](/es/guides/0.9/student-workshop/) · [Usar una clave del curso](/es/guides/0.9/student-key/)
 
 ## Lo que LAMB está diseñado para darte {#what-lamb-is-designed-to-give-you}
 

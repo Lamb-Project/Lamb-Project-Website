@@ -1,6 +1,6 @@
 ---
 title: "LAMB 0.9 manual"
-description: "Follow a first lesson from course notes to classroom review, find a specific task or set up LAMB for a school."
+description: "Start as a teacher, student, organization administrator, site administrator or developer."
 translationKey: v09-guides
 weight: 2
 type: handbook
@@ -10,9 +10,7 @@ cascade:
     documentationVersion: "0.9"
 ---
 
-**[Start your first lesson](/en/guides/0.9/start-here/)** · [Table of contents](#contents) · [A–Z index](/en/guides/0.9/topic-index/) · [Troubleshooting](/en/guides/0.9/troubleshooting/)
-
-A student collects water at 10 am. When must the sample reach the lab? Follow the first seven chapters to build a tutor that can answer from your notes and check the result in a course. For a different task, choose your role.
+Teachers use LAMB to build assistants that students can talk to from a course. Choose the guide for what you want to do.
 
 {{< handbook-paths >}}
 
@@ -22,35 +20,43 @@ A student collects water at 10 am. When must the sample reach the lab? Follow th
 
 {{< handbook-parts >}}
 
-## 1. Teach your first lesson {#first}
+## 1. Your first lesson {#first}
 
 {{< handbook-list "first" >}}
 
-## 2. Organize course materials {#sources}
+## 2. Your course activity {#student}
 
-{{< handbook-list "sources" >}}
+{{< handbook-list "student" >}}
 
-## 3. Design exercises and work with LEGATUS {#design}
+## 3. Set up your organization for teaching {#organization}
 
-{{< handbook-list "design" >}}
+{{< handbook-list "organization" >}}
 
-## 4. Work with others {#collaborate}
-
-{{< handbook-list "collaborate" >}}
-
-## 5. Assess a submission {#assessment}
-
-{{< handbook-list "assessment" >}}
-
-## 6. Run LAMB at your institution {#campus}
+## 4. Install LAMB and connect the campus {#campus}
 
 {{< handbook-list "campus" >}}
 
-## 7. Connect other tools {#tools}
+## 5. Build a tool or use the command line {#tools}
 
 {{< handbook-list "tools" >}}
 
-## 8. Solve problems and look up terms {#about}
+## 6. Work with larger collections {#sources}
+
+{{< handbook-list "sources" >}}
+
+## 7. Design classroom activities {#design}
+
+{{< handbook-list "design" >}}
+
+## 8. Share and work in a Team {#collaborate}
+
+{{< handbook-list "collaborate" >}}
+
+## 9. Assess a submission {#assessment}
+
+{{< handbook-list "assessment" >}}
+
+## 10. Solve problems and look up terms {#about}
 
 {{< handbook-list "about" >}}
 

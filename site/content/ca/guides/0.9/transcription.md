@@ -2,7 +2,9 @@
 title: "Converteix un enregistrament en apunts"
 description: "Tria el servei de transcripció, corregeix el text i desa’n una còpia abans de sortir de Creator."
 translationKey: v09-transcription
-weight: 110
+weight: 260
+needs: "Un àudio autoritzat i un servei de transcripció habilitat a l’organització."
+result: "Pots tornar a obrir la transcripció exportada i localitzar les correccions."
 ---
 
 ## Comprova la destinació {#service}

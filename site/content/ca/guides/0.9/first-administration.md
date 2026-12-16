@@ -1,11 +1,13 @@
 ---
 title: "Configura la primera organització"
-description: "Entra a l'administració del lloc, tria qui gestionarà el centre, connecta un model i prova un curs amb dos comptes diferents."
+description: "Entra a l’administració del lloc, assigna el centre a una persona responsable i acorda amb el campus com obrir LAMB des del curs."
 translationKey: v09-first-administration
-weight: 240
+weight: 170
+needs: "Una [instal·lació operativa](/ca/guides/0.9/installation/) i les credencials d’administració de la primera arrencada."
+result: "El centre té una persona responsable i l’equip del campus sap quina eina de curs ha de registrar."
 ---
 
-**Avanç del LAMB 0.9 · Administració del lloc i del centre.** Després de la instal·lació, segueix l'exemple del Campus Nord amb un curs de prova. Si fas servir la [0.8, consulta'n la guia](/ca/guides/0.8/first-administration/).
+La primera tasca com a **administrador del sistema** és decidir qui gestionarà cada centre. En aquest exemple creem Campus Nord i l’assignem a la Marta. Si ja té responsable, envia-li [la guia de l’organització](/ca/guides/0.9/org-settings/).
 
 ## 1. Entra amb el compte d'administració del lloc {#sign-in}
 
@@ -18,21 +20,17 @@ L'organització del sistema ja existeix. Una organització aplega les persones q
 1. A **Administració → Gestió d'Usuaris → Crear Usuari**, crea un compte ordinari del Creator a l'organització del sistema per a qui gestionarà el centre. En l'exemple és la Marta. Si ja té aquest compte, omet el pas.
 2. A **Administració → Organitzacions → Crear Organització**, escriu Campus Nord i un identificador únic, per exemple `science-ca`. Fes servir minúscules, xifres i guionets.
 3. Tria la Marta. Quan desis, el seu compte **es traslladarà** al Campus Nord i ella en serà l'administradora. Qui administra el lloc s'ha de quedar a l'organització del sistema. Si deixes el camp buit, més endavant podràs donar aquesta funció a algú de la llista de membres del centre.
-4. Deixa el registre desactivat durant la prova. Copia la configuració del sistema només si el centre té permís per fer servir aquells proveïdors **i les seves credencials**. La còpia es fa un sol cop. Desa els canvis, tanca la sessió i entra com a Marta.
+4. Deixa el registre desactivat durant la prova. Copia la configuració del sistema només si el centre té permís per fer servir aquells proveïdors **i les seves credencials**. La còpia es fa un sol cop. Desa l’organització.
 
 {{< capture src="/ca/guides/0.9/img/first-school.png" alt="Formulari del Campus Nord amb la Marta seleccionada, el registre desactivat i la còpia activada." caption="Fes servir un compte diferent per administrar el centre." details="#screenshots" >}}
 
-## 3. Comprova un model {#model}
+## 3. Delega la configuració del model {#model}
 
-Entra a **Admin Org → Settings → API**. Revisa el proveïdor autoritzat, l'adreça del servidor i les credencials. Si el centre encara no té connexió, configura-la amb qui administra el lloc. Comprova la connexió i habilita almenys un model a **Manage Models**. Si la llista és buida, comprova que el LAMB pugui arribar al proveïdor i llegir-ne la llista de models.
-
-A **Model per defecte global**, tria el proveïdor i després un dels models habilitats. Prem **Commit Changes**, torna-hi a entrar i comprova la selecció. L'organització farà servir aquest model quan no se'n demani cap altre.
-
-{{< capture src="/ca/guides/0.9/img/first-model.png" alt="Els camps de proveïdor i model mostren openai i gpt-4o." caption="Són valors d'un simulador local. Tria un proveïdor autoritzat per als materials que s'hi enviaran." details="#screenshots" >}}
-
-Prova les opcions de [model predeterminat i ràpid](/ca/guides/0.9/first-assistant/#model). Si es desactiva un model concret, l’assistent pot recórrer al predeterminat de l’organització. Comprova que tingui autorització per processar el mateix material, inclosos els PDF lliurats. Revisa per separat els [models de LEGATUS i de traducció](/ca/guides/0.9/legatus/#data) abans d’activar l’accés a Moodle.
+Facilita a la Marta l’adreça de Creator, el nom de l’organització i les dades del proveïdor autoritzat per un canal segur. Demana-li que [triï i comprovi el model per defecte](/ca/guides/0.9/org-settings/#models) amb el seu compte. Anota qui respon del consum i quines dades es poden enviar.
 
 ## 4. Connecta l'eina d'activitats {#activity}
+
+**LTI** és l’estàndard que utilitza el campus per obrir LAMB des d’un curs i indicar el rol de la persona. Acordeu la versió amb l’administració del campus. Segueix només les instruccions d’aquella versió.
 
 Per a **LTI 1.1**, torna al compte d'administració del lloc. A **Administració → Configuració LTI**, configura i desa la clau de consumidor i el secret compartit.
 
@@ -46,15 +44,15 @@ Per a **LTI 1.3**, segueix [el procediment de registre del campus](/ca/releases/
 
 ## 5. Dona accés al professorat {#teachers}
 
+Acorda amb qui administra el centre quines vies oferireu. Aquesta persona gestiona les altes a l’organització. L’equip del campus registra les eines externes.
+
 - **Contrasenya.** Crea el compte al Campus Nord o habilita el registre per a aquesta organització i fes arribar la clau de registre al docent en privat. Fes servir de 8 a 64 caràcters entre lletres de la a a la z sense accents, xifres, guionets i guions baixos. Comença i acaba amb una lletra o una xifra.
 - **Des del curs.** Dona al docent un [codi de creador](/ca/guides/0.9/creator-codes/) del Campus Nord. L'introduirà quan l'hi demani l'activitat. És diferent de la clau de registre.
 - **Enllaç propi del Creator.** Als paràmetres del centre, configura LTI Creator amb una clau i un secret propis. Registra una altra eina externa per al professorat amb les dades de llançament del Creator del centre (`/lamb/v1/lti_creator/launch`). Deixa aquest enllaç fora de les activitats de l'alumnat.
 
 ## 6. Abans de la primera classe {#check}
 
-1. Amb un compte ordinari de docent, comprova l'organització, [crea un assistent](/ca/guides/0.9/first-assistant/), fes una pregunta sense dades sensibles i publica'l.
-2. En un curs de prova, afegeix l'eina externa d'activitats. Obre-la com a docent, configura un xat amb l'assistent i desa els canvis.
-3. Entra des del campus amb un altre compte d'estudiant. Comprova el nom de l'activitat, llegeix els avisos i fes una pregunta. Confirma que arriba la resposta i que no hi ha controls de docent. Si s'obre el Creator, revisa [quina eina has registrat](/ca/guides/0.9/lti/).
+Confirma que l’eina externa estigui disponible en un curs de prova i obri LAMB. Organitza una [prova d’accés amb l’administració del centre](/ca/guides/0.9/organization-check/#verify) amb comptes diferents de docent i estudiant. Si veuen els mateixos controls, verifica els rols que envia el campus i l’[adreça registrada](/ca/guides/0.9/lti/#routes).
 
 ## Sobre les captures {#screenshots}
 

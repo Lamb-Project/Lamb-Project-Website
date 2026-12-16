@@ -2,7 +2,9 @@
 title: "Gorde jatorrizkoak eta aztertu bihurketak"
 description: "Erabili liburutegi bat dokumentua eta haren Markdown bertsioa alderatzeko ezagutza-basean sartu aurretik."
 translationKey: v09-libraries
-weight: 100
+weight: 250
+needs: "Igotzeko baimena duzun dokumentua. Liburutegiak kopia bat eta erauzitako testua gordetzen ditu."
+result: "Erauzitako testua jatorrizkoarekin alderatu duzu eta badakizu zein bertsio erabili behar duen laguntzaileak."
 ---
 
 ## Gorde dokumentu bat {#import}

@@ -2,7 +2,9 @@
 title: "Comparte un asistente con un colega"
 description: "Elige entre el acceso individual, la edición conjunta y una actividad para la clase."
 translationKey: v09-sharing
-weight: 180
+weight: 330
+needs: "Un asistente de tu propiedad y un colega que necesite acceder a él en Creator."
+result: "Tu colega puede hacer el trabajo acordado y tú puedes comprobar o retirar el acceso."
 ---
 
 ## ¿Qué debe poder hacer la otra persona? {#compare}

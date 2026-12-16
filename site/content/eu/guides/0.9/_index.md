@@ -1,6 +1,6 @@
 ---
 title: "LAMB 0.9 eskuliburua"
-description: "Jarraitu lehen eskola apunteetatik berrikuspenera, bilatu zeregin jakin bat edo konfiguratu LAMB ikastetxerako."
+description: "Hasi irakasle, ikasle, erakunde bateko administratzaile, sistemaren administratzaile edo garatzaile gisa."
 translationKey: v09-guides
 weight: 2
 type: handbook
@@ -10,9 +10,7 @@ cascade:
     documentationVersion: "0.9"
 ---
 
-**[Hasi lehen eskola](/eu/guides/0.9/start-here/)** · [Aurkibide orokorra](#contents) · [Aurkibide alfabetikoa](/eu/guides/0.9/topic-index/) · [Arazoak konpondu](/eu/guides/0.9/troubleshooting/)
-
-Ikasle batek ur-lagina hartu du 10etan. Noiz iritsi behar du laginak laborategira? Jarraitu lehen zazpi kapituluak zure apunteetan oinarrituta erantzuten duen tutorea sortzeko eta emaitza ikastaroan egiaztatzeko. Beste zeregin bat egiteko, aukeratu zure rola.
+LAMBekin, irakasleek laguntzaileak sortzen dituzte ikasleek ikastarotik haiekin hitz egin dezaten. Aukeratu zure gida.
 
 {{< handbook-paths >}}
 
@@ -22,35 +20,43 @@ Ikasle batek ur-lagina hartu du 10etan. Noiz iritsi behar du laginak laborategir
 
 {{< handbook-parts >}}
 
-## 1. Prestatu lehen eskola {#first}
+## 1. Zure lehen eskola {#first}
 
 {{< handbook-list "first" >}}
 
-## 2. Antolatu ikastaroko materialak {#sources}
+## 2. Zure ikastaroko jarduera {#student}
 
-{{< handbook-list "sources" >}}
+{{< handbook-list "student" >}}
 
-## 3. Diseinatu ariketak eta lan egin LEGATUSekin {#design}
+## 3. Prestatu zure erakundea irakaskuntzarako {#organization}
 
-{{< handbook-list "design" >}}
+{{< handbook-list "organization" >}}
 
-## 4. Lan egin besteekin {#collaborate}
-
-{{< handbook-list "collaborate" >}}
-
-## 5. Ebaluatu lan bat {#assessment}
-
-{{< handbook-list "assessment" >}}
-
-## 6. Kudeatu LAMB zure erakundean {#campus}
+## 4. Instalatu LAMB eta konektatu campusa {#campus}
 
 {{< handbook-list "campus" >}}
 
-## 7. Konektatu beste tresna batzuk {#tools}
+## 5. Sortu tresna bat edo erabili komando-lerroa {#tools}
 
 {{< handbook-list "tools" >}}
 
-## 8. Konpondu arazoak eta kontsultatu terminoak {#about}
+## 6. Lan egin bilduma handiagoekin {#sources}
+
+{{< handbook-list "sources" >}}
+
+## 7. Diseinatu ikasgelarako jarduerak {#design}
+
+{{< handbook-list "design" >}}
+
+## 8. Partekatu eta lan egin taldean {#collaborate}
+
+{{< handbook-list "collaborate" >}}
+
+## 9. Ebaluatu lan bat {#assessment}
+
+{{< handbook-list "assessment" >}}
+
+## 10. Konpondu arazoak eta kontsultatu terminoak {#about}
 
 {{< handbook-list "about" >}}
 

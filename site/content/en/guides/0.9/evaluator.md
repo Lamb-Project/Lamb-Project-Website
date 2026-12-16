@@ -2,7 +2,9 @@
 title: "Design and check an evaluator"
 description: "Try three invented submissions before a model proposes a mark for a student."
 translationKey: v09-evaluator
-weight: 210
+weight: 360
+needs: "A [saved rubric](/en/guides/0.9/rubrics/) and examples you already graded by hand."
+result: "You can compare the assistant’s proposal with your marks and decide whether it is ready for supervised use."
 ---
 
 ## Decide what counts {#policy}

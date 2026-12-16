@@ -2,22 +2,24 @@
 title: "Konpondu jarduerako arazoak"
 description: "Hasi sintomatik eta egiaztatu gauza bat aldi bakoitzean laguntza eskatu aurretik."
 translationKey: v09-troubleshooting
-weight: 330
+weight: 380
 ---
 
 ## Ezin naiz sartu {#entry}
 
-- **Ikaslea.** Ireki berriro esteka jatorrizko ikastarotik. Egiaztatu jardueraren izena eta campuseko kontua. Markoa hutsik badago, saiatu tresna leiho berri batean irekitzen aukera badago. [Creator kodea](/eu/guides/0.9/creator-codes/#before-you-start) irakasleentzat da.
-- **Irakaslea.** Egiaztatu irakasle-rola, [erakundea](/eu/guides/0.9/creator-codes/#several-organizations) eta taldearen izena. Baliteke kodea inaktibo egotea edo beste erakunde batekoa izatea. [Jarduerako kontrolak](/eu/guides/0.9/activity-analysis/#dashboard) erabil ditzakezu laguntzailea beste irakasle batena bada ere.
+- **Ikaslea.** Ireki berriro esteka jatorrizko ikastarotik. Egiaztatu jardueraren izena eta campuseko kontua. Markoa hutsik badago, saiatu tresna leiho berri batean irekitzen aukera badago. [Creator kodea](/eu/guides/0.9/student-activities/#help) irakasleentzat da.
+- **Irakaslea.** Egiaztatu irakasle-rola, [erakundea](/eu/guides/0.9/start-here/#several-organizations) eta taldearen izena. Baliteke kodea inaktibo egotea edo beste erakunde batekoa izatea. [Jarduerako kontrolak](/eu/guides/0.9/activity-analysis/#dashboard) erabil ditzakezu laguntzailea beste irakasle batena bada ere.
 
 ## Erantzunak ez du materiala erabiltzen {#answers}
+
+**Single File Rag** erabiltzen baduzu, [egiaztatu hautatutako fitxategia](/eu/guides/0.9/files/#manage). Laguntzaileak bilduma batean bilatzen badu, jarraitu urrats hauei.
 
 1. [Bilatu ezagutza-basean](/eu/guides/0.9/knowledge/#query) iturriko esaldi bat. Falta bada, aztertu prozesua eta [egiaztatu inportatutako testua](/eu/guides/0.9/managing-knowledge/#update).
 2. Pasartea zuzena bada, egiaztatu hautatutako basea eta [leku-markak](/eu/guides/0.9/templates/#placeholders). Galdetu berriro elkarrizketa berri batean. Administratzaileak aldaketak egin ondoren portaera aldatu bada, egiaztatu [eredua](/eu/guides/0.9/first-assistant/#model).
 
 ## Ez dut nota ikusten {#grades}
 
-Egiaztatu [bidalketaren baieztapena](/eu/guides/0.9/supervised-assessment/#submit). Irakasleak berrikuspena, argitalpena eta [kalifikazioaren bidalketa](/eu/guides/0.9/moodle/#grade-return) bereiz egiazta ditzake. Lana edo nota berriro bidali aurretik, begiratu jardueran eta kalifikazio-liburuan zer ageri den.
+Egiaztatu [bidalketaren baieztapena](/eu/guides/0.9/student-submission/#submit). Irakasleak berrikuspena, argitalpena eta [kalifikazioaren bidalketa](/eu/guides/0.9/moodle/#grade-return) bereiz egiazta ditzake. Lana edo nota berriro bidali aurretik, begiratu jardueran eta kalifikazio-liburuan zer ageri den.
 
 ## Eskatu laguntza {#support}
 

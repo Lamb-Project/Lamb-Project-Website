@@ -2,7 +2,9 @@
 title: "Bihurtu grabazio bat ikastaroko apunte"
 description: "Aukeratu transkripzio-zerbitzua, zuzendu testua eta gorde kopia bat Creatorretik irten aurretik."
 translationKey: v09-transcription
-weight: 110
+weight: 260
+needs: "Baimendutako audio-fitxategia eta erakundean gaitutako transkripzio-zerbitzua."
+result: "Esportatutako transkripzioa berriro ireki eta zuzenketak aurki ditzakezu."
 ---
 
 ## Egiaztatu helmuga {#service}

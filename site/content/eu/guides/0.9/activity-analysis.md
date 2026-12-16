@@ -3,6 +3,8 @@ title: "Berrikusi ikasgela eta egiaztatu analisia"
 description: "Ikusi ikastaroko kontrol-panela irakasle gisa eta, laguntzailearen jabea bazara, egiaztatu LEGATUSen txostenaren ebidentziak."
 translationKey: v09-activity-analysis
 weight: 70
+needs: "[Ikastaroko txat bat](/eu/guides/0.9/publishing/) ezagutzen duzun proba-elkarrizketa batekin."
+result: "Elkarrizketa aurkitu eta izenak agertzen diren begiratu duzu. Adibideekin azal dezakezu zer aldatuko zenukeen eskolan."
 ---
 
 ## Zer ikus dezakete ikastaroko irakasleek? {#dashboard}
@@ -20,3 +22,7 @@ Esportatu erakundeak baimentzen badu soilik. Izenak ezkutatuta ere, fitxategiko 
 3. Ireki gordetako txostena. Alderatu zenbat elkarrizketa zeuden, zenbat eman zaizkion eta txostenak zenbat aztertu dituela dioen. Egiaztatu ondorio bat aipatutako elkarrizketetan. Lagin batek talde oso bat kanpoan utz dezake.
 
 Erabili ebidentziak eskola edo laguntzailea hobetzeko. Egin banakako ebaluazioa bereizita. Emaitza berriz aurkitzeko, ireki txostena dataren arabera edo eskatu «Field_tutor laguntzailearen jarduera aztertzeko gordetako azken txostena». [Estaldura-datuak dituen adibidea](/eu/releases/0.9/#activity-analysis).
+
+## Nola jarraitu {#next}
+
+Liburu oso batekin lan egiteko, [bilatu pasarteak bilduma batean](/eu/guides/0.9/knowledge/). Elkarlanerako, [gonbidatu lankide bat](/eu/guides/0.9/teams/). Lan bat ebaluatzeko, [hasi irizpideetatik](/eu/guides/0.9/rubrics/).

@@ -7,7 +7,7 @@ weight: 1
 
 LAMB gives teachers an environment for creating RAG learning assistants, preparing rubric-based pre-assessment (PRE), and analysing and improving their activities, with LAMB LEGATUS and an optional connection to the teacher's Moodle courses. Students access the configured tools from the institution’s LMS, including Moodle or Canvas through LTI. You can prepare an assistant in a web interface without writing application code.
 
-**Working with the 0.9 preview?** [Build a tutor](/en/guides/0.9/first-assistant/), [test it](/en/guides/0.9/testing/), [work in a team](/en/guides/0.9/teams/) or [assess a PDF](/en/guides/0.9/supervised-assessment/). The examples below show the [0.8 edition](/en/guides/0.8/).
+**[Teacher guide for LAMB 0.9](/en/guides/0.9/start-here/)** · Enter from your course, create an assistant and give it one file. [Test its answers](/en/guides/0.9/testing/) before [opening it to the class](/en/guides/0.9/publishing/). The examples below use [0.8](/en/guides/0.8/).
 
 ## RAG assistants from course materials
 

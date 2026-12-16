@@ -15,7 +15,7 @@ Zure irakasleak edo instituzioak ematen dizu zure jarduerarako esteka, normalean
 
 Ez duzu AA enpresa batean konturik sortu behar LAMB jarduera bat erabiltzeko. Zure ikastarotik sartzen zara.
 
-**LAMB 0.9 erabiltzen duzu?** [Ireki ikastaroko txata](/eu/guides/0.9/student-chat/), [bidali PDF bat](/eu/guides/0.9/supervised-assessment/#submit) edo [sartu talde batean](/eu/guides/0.9/teams/).
+**[LAMB 0.9 ikaslearen gida](/eu/guides/0.9/student-activities/)** · [Txata](/eu/guides/0.9/student-chat/) · [PDFa entregatu](/eu/guides/0.9/student-submission/) · [Tailerrean sartu](/eu/guides/0.9/student-workshop/) · [Ikastaroko gakoa erabili](/eu/guides/0.9/student-key/)
 
 ## Zer emateko diseinatu den LAMB {#what-lamb-is-designed-to-give-you}
 

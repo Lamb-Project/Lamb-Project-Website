@@ -2,7 +2,9 @@
 title: "Share an assistant with a colleague"
 description: "Choose between individual access, joint editing and an activity for a class."
 translationKey: v09-sharing
-weight: 180
+weight: 330
+needs: "An assistant you own and a colleague who needs access to it in Creator."
+result: "Your colleague can do the agreed work and you can check or withdraw access."
 ---
 
 ## What should the other person do? {#compare}

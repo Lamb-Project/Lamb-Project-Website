@@ -2,7 +2,9 @@
 title: "Partekatu laguntzailea lankide batekin"
 description: "Aukeratu banakako sarbidea, taldeko edizioa edo ikasgelarako jarduera."
 translationKey: v09-sharing
-weight: 180
+weight: 330
+needs: "Zure laguntzaile bat eta Creatorren sarbidea behar duen lankide bat."
+result: "Lankideak adostutako lana egin dezake eta zuk sarbidea egiaztatu edo kendu dezakezu."
 ---
 
 ## Zer egin behar du beste pertsonak? {#compare}

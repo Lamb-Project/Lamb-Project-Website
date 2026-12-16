@@ -2,10 +2,14 @@
 title: "Instal·la la 0.9 o assaja una actualització"
 description: "Executa la versió amb xat natiu en una instal·lació neta o verifica la migració en una còpia restaurada abans de canviar el servei."
 translationKey: v09-installation
-weight: 230
+weight: 160
+needs: "Un servidor que administres i un entorn a part per fer proves. Si LAMB ja està en servei, parteix d’una còpia verificada."
+result: "L’script de verificació confirma la revisió esperada. Pots obrir la pàgina d’accés i recuperar el servei original si cal."
 ---
 
 Aquesta guia correspon a la [versió candidata 0.9 a `d6c85bdf`](https://github.com/Lamb-Project/lamb/tree/d6c85bdf54a0f55811dae7ba26eebc3315758cd5). Creator, el xat de l’alumnat i Avaluació supervisada comparteixen una adreça pública. No cal un servei independent d’Open WebUI. **Si ja tens LAMB, comença per [assajar l’actualització](#upgrade).**
+
+Cal comprovar tres interfícies. El professorat prepara assistents a **Creator**. L’alumnat entra des del curs al **xat** o a una avaluació. La base de coneixement (KB) cerca fragments per als assistents. La biblioteca desa els materials.
 
 ## Instal·lació local nova {#fresh}
 

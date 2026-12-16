@@ -2,10 +2,14 @@
 title: "Instalatu 0.9 edo probatu eguneratzea"
 description: "Exekutatu berezko txata duen bertsioa instalazio garbi batean edo egiaztatu migrazioa leheneratutako kopian zerbitzua aldatu aurretik."
 translationKey: v09-installation
-weight: 230
+weight: 160
+needs: "Kudeatzen duzun zerbitzari bat eta aparteko proba-ingurunea. LAMB martxan badago, hasi egiaztatutako babeskopia batekin."
+result: "Egiaztapen-scriptak espero zenuen bertsioa erakusten du. Saioa hasteko orria ireki eta behar izanez gero jatorrizko zerbitzua berreskura dezakezu."
 ---
 
 Gida hau [0.9 bertsio hautagaiaren `d6c85bdf` berrikuspenari](https://github.com/Lamb-Project/lamb/tree/d6c85bdf54a0f55811dae7ba26eebc3315758cd5) dagokio. Creatorrek, ikasleen txatak eta gainbegiratutako ebaluazioak helbide publiko bera dute. Ez da aparteko Open WebUI zerbitzurik behar. **LAMB badarabilzu, [probatu eguneratzea](#upgrade) lehenik.**
+
+Hiru interfaze egiaztatu behar dira. Irakasleek **Creator** eremuan prestatzen dituzte laguntzaileak. Ikasleek ikastarotik irekitzen dute **txata** edo ebaluazioa. Ezagutza-baseak (KB) pasarteak bilatzen ditu laguntzaileentzat. Liburutegiak materialak gordetzen ditu.
 
 ## Tokiko instalazio berria {#fresh}
 

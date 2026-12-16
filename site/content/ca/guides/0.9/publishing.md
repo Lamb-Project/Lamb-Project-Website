@@ -2,10 +2,14 @@
 title: "Publica un assistent i obre el curs"
 description: "Publica a Creator, configura l’activitat del campus virtual i comprova el mateix enllaç com a docent i com a estudiant."
 translationKey: v09-publishing
-weight: 50
+weight: 60
+needs: "Un [assistent provat](/ca/guides/0.9/testing/), permís per publicar-lo i una [activitat en un curs de prova](/ca/guides/0.9/start-here/)."
+result: "El mateix enllaç et mostra un tauler i permet que un estudiant de prova conversi amb l’assistent triat."
 ---
 
 ## 1. Deixa l’assistent disponible {#publish}
+
+Obre `Field_tutor`. Deixa `Field_coach` sense publicar. El nom desat pot portar un número al davant.
 
 Després de [provar-lo](/ca/guides/0.9/testing/), obre l’assistent a Creator. A **Propietats**, comprova que està habilitat i prem **Publicar**. Comprova que ara en pots retirar la publicació. En un [equip](/ca/guides/0.9/teams/) publica el propietari. Compartir-lo amb un altre docent li dona accés a Creator. Al curs encara li cal l’activitat.
 
@@ -13,11 +17,13 @@ Després de [provar-lo](/ca/guides/0.9/testing/), obre l’assistent a Creator. 
 
 ## 2. Configura una activitat de xat nova {#setup}
 
-1. En un curs de prova, afegeix l’[eina d’activitats de LAMB](/ca/guides/0.9/lti/) de la institució. Desa l’enllaç i obre’l com a docent. Si te’l demana, fes servir el [codi de Creator](/ca/guides/0.9/creator-codes/) de l’organització.
-2. Tria l’organització, **Activitat de xat amb IA** i l’assistent publicat. Si no hi surt, comprova l’organització, la publicació i els permisos. Revisa els filtres d’assistents compartits i d’assistents amb rúbrica.
+1. Prem **Torna a l’activitat** per tornar a l’enllaç del primer pas. Si no veus la barra, obre la mateixa activitat del curs com a docent. Si ja hi ha un tauler amb resultats, [afegeix una altra activitat de prova](/ca/guides/0.9/start-here/#roles).
+2. Tria l’organització, **Activitat de xat amb IA** i l’assistent publicat. Si no hi surt, comprova l’organització, la publicació i els permisos. Revisa els filtres d’assistents compartits i d’assistents amb rúbrica. L’activitat quedarà vinculada a aquesta organització de manera permanent.
 3. **Decideix si es mostraran els noms abans de desar.** El professorat pot llegir les converses d’aquesta activitat nova i demanar a LEGATUS que les analitzi. La identificació hi afegeix el nom del campus virtual. Si la desactives, s’oculta la identitat del compte, però els missatges i els fitxers poden incloure noms. La tria queda fixada per a aquesta activitat.
 4. Prem **Desa i obre**. Torna a l’enllaç com a docent per accedir al tauler.
 
+{{< capture src="/ca/guides/0.9/img/teacher-setup.png" alt="Activitat de xat amb un tutor publicat seleccionat." caption="El docent ha deixat desactivada la identificació. L’alumnat pot donar el nom al xat." >}}
+
 ## 3. Comprova tots dos perfils {#verify}
 
-Amb un altre compte matriculat com a estudiant, [obre el xat](/ca/guides/0.9/student-chat/), llegeix l’avís, fes una pregunta i torna-hi des del campus. Com a docent, comprova la conversa i la visibilitat del nom al [tauler](/ca/guides/0.9/activity-analysis/). Si la configuració és incorrecta, crea i prova una activitat nova abans de donar accés a la classe.
+Demana a algú matriculat com a estudiant de prova que obri l’enllaç, llegeixi l’avís i faci la pregunta de les 10. Hauria de veure el tutor sense codi de Creator ni controls de configuració. Demana-li que torni a obrir l’enllaç. Comprova la conversa de prova al [teu tauler](/ca/guides/0.9/activity-analysis/#dashboard). Si l’opció de mostrar noms és incorrecta, prepara una altra activitat abans de donar accés a la classe.

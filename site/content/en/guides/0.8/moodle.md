@@ -63,7 +63,7 @@ The steps below set up the LAMB activity tool once for the whole Moodle site. Te
 
 A teacher must already have a LAMB account to set up an activity. LAMB finds it by the email Moodle sends, or by the account created when the teacher first used Creator access from Moodle.
 
-**In LAMB 0.9** a password account is not matched by the email. A teacher gets the account in one of two ways: by opening the organization's Creator link from Moodle once (the third entry path in the table above), or by entering a creator code on the first launch of an activity. A teacher who has such accounts in several organizations chooses among them on the setup page. See [Give teachers their account with a creator code](/en/guides/0.9/creator-codes/).
+**In LAMB 0.9** a password account is not matched by the email. A teacher gets the account in one of two ways: by opening the organization's Creator link from Moodle once (the third entry path in the table above), or by entering a creator code on the first launch of an activity. A teacher who has such accounts in several organizations chooses among them on the setup page. See [Give teachers their account with a creator code](/en/guides/0.9/start-here/#enter-the-code).
 
 ### Grade return: what it needs {#grade-return}
 

@@ -2,7 +2,9 @@
 title: "Eman txat bakoitzari ohar-blokeko ariketa bat"
 description: "Aukeratu kasu oso bat izenburuaren, kokapenaren edo zozketaren arabera eta egiaztatu zer orri erabili duen laguntzaileak."
 translationKey: v09-notepads
-weight: 140
+weight: 290
+needs: "Hainbat kasu praktiko eta [iragazki bat txertatzeko](/eu/guides/0.9/prompt-filters/) laguntzailea."
+result: "Hautatutako orria identifikatu eta laguntzaileak kasu osoa darabilela egiaztatu dezakezu."
 ---
 
 [Ezagutza-baseak](/eu/guides/0.9/knowledge/) galderarekin lotutako pasarteak bilatzen ditu. Ohar-blokak orri oso bat sartzen du sistemaren mezuan elkarrizketa hastean. Erabili ariketa osoan kasu bera mantentzeko.

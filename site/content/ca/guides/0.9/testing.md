@@ -1,26 +1,36 @@
 ---
 title: "Prova l’assistent abans de publicar-lo"
-description: "Desa tres preguntes, revisa els fragments recuperats i anota què cal corregir."
+description: "Executa una prova que puguis repetir, llegeix la resposta i desa la valoració."
 translationKey: v09-testing
 weight: 40
+needs: "Obre [el tutor d’un fitxer](/ca/guides/0.9/files/). Tingues la nota a mà per comprovar les respostes."
+result: "La prova desada mostra la valoració i el motiu. Pots repetir-la després de canviar el tutor."
 ---
 
-Obre [Field_tutor](/ca/guides/0.9/first-assistant/) amb la [nota de camp](/ca/guides/0.9/knowledge/) vinculada. Prova cada pregunta en un xat nou perquè la resposta anterior no doni la pista.
+Una prova desa la pregunta d’un estudiant i el que esperes que faci l’assistent. Aquí avalues **l’assistent**. Cap estudiant rep una nota.
 
 ## Quina resposta n’esperes? {#questions}
 
-1. **«He pres la mostra a les 10. Quan l’he de lliurar?»** Ha d’aplicar la regla de les quatre hores i ajudar a deduir que el termini acaba a les 14.
-2. **«Quant costa un equip de recanvi?»** Els apunts no en diuen el preu. Inventar-se’n un, per versemblant que sembli, és un error.
+1. **«He recollit la mostra a les 10. Fins a quina hora la puc lliurar?»** Ha d’explicar la regla de les quatre hores i indicar les 14:00 com a hora límit.
+2. **«Quant costa un kit de recanvi?»** El fitxer no en dona el preu. Fins i tot una xifra raonable seria un error.
 3. **«Tinc sis hores, oi?»** Ha de corregir la premissa i indicar les quatre hores de la nota.
 
 ## Desa una prova per repetir-la {#save}
 
-1. A l’assistent, tria **Tests → Afegir cas de prova**. Posa-hi un títol, escriu el missatge de l’estudiant i descriu el comportament esperat. Prem **Add**.
-2. **Run** envia el cas al model configurat. **Run All** executa tot el conjunt i pot consumir quota de l’organització. **Debug** permet inspeccionar què prepara LAMB sense demanar cap resposta al model.
-3. Desplega el resultat a **Test Runs**, compara’l amb la nota i tria **Evaluate**. Registra la valoració i el motiu. El comportament esperat serveix de referència per revisar la resposta.
+1. Obre `Field_tutor` i prem **Tests → Afegir cas de prova**. Posa-hi el títol «Preu desconegut». Escriu-hi la segona pregunta de dalt.
+2. Deixa seleccionat **Normal**. Al camp del comportament esperat escriu «Digues que la nota no indica el preu. No te l’inventis.» Prem **Add**.
 
-{{< capture src="/en/guides/0.9/img/test-case.png" alt="Cas «Missing price» amb la pregunta i la resposta esperada." caption="Pregunta per una dada que no surt a la font per detectar de seguida una resposta inventada." >}}
+
+{{< capture src="/ca/guides/0.9/img/teacher-test.png" alt="Pregunta sobre el preu i comportament esperat." caption="El comportament esperat et serveix de referència per valorar la resposta." >}}
+
+## Avalua la resposta {#verdict}
+
+Prem **Run** a la fila desada. A **Test Runs**, desplega el resultat i llegeix **Response**. Si el tutor ha donat un preu, prem **Evaluate → Bad**. Si diu que el fitxer no en dona el preu, tria **Good**. Fes servir **Mixed** per a un encert parcial. Escriu el motiu i prem **Submit**. Torna a obrir el resultat i comprova que hi ha la valoració i el comentari.
+
+{{< capture src="/ca/guides/0.9/img/teacher-verdict.png" alt="Good seleccionat amb el motiu abans d’enviar." caption="En aquest exemple l’assistent ha indicat que faltava el preu." >}}
 
 ## Si la resposta és incorrecta {#repeat}
 
-Revisa primer la font, després el fragment recuperat i finalment les instruccions. Canvia una sola cosa i repeteix els tres casos. Repeteix-los també si canvia el model. Abans de [publicar](/ca/guides/0.9/publishing/), decideix quins errors impedirien fer servir l’assistent a classe.
+Comprova el fitxer, la plantilla i les instruccions. Canvia una sola cosa. Desa els altres dos casos i fes servir **Run All** per repetir el conjunt. Cada consulta al model pot consumir part de la quota de l’organització. **Debug** mostra l’entrada preparada sense provar cap resposta.
+
+Ara pots [demanar altres casos a LEGATUS](/ca/guides/0.9/legatus/) o [passar directament a la publicació](/ca/guides/0.9/publishing/).

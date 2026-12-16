@@ -1,11 +1,13 @@
 ---
 title: "Configura tu primera organización"
-description: "Entra en la administración del sitio, elige a la persona que gestionará el centro, conecta un modelo y prueba el curso con dos cuentas distintas."
+description: "Entra en la administración del sitio, asigna el centro a una persona responsable y acuerda con el campus cómo abrir LAMB desde el curso."
 translationKey: v09-first-administration
-weight: 240
+weight: 170
+needs: "Una [instalación operativa](/es/guides/0.9/installation/) y las credenciales de administración del primer arranque."
+result: "El centro tiene una persona responsable y el equipo del campus sabe qué herramienta de curso registrar."
 ---
 
-**Avance de LAMB 0.9 · Administración del sitio y del centro.** Después de la instalación, sigue el ejemplo del Campus Nord con un curso de prueba. Si usas [0.8, consulta su guía](/es/guides/0.8/first-administration/).
+Tu primera tarea como **administrador del sistema** es decidir quién gestionará cada centro. En este ejemplo creamos Campus Nord y lo asignamos a Marta. Si ya tiene responsable, envíale [la guía de la organización](/es/guides/0.9/org-settings/).
 
 ## 1. Entra con la cuenta de administración del sitio {#sign-in}
 
@@ -18,21 +20,17 @@ La organización del sistema ya existe. Una organización reúne a quienes compa
 1. En **Administración → Gestión de Usuarios → Crear Usuario**, crea una cuenta normal de Creator en la organización del sistema para la persona que dirigirá el centro. En el ejemplo es Marta. Si ya tiene esa cuenta, omite este paso.
 2. En **Administración → Organizaciones → Crear Organización**, escribe Campus Nord y un identificador único, por ejemplo `science-es`. Usa minúsculas, cifras y guiones.
 3. Selecciona a Marta. Al guardar, su cuenta **se traslada** al Campus Nord y pasa a administrarlo. Quienes administran el sitio deben permanecer en la organización del sistema. Si dejas el campo vacío, más adelante podrás dar esta función a alguien de la lista de miembros del centro.
-4. Deja el registro desactivado durante la prueba. Copia la configuración del sistema solo si el centro tiene autorización para usar esos proveedores **y sus credenciales**. La copia se hace una sola vez. Guarda, cierra la sesión y entra como Marta.
+4. Deja el registro desactivado durante la prueba. Copia la configuración del sistema solo si el centro tiene autorización para usar esos proveedores **y sus credenciales**. La copia se hace una sola vez. Guarda la organización.
 
 {{< capture src="/es/guides/0.9/img/first-school.png" alt="Formulario del Campus Nord con Marta seleccionada, registro desactivado y copia activada." caption="Usa una cuenta distinta para administrar el centro." details="#screenshots" >}}
 
-## 3. Comprueba un modelo {#model}
+## 3. Delega la configuración del modelo {#model}
 
-Entra en **Admin Org → Settings → API**. Revisa el proveedor autorizado, la dirección del servidor y las credenciales. Si el centro aún no tiene conexión, configúrala con quien administra el sitio. Comprueba la conexión y habilita al menos un modelo en **Manage Models**. Si la lista está vacía, comprueba que LAMB pueda llegar al proveedor y leer su lista de modelos.
-
-En **Modelo predeterminado global**, selecciona el proveedor y después uno de sus modelos habilitados. Pulsa **Commit Changes** y vuelve a entrar para comprobarlo. Se usará este modelo en la organización cuando no se pida otro.
-
-{{< capture src="/es/guides/0.9/img/first-model.png" alt="Los campos de proveedor y modelo muestran openai y gpt-4o." caption="Son valores de un simulador local. Elige un proveedor autorizado para los materiales que se enviarán." details="#screenshots" >}}
-
-Prueba las opciones de [modelo predeterminado y rápido](/es/guides/0.9/first-assistant/#model). Si se desactiva un modelo específico, el asistente puede recurrir al predeterminado de la organización. Comprueba que esté autorizado para procesar el mismo material, incluidos los PDF entregados. Revisa por separado los [modelos de LEGATUS y de traducción](/es/guides/0.9/legatus/#data) antes de activar el acceso a Moodle.
+Facilita a Marta la dirección de Creator, el nombre de la organización y los datos del proveedor autorizado por un canal seguro. Pídele que [elija y compruebe el modelo predeterminado](/es/guides/0.9/org-settings/#models) con su propia cuenta. Anota quién responde del consumo y qué datos se pueden enviar.
 
 ## 4. Conecta la herramienta de actividades {#activity}
+
+**LTI** es el estándar que usa el campus para abrir LAMB desde un curso e indicar el rol de la persona. Acordad con la administración del campus qué versión usar. Sigue solo las instrucciones de esa versión.
 
 Para **LTI 1.1**, vuelve a la cuenta de administración del sitio. En **Administración → Configuración LTI**, configura y guarda la clave de consumidor y el secreto compartido.
 
@@ -46,15 +44,15 @@ Para **LTI 1.3**, sigue [el procedimiento de registro del campus](/es/releases/0
 
 ## 5. Da acceso al profesorado {#teachers}
 
+Acuerda con la persona que gestiona el centro qué vías ofrecer. Ella gestiona las altas en su organización. El equipo del campus registra las herramientas externas.
+
 - **Contraseña.** Crea la cuenta en el Campus Nord o habilita el registro para esa organización y entrega su clave de registro al docente en privado. Usa de 8 a 64 caracteres entre letras latinas sin acentos, cifras, guiones y guiones bajos. Empieza y termina con una letra o una cifra.
 - **Desde el curso.** Entrega al docente un [código de creador](/es/guides/0.9/creator-codes/) del Campus Nord. Lo introducirá cuando se lo pida la actividad. Es distinto de la clave de registro.
 - **Enlace propio de Creator.** En los ajustes del centro configura LTI Creator con su propia clave y su propio secreto. Registra otra herramienta externa para el profesorado con los datos de lanzamiento de Creator del centro (`/lamb/v1/lti_creator/launch`). Mantén este enlace fuera de las actividades del alumnado.
 
 ## 6. Antes de la primera clase {#check}
 
-1. Con una cuenta normal de docente, verifica la organización, [crea un asistente](/es/guides/0.9/first-assistant/), haz una pregunta sin datos sensibles y publícalo.
-2. En un curso de prueba, añade la herramienta externa de actividades. Ábrela como docente, configura un chat con el asistente y guarda.
-3. Entra desde el campus con otra cuenta de estudiante. Comprueba el nombre de la actividad, lee los avisos y haz una pregunta. Confirma que llega la respuesta y que no aparecen controles de docente. Si se abre Creator, revisa [qué herramienta has registrado](/es/guides/0.9/lti/).
+Confirma que la herramienta externa esté disponible en un curso de prueba y abra LAMB. Organiza una [prueba de acceso con la administración del centro](/es/guides/0.9/organization-check/#verify) usando cuentas distintas de docente y estudiante. Si ven los mismos controles, verifica los roles que envía el campus y la [dirección registrada](/es/guides/0.9/lti/#routes).
 
 ## Sobre las capturas {#screenshots}
 

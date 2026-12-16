@@ -1,6 +1,6 @@
 ---
 title: "Manual de LAMB 0.9"
-description: "Sigue una primera clase desde los apuntes hasta la revisión, busca una tarea concreta o configura LAMB para tu centro."
+description: "Empieza como docente, estudiante, responsable de una organización, administrador del sistema o desarrollador."
 translationKey: v09-guides
 weight: 2
 type: handbook
@@ -10,9 +10,7 @@ cascade:
     documentationVersion: "0.9"
 ---
 
-**[Empieza tu primera clase](/es/guides/0.9/start-here/)** · [Índice general](#contents) · [Índice alfabético](/es/guides/0.9/topic-index/) · [Solución de problemas](/es/guides/0.9/troubleshooting/)
-
-Una estudiante recoge agua a las 10. ¿Cuándo debe llegar la muestra al laboratorio? Sigue los siete primeros capítulos para crear un tutor que responda con tus apuntes y comprobar el resultado en el curso. Para otra tarea, elige tu perfil.
+Con LAMB, el profesorado crea asistentes con los que el alumnado puede conversar desde el curso. Elige tu guía.
 
 {{< handbook-paths >}}
 
@@ -22,35 +20,43 @@ Una estudiante recoge agua a las 10. ¿Cuándo debe llegar la muestra al laborat
 
 {{< handbook-parts >}}
 
-## 1. Da tu primera clase {#first}
+## 1. Tu primera clase {#first}
 
 {{< handbook-list "first" >}}
 
-## 2. Organiza los materiales del curso {#sources}
+## 2. Tu actividad del curso {#student}
 
-{{< handbook-list "sources" >}}
+{{< handbook-list "student" >}}
 
-## 3. Diseña ejercicios y trabaja con LEGATUS {#design}
+## 3. Prepara tu organización para la docencia {#organization}
 
-{{< handbook-list "design" >}}
+{{< handbook-list "organization" >}}
 
-## 4. Colabora con otras personas {#collaborate}
-
-{{< handbook-list "collaborate" >}}
-
-## 5. Evalúa una entrega {#assessment}
-
-{{< handbook-list "assessment" >}}
-
-## 6. Gestiona LAMB en tu institución {#campus}
+## 4. Instala LAMB y conecta el campus {#campus}
 
 {{< handbook-list "campus" >}}
 
-## 7. Conecta otras herramientas {#tools}
+## 5. Crea una herramienta o usa la línea de comandos {#tools}
 
 {{< handbook-list "tools" >}}
 
-## 8. Resuelve problemas y consulta términos {#about}
+## 6. Trabaja con colecciones más grandes {#sources}
+
+{{< handbook-list "sources" >}}
+
+## 7. Diseña actividades para el aula {#design}
+
+{{< handbook-list "design" >}}
+
+## 8. Comparte y trabaja en equipo {#collaborate}
+
+{{< handbook-list "collaborate" >}}
+
+## 9. Evalúa una entrega {#assessment}
+
+{{< handbook-list "assessment" >}}
+
+## 10. Resuelve problemas y consulta términos {#about}
 
 {{< handbook-list "about" >}}
 

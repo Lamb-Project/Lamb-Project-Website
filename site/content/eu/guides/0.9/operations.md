@@ -2,7 +2,9 @@
 title: "Aztertu hutsegiteak, kontsumoa eta eguneraketak"
 description: "Aurkitu huts egindako erantzun baten jatorria, interpretatu ikastaroko kuota eta probatu bertsio-aldaketa."
 translationKey: v09-operations
-weight: 300
+weight: 200
+needs: "Martxan dagoen zerbitzua, dagokion erakundea eta proba-eskaeraren tokiko ordua."
+result: "Eskaera zein zerbitzutara iritsi den ikus dezakezu eta aldaketa baten ostean errepikatu, ikastaroko datuak txostenean azaldu gabe."
 ---
 
 ## Aurkitu huts egin duen zerbitzua {#log}
@@ -11,7 +13,7 @@ Erakundearen panelean, zabaldu **Zerbitzuen erregistroa**. Bilatu gertakariaren 
 
 {{< capture src="/eu/guides/0.9/img/service-log.png" alt="Zerbitzuen erregistroa, ereduaren bi hutsegite sarrera bakarrean bilduta." caption="Egiaztatu gertakari kopurua ere, errenkada kopuruaz gain." >}}
 
-- **Berreskuratzea**. [Kontsultatu bilduma](/eu/guides/0.9/knowledge/#query) zuzenean. Pasartea itzultzen badu, berrikusi laguntzailearen basea eta berreskuratze-prozesadorea.
+- **Berreskuratzea**. Kontsultatu bilduma zuzenean. Pasartea itzultzen badu, berrikusi laguntzailearen basea eta berreskuratze-prozesadorea.
 - **Eredua**. Egiaztatu erabilgarritasuna, kredentzialak eta eskaera-mugak. Guneko administratzaileak erakundeak aldera ditzake **Admin** atalean. [Erregistroaren erreferentzia](https://github.com/Lamb-Project/lamb/blob/d6c85bdf54a0f55811dae7ba26eebc3315758cd5/Documentation/organization-service-log.md).
 
 ## Interpretatu ereduetarako sarbidearen txostena {#usage}

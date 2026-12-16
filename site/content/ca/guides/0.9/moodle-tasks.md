@@ -2,10 +2,18 @@
 title: "Treballa amb materials i fòrums de Moodle"
 description: "Llegeix un recurs, revisa una importació i comprova les fonts del resum d’un fòrum."
 translationKey: v09-moodle-tasks
-weight: 170
+weight: 310
+needs: "Un curs on fas classe, accés a [LEGATUS](/ca/guides/0.9/legatus/) i permís per utilitzar dades de Moodle."
+result: "Pots identificar l’origen a Moodle i comprovar al curs què ha canviat realment."
 ---
 
-Comença en un curs de pràctiques amb el [connector docent](/ca/guides/0.9/moodle/#connector). Les lectures es poden executar de seguida. Comprova els [serveis autoritzats](/ca/guides/0.9/legatus/#data) abans de preguntar per estudiants identificats, missatges o lliuraments. No posis credencials a la conversa.
+## Connecta el teu compte de Moodle {#connect}
+
+Obrir LAMB des del curs et dona accés a l’activitat. Autoritzar LEGATUS a llegir el curs és una decisió a part. Primer l’organització ha d’habilitar la connexió.
+
+A Creator, obre **Moodle**. Fes servir el teu testimoni del servei mòbil o segueix les instruccions d’inici automàtic per QR. Mantén en privat el testimoni, el QR i l’ordre local. Comprova el compte i la llista de cursos. Demana a [LEGATUS](/ca/guides/0.9/legatus/) que llisti una carpeta d’un curs de prova abans d’importar res. Desconnectar a LAMB elimina la credencial desada. Si el testimoni ha quedat exposat, revoca’l a Moodle.
+
+Comença en un curs de pràctiques amb el connector docent. Les lectures es poden executar de seguida. Comprova els [serveis autoritzats](/ca/guides/0.9/legatus/#data) abans de preguntar per estudiants identificats, missatges o lliuraments. No posis credencials a la conversa.
 
 ## Revisa la importació d’una carpeta {#plan}
 

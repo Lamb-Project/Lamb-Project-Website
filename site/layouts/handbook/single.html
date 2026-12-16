@@ -1,27 +1,30 @@
 {{ define "main" }}
   {{- $book := partialCached "handbook/book.html" . .Language.Lang -}}
   {{- $current := index $book.lookup .File.ContentBaseName -}}
+  {{- $group := index $book.groups $current.part -}}
   {{- $context := dict "book" $book "current" $current -}}
   <div class="hx:mx-auto hx:flex hextra-max-page-width lamb-book">
     {{ partial "sidebar.html" (dict "context" . "disableSidebar" true) }}
     <aside class="lamb-book-aside">{{ partial "handbook/nav.html" $context }}</aside>
     {{ partial "toc.html" . }}
     <article class="hx:w-full hx:break-words hx:flex hx:min-w-0 hx:justify-center hx:pb-8">
-      <main id="content" class="hx:w-full hx:min-w-0 hextra-max-content-width hx:px-6 hx:pt-4 hx:md:px-12">
+      <main id="content" data-reader="{{ $current.reader }}" class="hx:w-full hx:min-w-0 hextra-max-content-width hx:px-6 hx:pt-4 hx:md:px-12">
         {{ partial "custom/page-begin.html" . }}
         <div class="lamb-book-path">
           <a href="{{ $book.home.RelPermalink }}">{{ T "manualLabel" }}</a>
           <span aria-hidden="true">/</span>
-          <a href="{{ $book.home.RelPermalink }}#{{ $current.part }}">{{ $current.group }}</a>
+          <a href="{{ (index $book.starts $current.reader).page.RelPermalink }}">{{ $current.role }}</a>
         </div>
-        <div class="lamb-book-count">{{ printf (T "manualChapter") $current.number (len $book.chapters) }}</div>
+        <div class="lamb-book-count">{{ $current.group }}{{ if eq $group.mode "sequence" }} · {{ printf (T "manualStep") $current.step (len $group.chapters) }}{{ end }}</div>
         <div class="content">
           <h1>{{ .Title }}</h1>
           <div class="lamb-book-mobile hx:print:hidden">
             <details><summary>{{ T "manualOpen" }}</summary>{{ partial "handbook/nav.html" $context }}</details>
             <details class="lamb-book-toc"><summary>{{ T "manualHere" }}</summary>{{ .TableOfContents }}</details>
           </div>
+          {{ with .Params.needs }}<p class="lamb-book-needs"><strong>{{ T "manualNeeds" }}</strong> {{ $.RenderString . }}</p>{{ end }}
           {{ .Content }}
+          {{ with .Params.result }}<p class="lamb-book-result"><strong>{{ T "manualResult" }}</strong> {{ $.RenderString . }}</p>{{ end }}
         </div>
         {{ partial "handbook/foot.html" $context }}
       </main>

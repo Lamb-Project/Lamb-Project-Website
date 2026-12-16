@@ -2,7 +2,9 @@
 title: "Reutilitza plantilles i instruccions"
 description: "Dona a diversos tutors el mateix enfocament didàctic i comprova què rep cadascun."
 translationKey: v09-templates
-weight: 120
+weight: 270
+needs: "Una instrucció que vulguis reutilitzar i un [assistent que puguis editar](/ca/guides/0.9/first-assistant/)."
+result: "Pots carregar la plantilla en un altre esborrany i localitzar on s’inseriran la pregunta i les fonts."
 ---
 
 ## Redacta els dos camps {#placeholders}

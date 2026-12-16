@@ -3,6 +3,8 @@ title: "Revisa una classe i comprova l’anàlisi"
 description: "Consulta el tauler del curs com a docent i, si ets propietari de l’assistent, verifica les evidències de l’informe de LEGATUS."
 translationKey: v09-activity-analysis
 weight: 70
+needs: "Un [xat de curs](/ca/guides/0.9/publishing/) amb una conversa de prova que puguis reconèixer."
+result: "Has trobat la conversa i has comprovat si es veuen els noms. Pots justificar amb exemples què canviaries a classe."
 ---
 
 ## Què veu el professorat del curs {#dashboard}
@@ -20,3 +22,7 @@ Exporta només si la institució ho permet. Encara que els noms estiguin ocults,
 3. Obre l’informe desat. Compara quantes converses hi havia, quantes se n’han proporcionat i quantes declara haver revisat l’informe. Contrasta una conclusió amb les converses citades. Una mostra pot deixar fora tot un grup.
 
 Fes servir les evidències per revisar la classe o l’assistent. Avalua cada estudiant a part. Per recuperar el resultat, obre l’informe per data o demana «el darrer informe d’anàlisi de l’activitat desat per a Field_tutor». [Exemple amb xifres de cobertura](/ca/releases/0.9/#activity-analysis).
+
+## Com pots continuar {#next}
+
+Per treballar amb un llibre sencer, [busca fragments en una col·lecció](/ca/guides/0.9/knowledge/). Si vols col·laborar, [convida un company](/ca/guides/0.9/teams/). Per avaluar un lliurament, [comença pels criteris](/ca/guides/0.9/rubrics/).

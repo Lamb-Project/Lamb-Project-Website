@@ -63,7 +63,7 @@ Los pasos siguientes configuran la herramienta de actividades de LAMB una sola v
 
 Para configurar una actividad, el docente ya debe tener una cuenta de LAMB. LAMB la encuentra por el correo electrónico que envía Moodle, o por la cuenta que se creó cuando el docente usó por primera vez el acceso a Creator desde Moodle.
 
-**En LAMB 0.9** una cuenta con contraseña no se asocia por el correo. El docente obtiene su cuenta de una de dos maneras: abriendo una vez desde Moodle el enlace a Creator de la organización (la tercera vía de entrada de la tabla anterior), o introduciendo un código de creador en el primer lanzamiento de una actividad. Un docente que tiene cuentas así en varias organizaciones elige entre ellas en la página de configuración. Consulta [Da a los docentes su cuenta con un código de creador](/es/guides/0.9/creator-codes/).
+**En LAMB 0.9** una cuenta con contraseña no se asocia por el correo. El docente obtiene su cuenta de una de dos maneras: abriendo una vez desde Moodle el enlace a Creator de la organización (la tercera vía de entrada de la tabla anterior), o introduciendo un código de creador en el primer lanzamiento de una actividad. Un docente que tiene cuentas así en varias organizaciones elige entre ellas en la página de configuración. Consulta [Da a los docentes su cuenta con un código de creador](/es/guides/0.9/start-here/#enter-the-code).
 
 ### Devolución de calificaciones: qué necesita {#grade-return}
 

@@ -2,16 +2,18 @@
 title: "Choose the right LMS link"
 description: "Register a course activity, a staff link to Creator or one published assistant with LTI 1.1 or 1.3."
 translationKey: v09-lti
-weight: 270
+weight: 180
+needs: "The public HTTPS address, a [configured organization](/en/guides/0.9/first-administration/) and someone who can register a tool on the campus platform."
+result: "You can identify the selected destination, protocol and organization, and see the expected screen from a test course."
 ---
 
-For a new class, start with the **course activity**. A teacher configures it once. Each student uses the same link with their own LMS identity. Use the other links only when you want the destination they open.
+**Learning Tools Interoperability (LTI)** lets a campus platform such as Moodle open LAMB with the person’s course role. For a new course use the **course activity**. A teacher sees setup or a dashboard. A student sees the assigned activity.
 
 ## Which page should open? {#routes}
 
 | Destination | LTI 1.1 launch path | LTI 1.3 custom parameters |
 |---|---|---|
-| [Course activity](/en/guides/0.9/publishing/) | `/lamb/v1/lti/launch` | Omit `lamb_tool` |
+| Course activity | `/lamb/v1/lti/launch` | Omit `lamb_tool` |
 | Creator | `/lamb/v1/lti_creator/launch` | `lamb_tool=creator` + `organization=<slug>` |
 | One published assistant | `/lamb/v1/lti_users/lti` | `lamb_tool=assistant` + `assistant=<publication-key>` |
 

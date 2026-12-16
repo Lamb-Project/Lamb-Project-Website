@@ -2,16 +2,18 @@
 title: "Elige el enlace correcto para el campus virtual"
 description: "Registra una actividad de curso, un acceso docente a Creator o un asistente publicado mediante LTI 1.1 o 1.3."
 translationKey: v09-lti
-weight: 270
+weight: 180
+needs: "La dirección pública HTTPS, una [organización configurada](/es/guides/0.9/first-administration/) y alguien que pueda registrar herramientas en el campus."
+result: "Puedes identificar el destino, el protocolo y la organización elegidos y ver la pantalla prevista desde un curso de prueba."
 ---
 
-Para una clase nueva, empieza con la **actividad de curso**. Un docente la configura una vez. Cada estudiante usa el mismo enlace con su identidad del campus. Usa los demás enlaces cuando necesites sus destinos específicos.
+El estándar **Learning Tools Interoperability (LTI)** permite a una plataforma como Moodle abrir LAMB indicando el rol de la persona en el curso. Para un curso nuevo usa la **actividad de curso**. El docente ve la configuración o el panel. El estudiante ve la actividad asignada.
 
 ## ¿Qué página debe abrirse? {#routes}
 
 | Destino | Ruta de lanzamiento LTI 1.1 | Parámetros personalizados LTI 1.3 |
 |---|---|---|
-| [Actividad de curso](/es/guides/0.9/publishing/) | `/lamb/v1/lti/launch` | Omite `lamb_tool` |
+| Actividad de curso | `/lamb/v1/lti/launch` | Omite `lamb_tool` |
 | Creator | `/lamb/v1/lti_creator/launch` | `lamb_tool=creator` + `organization=<slug>` |
 | Un asistente publicado | `/lamb/v1/lti_users/lti` | `lamb_tool=assistant` + `assistant=<clave-de-publicación>` |
 

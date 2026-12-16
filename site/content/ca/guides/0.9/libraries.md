@@ -2,7 +2,9 @@
 title: "Conserva originals i revisa conversions"
 description: "Fes servir una biblioteca per comparar un document amb el Markdown abans d’incorporar-lo a una base de coneixement."
 translationKey: v09-libraries
-weight: 100
+weight: 250
+needs: "Un document del curs que puguis pujar. La biblioteca en conserva una còpia i el text extret."
+result: "Has comparat l’extracció amb l’original i saps quina versió vols que faci servir l’assistent."
 ---
 
 ## Desa un document {#import}

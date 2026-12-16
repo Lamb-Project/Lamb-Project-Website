@@ -2,7 +2,9 @@
 title: "Give LEGATUS a teaching context"
 description: "Save a description of a class and try the same question with and without it."
 translationKey: v09-scenarios
-weight: 150
+weight: 300
+needs: "A class, a learning goal and a question you can ask twice."
+result: "You can point to the parts of the reply that changed when you supplied the class description."
 ---
 
 ## Write a learning scenario {#plan}

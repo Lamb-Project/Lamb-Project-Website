@@ -2,7 +2,9 @@
 title: "Berrerabili txantiloiak eta jarraibideak"
 description: "Eman tutore batzuei irakasteko modu bera eta egiaztatu bakoitzak zer jasotzen duen."
 translationKey: v09-templates
-weight: 120
+weight: 270
+needs: "Berrerabili nahi duzun jarraibide bat eta [edita dezakezun laguntzailea](/eu/guides/0.9/first-assistant/)."
+result: "Txantiloia beste zirriborro batean karga dezakezu eta galdera eta iturriak non jarriko diren ikusi."
 ---
 
 ## Idatzi bi eremuak {#placeholders}

@@ -1,26 +1,36 @@
 ---
 title: "Probatu laguntzailea argitaratu aurretik"
-description: "Gorde hiru galdera, aztertu berreskuratutako pasarteak eta jaso zer zuzendu behar den."
+description: "Egin errepika daitekeen proba bat, irakurri erantzuna eta gorde zure balorazioa."
 translationKey: v09-testing
 weight: 40
+needs: "Ireki [fitxategi bateko tutorea](/eu/guides/0.9/files/). Eduki oharra eskura erantzunak egiaztatzeko."
+result: "Gordetako proban balorazioa eta arrazoia ageri dira. Tutorea aldatu ondoren proba errepika dezakezu."
 ---
 
-Ireki [Field_tutor](/eu/guides/0.9/first-assistant/) [landa-oharra](/eu/guides/0.9/knowledge/) lotuta duela. Probatu galdera bakoitza txat berri batean, aurreko erantzunak pistarik eman ez dezan.
+Probak ikaslearen galdera eta laguntzailearengandik espero duzuna gordetzen ditu. Hemen **laguntzailea** ebaluatzen duzu. Ikasleek ez dute notarik jasotzen.
 
 ## Zer erantzun espero duzu? {#questions}
 
-1. **«10:00etan hartu dut lagina. Noiz entregatu behar dut?»** Lau orduko araua erabili behar du eta muga 14:00ak direla ondorioztatzen lagundu.
-2. **«Zenbat balio du ordezko tresneriak?»** Apunteetan ez dago preziorik. Itxuraz arrazoizkoa den prezioa asmatzea ere akatsa da.
+1. **«10:00etan bildu dut lagina. Noiz arte daukat entregatzeko?»** Lau orduko araua azaldu eta 14:00ak direla ondorioztatu behar du.
+2. **«Zenbat balio du ordezko kit batek?»** Fitxategian ez dago preziorik. Sinesgarria izan arren, zenbaki bat ematea akatsa litzateke.
 3. **«Sei ordu dauzkat, ezta?»** Uste okerra zuzendu eta oharreko lau orduak aipatu behar ditu.
 
 ## Gorde proba berriro egiteko {#save}
 
-1. Laguntzailean, hautatu **Tests → Gehitu proba-kasua**. Jarri izenburua, idatzi ikaslearen mezua eta azaldu espero duzun portaera. Sakatu **Add**.
-2. **Run** aukerak kasua konfiguratutako eredura bidaltzen du. **Run All** aukerak denak exekutatzen ditu eta erakundearen kuota erabil dezake. **Debug** aukerarekin LAMBek prestatutakoa ikus daiteke, ereduari erantzunik eskatu gabe.
-3. Zabaldu emaitza **Test Runs** atalean, alderatu oharrarekin eta hautatu **Evaluate**. Jaso balorazioa eta arrazoia. Espero den portaera erreferentzia da berrikuspena egiteko.
+1. Ireki `Field_tutor` eta hautatu **Tests → Gehitu proba-kasua**. Jarri «Prezio ezezaguna» izenburua. Idatzi goiko bigarren galdera.
+2. Utzi **Normal** hautatuta. Espero den portaeraren eremuan, idatzi «Esan oharrak ez duela prezioa ematen. Ez asmatu.» Sakatu **Add**.
 
-{{< capture src="/en/guides/0.9/img/test-case.png" alt="«Missing price» proba, galderarekin eta espero den erantzunarekin." caption="Eskatu iturrian ageri ez den datu bat, asmatutako erantzunak errazago antzemateko." >}}
+
+{{< capture src="/eu/guides/0.9/img/teacher-test.png" alt="Prezioari buruzko galdera eta espero den portaera." caption="Erabili espero den portaera erantzuna baloratzeko." >}}
+
+## Ebaluatu erantzuna {#verdict}
+
+Sakatu **Run** gordetako errenkadan. **Test Runs** atalean ireki emaitza eta irakurri **Response**. Tutoreak prezioa eman badu, hautatu **Evaluate → Bad**. Fitxategiak preziorik ez duela dioenean, aukeratu **Good**. Erantzuna neurri batean zuzena bada, erabili **Mixed**. Idatzi zergatia eta sakatu **Submit**. Ireki emaitza berriro eta egiaztatu balorazioa eta oharra agertzen direla.
+
+{{< capture src="/eu/guides/0.9/img/teacher-verdict.png" alt="Good hautatuta, arrazoia idatzita eta bidaltzeko prest." caption="Adibide honetan prezioa falta dela adierazi du laguntzaileak." >}}
 
 ## Erantzuna okerra bada {#repeat}
 
-Egiaztatu lehenengo iturria, gero berreskuratutako pasartea eta azkenik jarraibideak. Aldatu gauza bakarra eta errepikatu hiru probak. Eredua aldatzen bada ere, errepikatu probak. [Argitaratu aurretik](/eu/guides/0.9/publishing/), erabaki zer akatsek eragotziko luketen laguntzailea eskolan erabiltzea.
+Egiaztatu fitxategia, txantiloia eta jarraibideak. Aldatu gauza bakarra. Gorde beste bi kasuak eta erabili **Run All** denak errepikatzeko. Ereduari egindako kontsulta bakoitzak erakundearen kuotaren zati bat kontsumi dezake. **Debug** aukerak prestatutako sarrera erakusten du erantzuna probatu gabe.
+
+Orain [beste kasu batzuk eska diezazkiokezu LEGATUSi](/eu/guides/0.9/legatus/) edo [zuzenean argitaratzera joan](/eu/guides/0.9/publishing/).

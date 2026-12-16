@@ -2,7 +2,9 @@
 title: "Da a cada conversación sus propios valores con los filtros del prompt"
 description: "Escribe marcadores como {{RANDOM:25-70}} en las instrucciones de un asistente para que cada conversación reciba sus propios números: otro cliente, otro presupuesto u otro ejercicio para cada estudiante, fijo durante toda la conversación."
 translationKey: v09-prompt-filters
-weight: 130
+weight: 280
+needs: "Un [asistente de prueba](/es/guides/0.9/first-assistant/) sin publicar y un ejercicio con un dato que pueda variar."
+result: "El valor se mantiene durante la conversación. Un chat nuevo hace otro sorteo dentro del intervalo permitido."
 ---
 
 **Para docentes.** Un filtro del prompt rellena valores en las instrucciones de un asistente cuando empieza una conversación. Con el filtro que incluye LAMB 0.9, escribes `{{RANDOM:25-70}}` en el prompt del sistema y cada conversación nueva recibe su propio número entero entre 25 y 70. El número se mantiene durante toda esa conversación.

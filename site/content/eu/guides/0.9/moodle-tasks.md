@@ -2,10 +2,18 @@
 title: "Lan egin Moodleko materialekin eta foroekin"
 description: "Irakurri baliabide bat, berrikusi inportazioa eta egiaztatu foro baten laburpenaren iturriak."
 translationKey: v09-moodle-tasks
-weight: 170
+weight: 310
+needs: "Eskolak ematen dituzun ikastaro bat, [LEGATUS](/eu/guides/0.9/legatus/) erabiltzeko aukera eta Moodleko datuak erabiltzeko baimena."
+result: "Moodleko iturria identifikatu eta ikastaroan benetan zer aldatu den egiazta dezakezu."
 ---
 
-Hasi praktiketako ikastaro batean [irakaslearen konektorearekin](/eu/guides/0.9/moodle/#connector). Irakurketak berehala egin daitezke. Egiaztatu [baimendutako zerbitzuak](/eu/guides/0.9/legatus/#data) ikasle jakinei, mezuei edo bidalketei buruz galdetu aurretik. Ez idatzi kredentzialik elkarrizketan.
+## Konektatu zure Moodle kontua {#connect}
+
+Ikastarotik LAMB irekitzeak jarduerarako sarbidea ematen dizu. LEGATUSi ikastaroa irakurtzeko baimena ematea beste erabaki bat da. Erakundeak konexioa gaitu behar du lehenik.
+
+Ireki **Moodle** Creator aplikazioan. Erabili mugikorretarako zerbitzuko zure tokena edo jarraitu QR bidez automatikoki sartzeko argibideei. Gorde pribatuan tokena, QR kodea eta tokiko komandoa. Egiaztatu kontua eta ikastaro-zerrenda. Eskatu [LEGATUSi](/eu/guides/0.9/legatus/) probako ikastaro bateko karpeta baten edukia zerrendatzeko ezer inportatu aurretik. LAMBen deskonektatzean gordetako kredentziala kentzen da. Tokena agerian geratu bada, baliogabetu Moodlen.
+
+Hasi praktiketako ikastaro batean irakaslearen konektorearekin. Irakurketak berehala egin daitezke. Egiaztatu [baimendutako zerbitzuak](/eu/guides/0.9/legatus/#data) ikasle jakinei, mezuei edo bidalketei buruz galdetu aurretik. Ez idatzi kredentzialik elkarrizketan.
 
 ## Berrikusi karpeta baten inportazioa {#plan}
 

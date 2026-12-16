@@ -1,11 +1,13 @@
 ---
-title: "Añade y comprueba los materiales del curso"
+title: "Busca fragmentos en una base de conocimiento"
 description: "Sube una nota, recupera una frase y conecta la base de conocimiento a un asistente nuevo."
 translationKey: v09-knowledge
-weight: 20
+weight: 230
+needs: "Una nota breve, permiso para indexarla y práctica con [asistentes de un archivo](/es/guides/0.9/files/)."
+result: "La consulta devuelve la norma y el archivo de origen. El nuevo tutor puede aplicarla en otra conversación."
 ---
 
-Con la generación aumentada por recuperación (RAG), LAMB busca fragmentos en tus fuentes y los incluye en la petición al modelo. Empieza por una frase que puedas comprobar. Usa solo material autorizado para los servicios de indexación y los modelos de tu institución.
+El [tutor de un archivo](/es/guides/0.9/files/) lee una nota entera. Para textos largos, una **base de conocimiento** es una colección donde LAMB puede buscar. Divide los documentos en fragmentos y envía una selección junto con la pregunta. Es una forma de generación aumentada por recuperación (RAG).
 
 ## 1. Prepara una fuente {#note}
 
@@ -29,4 +31,6 @@ Abre **Consulta**, escribe «muestras de agua» y pulsa **Enviar consulta**. Com
 
 ## 4. Úsala en un asistente {#attach}
 
-[Crea el tutor](/es/guides/0.9/first-assistant/). Antes de guardar, elige **Simple Rag** y marca `field_course`. Comprueba que la plantilla incluye `{context}` para los fragmentos y `{user_input}` para la pregunta. Si ya guardaste el asistente con **No Rag**, crea otro. El procesador queda bloqueado al editar.
+Crea otro asistente, por ejemplo `Field_library`. Reutiliza [las instrucciones del tutor](/es/guides/0.9/files/#attach). Antes de guardar, elige **Simple Rag** y marca `field_course`. Conserva `{context}` para los fragmentos y `{user_input}` para la pregunta. [Repite las pruebas](/es/guides/0.9/testing/#questions) y compara las respuestas.
+
+{{< capture src="/es/guides/0.9/img/assistant-field.png" alt="Field_tutor con descripción, instrucciones y el modelo predeterminado seleccionado." caption="Está seleccionado Simple Rag y la casilla field_course está marcada." >}}

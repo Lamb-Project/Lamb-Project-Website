@@ -2,7 +2,9 @@
 title: "Reutiliza plantillas e instrucciones"
 description: "Da a varios tutores el mismo enfoque didáctico y comprueba qué recibe cada uno."
 translationKey: v09-templates
-weight: 120
+weight: 270
+needs: "Una instrucción que quieras reutilizar y un [asistente que puedas editar](/es/guides/0.9/first-assistant/)."
+result: "Puedes cargar la plantilla en otro borrador y localizar dónde se insertarán la pregunta y las fuentes."
 ---
 
 ## Redacta los dos campos {#placeholders}

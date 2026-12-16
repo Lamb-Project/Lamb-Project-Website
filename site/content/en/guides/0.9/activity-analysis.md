@@ -3,6 +3,8 @@ title: "Review a class and check an analysis"
 description: "Use the course dashboard as an instructor and check the evidence behind a saved LEGATUS report as the assistant owner."
 translationKey: v09-activity-analysis
 weight: 70
+needs: "A [course chat](/en/guides/0.9/publishing/) with a practice exchange you can recognize."
+result: "You found the exchange, checked the name setting and know which evidence supports any change to the lesson."
 ---
 
 ## What a course teacher can see {#dashboard}
@@ -20,3 +22,7 @@ Only export if your institution permits it. The file can contain identifiable me
 3. Open the saved report. Compare the number of available conversations, the sample provided and how many the report says it reviewed. Follow a finding back to the quoted conversations. A sample can miss a whole group.
 
 Use the evidence to revise the lesson or assistant. Keep individual grading separate. To find the result again, open the dated report or ask for “the most recent saved activity analysis report for Field_tutor”. [See a report with coverage counts](/en/releases/0.9/#activity-analysis).
+
+## Where to go next {#next}
+
+For a whole handbook, [search passages in a collection](/en/guides/0.9/knowledge/). To work together, [invite a colleague](/en/guides/0.9/teams/). For a graded assignment, [start with the marking criteria](/en/guides/0.9/rubrics/).

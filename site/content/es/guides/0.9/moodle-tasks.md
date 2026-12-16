@@ -2,10 +2,18 @@
 title: "Trabaja con materiales y foros de Moodle"
 description: "Lee un recurso, revisa una importación y comprueba las pruebas que sustentan el resumen de un foro."
 translationKey: v09-moodle-tasks
-weight: 170
+weight: 310
+needs: "Un curso en el que impartes clase, acceso a [LEGATUS](/es/guides/0.9/legatus/) y permiso para usar datos de Moodle."
+result: "Puedes identificar el origen en Moodle y comprobar en el curso qué ha cambiado realmente."
 ---
 
-Empieza en un curso de prácticas con el [conector docente](/es/guides/0.9/moodle/#connector). Las lecturas pueden ejecutarse de inmediato. Comprueba los [servicios autorizados](/es/guides/0.9/legatus/#data) antes de preguntar por estudiantes identificados, mensajes o entregas. No pongas credenciales en la conversación.
+## Conecta tu cuenta de Moodle {#connect}
+
+Abrir LAMB desde el curso te da acceso a tu actividad. Autorizar a LEGATUS a leer el curso es una decisión aparte. Primero tu organización debe habilitar la conexión.
+
+En Creator, abre **Moodle**. Usa tu token personal del servicio móvil o sigue las instrucciones de inicio automático por QR. Mantén en privado el token, el QR y el comando local. Comprueba la cuenta y la lista de cursos. Pide a [LEGATUS](/es/guides/0.9/legatus/) que liste una carpeta de un curso de prueba antes de importar nada. Desconectar en LAMB elimina la credencial guardada. Si el token ha quedado expuesto, revócalo en Moodle.
+
+Empieza en un curso de prácticas con el conector docente. Las lecturas pueden ejecutarse de inmediato. Comprueba los [servicios autorizados](/es/guides/0.9/legatus/#data) antes de preguntar por estudiantes identificados, mensajes o entregas. No pongas credenciales en la conversación.
 
 ## Revisa la importación de una carpeta {#plan}
 

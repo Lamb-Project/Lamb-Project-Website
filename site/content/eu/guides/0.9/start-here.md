@@ -1,27 +1,44 @@
 ---
-title: "Hasi ikastaroko galdera batekin"
-description: "Aukeratu nola sartu LAMBen, ikusi nola iristen den laguntzaile bat ikastarora eta erabaki zer den erantzun egoki bat."
+title: "Nola sartuko naiz LAMBen?"
+description: "Ireki ikastaroa, erabili Creator kodea eskatzen badizute eta aurkitu non sortu laguntzailea."
 translationKey: v09-start-here
 weight: 10
+needs: "Irakasle zaren ikastaro bat. Hemen has zaitezke LAMBen inoiz sartu ez bazara ere."
+result: "**Ikaskuntza Laguntzaileak**, zure erakundearen izena eta **Sortu Laguntzailea** ikusten dituzu. Badakizu ikastaroko zer jardueratara itzuli."
 ---
 
-## Aukeratu nondik hasi {#roles}
+## Ireki ikastaroa irakasle gisa {#roles}
 
-- **Ikaslea.** Ireki irakaslearen esteka. [Egin galdera bat](/eu/guides/0.9/student-chat/#enter), [bidali PDF bat](/eu/guides/0.9/supervised-assessment/#submit) edo [sartu RAG tailerrean](/eu/guides/0.9/teams/#workshop). Erabili jarduera horri dagokion kodea bakarrik.
-- **Irakaslea.** Sartu Creatorren erakundearen kontuarekin edo ireki jarduera ikastaroan irakasle gisa. Campusak [Creator kodea](/eu/guides/0.9/creator-codes/#enter-the-code) eskatzen badizu, eskatu erakundeko administratzaileari.
-- **Administratzailea.** [Instalatu LAMB](/eu/guides/0.9/installation/) edo [konfiguratu lehen erakundea](/eu/guides/0.9/first-administration/). Eman irakasle bati sarbidea ikasle-kontu batekin probatu aurretik.
-- **Garatzailea.** [Konektatu aplikazio bat](/eu/guides/0.9/learning-tool/) edo [erabili komando-lerroa](/eu/guides/0.9/cli/).
+Hasteko, ireki **zure erakundeko Moodle edo campus birtuala**. Ikastaroan irekitzen duzun estekari **jarduera** esaten dio LAMBek. **Creator** ikasleek erabiliko dutena prestatzeko lan-eremua da.
 
-## Zer doa non? {#map}
+- **Badago LAMB jarduera bat.** Ireki. Gida honetarako erabili proba-ikastaro bat. Emaitzen panela agertzen bada, norbaitek konfiguratu du jarduera. Utzi bere horretan.
+- **Jarduerak gehi ditzakezu.** Moodlen, aktibatu edizioa, hautatu **Gehitu jarduera edo baliabide bat** eta aukeratu zure erakundeko LAMB tresna. Baliteke **Kanpoko tresna** atalean egotea. Eman `Irteera` izena, gorde eta ireki.
+- **Ez dago estekarik edo tresnarik?** Eskatu campuseko laguntza-zerbitzuari ikastaro honetan LAMB gaitzeko eta irakasle gisa agertzen zarela egiaztatzeko. Eman ikastaroaren izena eta esteka.
 
-**Creatorren** prestatzen da eskola. Begiratu zure izenaren azpian ageri den erakundea. Haren araberakoak dira erabil ditzakezun ereduak eta tresnak. Ezer sortu aurretik, hautatu zure lan-eremua edo [talde bat](/eu/guides/0.9/teams/). Taldean gordetzen duzuna partekatua da.
+## «Creator code» agertzen bada {#enter-the-code}
 
-**Laguntzaileak** jarraibideak, eredu bat eta, behar izanez gero, iturriak uztartzen ditu. Eskola honetan **ezagutza-baseak** galderarekin lotutako pasarteak bilatzen ditu. LAMBek ereduari bidaltzen dizkio galderarekin batera. Horri berreskurapen bidezko sorkuntza areagotua edo **RAG** esaten zaio. Egiaztatu pasartea eta erantzuna.
+Erabili erakundeak irakasleentzat emandako kodea. Ez baduzu, irakurri eremuaren gaineko mezua. Eskatu **Creator kodea** zure ikastetxeko LAMB arduradunari. Gorde pribatuan.
 
-Ikastaroan ikasleek **jarduera** bat irekitzen dute. Laguntzailea [argitaratzean](/eu/guides/0.9/publishing/#publish) aukeren artean agertzen da. Irakasleak jardueran hautatu eta gorde behar du.
+{{< capture src="/en/guides/0.9/img/teacher-entry.png" alt="Ikastarotik lehen aldiz sartzean Creator kodea eskatzen zaio irakasleari." caption="Pantaila hau ingelesez dago. Zure erakundeak idazten du laukitxo urdineko mezua." >}}
 
-## Probatu landa-laneko eskola {#lesson}
+Sartu kodea eta sakatu **Create my account and continue**. Zure kontua sortuko da. Hurrengoan, ireki jarduera campus beretik. Normalean ez duzu pasahitzik edo beste koderik beharko. Kodea onartzen ez badu, egiaztatu karaktereak eta eskatu indarrean dagoen kode bat. Saioa iraungi bada, ireki berriro jarduera.
 
-1. [Gorde arau bat](/eu/guides/0.9/knowledge/#note). Laginak lau orduko epean iritsi behar dira. Utzi ordezko kitaren prezioa aipatu gabe.
-2. [Sortu `Field_tutor`](/eu/guides/0.9/first-assistant/). [Probatu](/eu/guides/0.9/testing/#questions) 10etan hartutako laginarekin. 14:00etarako iritsi behar du. Galdetu prezioa ere. Erantzun on batek esango du apunteek ez dutela preziorik ematen.
-3. [Konektatu ikastaroa](/eu/guides/0.9/publishing/#setup). Probatu ikasle-kontu batekin. Ireki berriro esteka eta [bilatu elkarrizketa bera irakasle gisa](/eu/guides/0.9/activity-analysis/#dashboard). Eskola hasi aurretik, azaldu nork irakur dezakeen txata.
+## Ikastaroak beste pantaila bat irekitzen badu {#map}
+
+- **Jardueraren konfigurazioa.** Aukeratu zure erakundea eta sakatu **Ireki LAMB Creator**. Hona itzuliko zara laguntzailea sortutakoan.
+- **Irakaslearen panela.** Erabili Creator esteka agertzen bada, edo ireki proba-jarduera berri bat. Ikaslearen txata bakarrik ikusten baduzu, egiaztatu ikastaroko rola.
+- **Ikastetxeak irakasleentzako esteka edo helbide bat eman dizu.** Handik sar zaitezke Creatorren praktikatzeko. Posta elektroniko eta pasahitz bidezko kontua eta ikastarokoa bereizita daude, helbide bera izan arren. Gida honetarako erabili ikastarokoa baldin baduzu.
+
+## Begiratu zure izenaren azpian zer agertzen den {#several-organizations}
+
+Zure **erakundea** LAMBerako sarbidea ematen dizun ikastetxea edo saila da. Bi ikastetxetan lan egiten baduzu, erabili zure izenaren azpiko menua erakundez aldatzeko. Beste bat gehitzeko, jardueraren konfigurazioan aukeratu **Gehitu erakunde bat sortzaile-kode batekin** eta sartu ikastetxe horren kodea.
+
+{{< capture src="/eu/guides/0.9/img/teacher-home.png" alt="Creator, laguntzaileen zerrenda hutsik eta Campus Nord erakundea." caption="Normala da lehen aldian zerrenda hutsik egotea. Goiko barrak ikastaroko jarduerara itzultzeko aukera ematen dizu." >}}
+
+## Nola itzuli ikastarora {#returning}
+
+Amaitzean, sakatu **Itzuli jarduerara** goiko barran. Fitxa bakoitzak bere jarduera gogoratzen du, baina erakundea aldatzen baduzu, Creatorren fitxa guztietan aldatuko da. Barra desagertzen bada edo **Session expired** ikusten baduzu, ireki berriro jarduera ikastarotik.
+
+## Zure lehen eskola {#lesson}
+
+Geratu Creatorren. Lehenik, ur lagina zer ordutan bildu den galdetuko duen laguntzaile bat sortuko duzu. Ondoren, laborategiko arau bat emango diozu bigarren laguntzaileari eta erantzuna nola aldatzen den egiaztatuko duzu. Gero aukeratzen duzun laguntzailea bakarrik erabiliko du ikasgelak.

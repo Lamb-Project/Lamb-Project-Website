@@ -2,7 +2,9 @@
 title: "Investigate failures, usage and upgrades"
 description: "Trace a failed answer, interpret a course allowance and rehearse a change of version."
 translationKey: v09-operations
-weight: 300
+weight: 200
+needs: "A running service, the affected organization and the local time of a failed or successful test request."
+result: "You can trace the request to a service and repeat it after a change without exposing course data in the report."
 ---
 
 ## Find the failed service {#log}
@@ -11,7 +13,7 @@ In the organization dashboard, expand **Service log**. Match the teacher’s loc
 
 {{< capture src="/en/guides/0.9/img/service-log.png" alt="Service log showing two model failures grouped in one entry." caption="Read the occurrence count as well as the number of rows." >}}
 
-- **Retrieval**. [Query the collection](/en/guides/0.9/knowledge/#query) directly. If it returns the passage, check the assistant’s selected base and retrieval processor.
+- **Retrieval**. Query the collection directly. If it returns the passage, check the assistant’s selected base and retrieval processor.
 - **Model**. Check availability, credentials and rate limits. Site administrators can compare organizations in **Admin**. [Service log reference](https://github.com/Lamb-Project/lamb/blob/d6c85bdf54a0f55811dae7ba26eebc3315758cd5/Documentation/organization-service-log.md).
 
 ## Read the LLM access report {#usage}

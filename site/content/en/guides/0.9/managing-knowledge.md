@@ -2,7 +2,9 @@
 title: "Prepare PDFs and improve retrieval"
 description: "Choose how to split a source, verify an illustration and repair a passage that lost its context."
 translationKey: v09-managing-knowledge
-weight: 90
+weight: 240
+needs: "A [knowledge base](/en/guides/0.9/knowledge/) you can edit and the original source for comparison."
+result: "You can trace an answer to a passage that still includes the conditions or exceptions in the original."
 ---
 
 ## Choose a processor {#sources}

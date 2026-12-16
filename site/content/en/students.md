@@ -15,7 +15,7 @@ Your teacher or institution provides the link to your activity, usually inside y
 
 You do not need to create an account with an AI company to use a LAMB activity. You enter through your course.
 
-**Using LAMB 0.9?** [Open the course chat](/en/guides/0.9/student-chat/), [submit a PDF](/en/guides/0.9/supervised-assessment/#submit) or [join a team](/en/guides/0.9/teams/).
+**[Student guide for LAMB 0.9](/en/guides/0.9/student-activities/)** · [Chat](/en/guides/0.9/student-chat/) · [Submit a PDF](/en/guides/0.9/student-submission/) · [Join a workshop](/en/guides/0.9/student-workshop/) · [Use a course key](/en/guides/0.9/student-key/)
 
 ## What LAMB is designed to give you
 

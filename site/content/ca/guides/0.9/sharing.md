@@ -2,7 +2,9 @@
 title: "Comparteix un assistent amb un company"
 description: "Tria entre l’accés individual, l’edició conjunta i una activitat per a la classe."
 translationKey: v09-sharing
-weight: 180
+weight: 330
+needs: "Un assistent teu i un company que hi necessiti accés a Creator."
+result: "El company pot fer la feina acordada i tu pots comprovar o retirar l’accés."
 ---
 
 ## Què ha de poder fer l’altra persona? {#compare}

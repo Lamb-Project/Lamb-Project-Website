@@ -63,7 +63,7 @@ Hurrengo urratsek LAMBen jarduera-tresna behin konfiguratzen dute Moodle gune os
 
 Irakasle batek LAMB kontua izan behar du dagoeneko jarduera bat konfiguratzeko. LAMBek Moodlek bidaltzen duen posta elektronikoaren bidez aurkitzen du, edo irakasleak Moodletik Creator sarbidea lehen aldiz erabili zuenean sortu zen kontuaren bidez.
 
-**LAMB 0.9 bertsioan** pasahitzdun kontu bat ez da postaren bidez lotzen. Irakasleak bi modutan lor dezake kontua: Moodletik erakundearen Creator esteka behin irekiz (goiko taulako hirugarren sarbide-bidea), edo jarduera bat lehen aldiz abiaraztean sortzaile-kode bat sartuz. Horrelako kontuak hainbat erakundetan dituen irakasleak konfigurazio-orrian aukeratzen du haien artean. Ikus [Eman irakasleei beren kontua sortzaile-kode batekin](/eu/guides/0.9/creator-codes/).
+**LAMB 0.9 bertsioan** pasahitzdun kontu bat ez da postaren bidez lotzen. Irakasleak bi modutan lor dezake kontua: Moodletik erakundearen Creator esteka behin irekiz (goiko taulako hirugarren sarbide-bidea), edo jarduera bat lehen aldiz abiaraztean sortzaile-kode bat sartuz. Horrelako kontuak hainbat erakundetan dituen irakasleak konfigurazio-orrian aukeratzen du haien artean. Ikus [Eman irakasleei beren kontua sortzaile-kode batekin](/eu/guides/0.9/start-here/#enter-the-code).
 
 ### Kalifikazioak itzultzea: zer behar den {#grade-return}
 

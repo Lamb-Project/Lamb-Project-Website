@@ -2,7 +2,9 @@
 title: "Eman LEGATUSi irakaskuntzaren testuingurua"
 description: "Gorde talde baten deskribapena eta egin galdera bera deskribapenarekin eta deskribapenik gabe."
 translationKey: v09-scenarios
-weight: 150
+weight: 300
+needs: "Ikasgela bat, ikaskuntza-helburua eta bi aldiz egin dezakezun galdera."
+result: "Ikasgelaren deskribapena ematean erantzunaren zer atal aldatu diren adieraz dezakezu."
 ---
 
 ## Idatzi ikaskuntza-eszenatokia {#plan}

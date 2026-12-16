@@ -1,11 +1,13 @@
 ---
-title: "Afegeix i comprova els materials del curs"
+title: "Cerca fragments en una base de coneixement"
 description: "Puja una nota, recupera una frase i connecta la base de coneixement a un assistent nou."
 translationKey: v09-knowledge
-weight: 20
+weight: 230
+needs: "Una nota breu, permís per indexar-la i pràctica amb [assistents d’un fitxer](/ca/guides/0.9/files/)."
+result: "La consulta retorna la norma i el fitxer d’origen. El tutor nou pot aplicar-la en una altra conversa."
 ---
 
-Amb la generació augmentada per recuperació (RAG), LAMB cerca fragments a les fonts i els inclou a la petició al model. Comença amb una frase que puguis comprovar. Fes servir només material autoritzat per als serveis d’indexació i els models de la institució.
+El [tutor d’un fitxer](/ca/guides/0.9/files/) llegeix tota una nota. Per a textos llargs, una **base de coneixement** és una col·lecció on LAMB pot cercar. Divideix els documents en fragments i n’envia una selecció amb la pregunta. És una forma de generació augmentada per recuperació (RAG).
 
 ## 1. Prepara una font {#note}
 
@@ -29,4 +31,6 @@ Obre **Consulta**, escriu «mostres d’aigua» i prem **Envia la consulta**. Co
 
 ## 4. Fes-la servir en un assistent {#attach}
 
-[Crea el tutor](/ca/guides/0.9/first-assistant/). Abans de desar, tria **Simple Rag** i marca `field_course`. Comprova que la plantilla inclou `{context}` per als fragments i `{user_input}` per a la pregunta. Si ja has desat l’assistent amb **No Rag**, crea’n un altre. El processador queda blocat en editar.
+Crea un altre assistent, per exemple `Field_library`. Reutilitza [les instruccions del tutor](/ca/guides/0.9/files/#attach). Abans de desar, tria **Simple Rag** i marca `field_course`. Conserva `{context}` per als fragments i `{user_input}` per a la pregunta. [Repeteix les proves](/ca/guides/0.9/testing/#questions) i compara les respostes.
+
+{{< capture src="/ca/guides/0.9/img/assistant-field.png" alt="Field_tutor amb descripció, instruccions i el model per defecte seleccionat." caption="S’ha triat Simple Rag i s’ha marcat la casella field_course." >}}

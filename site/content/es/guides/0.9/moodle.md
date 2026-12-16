@@ -2,8 +2,12 @@
 title: "Conecta LAMB y Moodle"
 description: "Configura el enlace del curso y decide por separado si el profesorado puede usar datos de Moodle con LEGATUS."
 translationKey: v09-moodle
-weight: 280
+weight: 190
+needs: "Acceso de administración a Moodle y los [datos de registro LTI](/es/guides/0.9/lti/) acordados con quien administra LAMB."
+result: "Los dos roles llegan a la pantalla correcta. Sabes qué permisos adicionales hacen falta para las notas o los datos del curso."
 ---
+
+Si tu campus usa otra plataforma, [pasa a la comprobación de servicios](/es/guides/0.9/operations/).
 
 Para el curso usa la herramienta externa estándar de Moodle. El conector opcional permite a LEGATUS acceder a la cuenta de Moodle del docente. Una actividad LTI funciona sin él. Ninguna de las dos vías requiere instalar un complemento propio en Moodle.
 
@@ -16,17 +20,17 @@ En la administración del sitio de Moodle, busca **Herramienta externa → Gesti
 
 ## 2. Prueba dos veces el mismo enlace {#check}
 
-1. Como docente, activa la edición. Añade una herramienta externa, elige la herramienta LAMB configurada y guarda. Ábrela y [configura un chat](/es/guides/0.9/publishing/).
+1. Usa una cuenta docente de prueba. Añade la herramienta LAMB registrada a un curso de pruebas, ábrela y configura un chat.
 2. Con otra cuenta matriculada como estudiante, abre el enlace, lee el aviso y entra. Si Moodle incrusta la herramienta, abre el chat en la pestaña que te ofrece. Envía una pregunta, sal y vuelve a abrir la misma actividad de Moodle. Busca tu conversación.
 
 {{< capture src="/en/guides/0.9/img/moodle-entry.png" alt="Moodle muestra el aviso de LAMB en la actividad Classroom." caption="Comprobado con una cuenta de estudiante distinta en Moodle 4.5." >}}
 
 ## Comprueba la devolución de notas {#grade-return}
 
-En [Evaluación supervisada](/es/guides/0.9/supervised-assessment/), activa las calificaciones en la actividad de Moodle y permite que la herramienta las devuelva. LTI 1.3 necesita el servicio de calificaciones y su columna. LTI 1.1 usa Outcomes. Haz una entrega de prueba y revisa el libro de calificaciones cuando el docente publique la nota.
+En Evaluación supervisada, activa las calificaciones en la actividad de Moodle y permite que la herramienta las devuelva. LTI 1.3 necesita el servicio de calificaciones y su columna. LTI 1.1 usa Outcomes. Haz una entrega de prueba y revisa el libro de calificaciones cuando el docente publique la nota.
 
 ## Opcional · Conecta una cuenta docente de Moodle {#connector}
 
 **Administración.** Autoriza primero los modelos y servicios que pueden recibir contenidos del curso, incluidos nombres. Configura la [clave de cifrado específica y el servicio móvil de Moodle](https://github.com/Lamb-Project/lamb/blob/d6c85bdf54a0f55811dae7ba26eebc3315758cd5/Documentation/installation/moodle-connector.md). Habilita el conector en la organización con la dirección HTTPS exacta de Moodle. Empieza en modo de solo lectura. Publicar en foros y cambiar notas requiere permisos específicos y aprobación.
 
-**Docente.** En Creator, abre **Moodle**. Usa tu token personal del servicio móvil o sigue las instrucciones de inicio automático por QR. Mantén en privado el token, el QR y el comando local. Comprueba la cuenta y la lista de cursos. Pide a [LEGATUS](/es/guides/0.9/legatus/) que liste una carpeta de un curso de prueba antes de importar nada. Desconectar en LAMB elimina la credencial guardada. Si el token ha quedado expuesto, revócalo en Moodle.
+Pide a un docente de prueba que [conecte su propia cuenta](/es/guides/0.9/moodle-tasks/#connect) y verifique la lista de cursos. No solicites su token ni el QR de acceso.

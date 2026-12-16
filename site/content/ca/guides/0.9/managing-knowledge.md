@@ -2,7 +2,9 @@
 title: "Prepara els PDF i millora la recuperació"
 description: "Tria com vols dividir una font, comprova una il·lustració i corregeix un fragment que ha perdut el context."
 translationKey: v09-managing-knowledge
-weight: 90
+weight: 240
+needs: "Una [base de coneixement](/ca/guides/0.9/knowledge/) que puguis editar i l’original per comparar."
+result: "Pots resseguir la resposta fins a un fragment que conservi les condicions o excepcions de l’original."
 ---
 
 ## Tria un processador {#sources}

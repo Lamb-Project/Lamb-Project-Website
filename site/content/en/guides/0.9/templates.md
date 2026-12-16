@@ -2,7 +2,9 @@
 title: "Reuse prompts and writing instructions"
 description: "Give several tutors the same teaching approach and check what each one receives."
 translationKey: v09-templates
-weight: 120
+weight: 270
+needs: "An instruction you want to reuse and an [assistant you can edit](/en/guides/0.9/first-assistant/)."
+result: "You can load the template in another draft and see where LAMB will put the question and any sources."
 ---
 
 ## Write the two fields {#placeholders}

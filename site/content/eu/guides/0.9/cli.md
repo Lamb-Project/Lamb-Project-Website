@@ -2,17 +2,19 @@
 title: "Erabili Creator komando-lerrotik"
 description: "Identifikatu kredentzial egokiak eta kontsultatu baliabideak aldatu gabe."
 translationKey: v09-cli
-weight: 320
+weight: 220
+needs: "Terminala, LAMB helbidea eta pasahitza duen Creator kontua."
+result: "Komando-lerroak erabiltzaile egokia identifikatu eta Creatorren laguntzaile berak erakusten ditu."
 ---
 
 ## Aukeratu sarbide egokia {#choose}
 
 - Zure laguntzaileak terminaletik kontsultatzeko, erabili LAMB CLI pasahitz bidezko saioa onartzen duen Creator kontu batekin. Ikastarotik soilik sar bazaitezke, jarraitu Creator-en edo galdetu administratzaileari kontu-aukerei buruz.
-- Aplikazio batek argitaratutako laguntzaile bat erabiltzeko, erabili [API gako mugatu bat](/eu/guides/0.9/learning-tool/#key). Ikasleak kanpoko bezero bat eredu batera konektatzeko, erabili [ikastaroko ereduetarako sarbidea](/eu/guides/0.9/llm-access/#learner).
+- Aplikazio batek argitaratutako laguntzaile bat erabiltzeko, erabili [API gako mugatu bat](/eu/guides/0.9/learning-tool/#key).
 
 ## Instalatu bertsio hau {#install}
 
-[Dagokion iturburu-kodearen kopiatik](/eu/guides/0.9/installation/#fresh), Python 3.10 edo berriagoa eta `uv` erabilita macOS edo Linuxen, exekutatu komando hauek terminalean. Lehendik dagoen instalazioa erabil dezakezu tokiko zerbitzaririk abiarazi gabe.
+[Dagokion iturburu-kodearen kopiatik](https://github.com/Lamb-Project/lamb/tree/d6c85bdf54a0f55811dae7ba26eebc3315758cd5), Python 3.10 edo berriagoa eta `uv` erabilita macOS edo Linuxen, exekutatu komando hauek terminalean. Lehendik dagoen instalazioa erabil dezakezu tokiko zerbitzaririk abiarazi gabe.
 
 ```sh
 cd lamb-cli

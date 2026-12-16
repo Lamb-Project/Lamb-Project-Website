@@ -2,14 +2,16 @@
 title: "Organitza una avaluació supervisada"
 description: "Recull un PDF des del curs, revisa la nota i els comentaris de l'assistent i envia la qualificació del docent al Moodle."
 translationKey: v09-supervised-assessment
-weight: 220
+weight: 370
+needs: "Un [avaluador provat](/ca/guides/0.9/evaluator/), permís per publicar-lo i un curs de prova amb un estudiant matriculat."
+result: "Saps què veu l’estudiant després de la revisió i si la nota ha arribat al llibre de qualificacions del curs."
 ---
 
-**Avanç del LAMB 0.9 · Professorat i alumnat.** L'estudiant lliura un PDF en una activitat del campus virtual. El docent decideix quan avaluar, quins comentaris fer i quan enviar la nota. La proposta del model queda en mans de l'equip docent.
+Amb l’**avaluació supervisada** decideixes quan executar l’avaluació, quins comentaris donar i quan enviar la nota. La proposta del model es manté en privat fins que revises el treball i decideixes què vols compartir.
 
 ## Abans d'obrir el curs {#before}
 
-- Demana a qui administra el campus que [connecti l'eina d'activitats](/ca/guides/0.9/first-administration/#activity). Per retornar notes, habilita la qualificació i permet que l'eina externa enviï puntuacions. Fes servir el mateix enllaç d'activitat per a docents i estudiants.
+- Demana a qui administra el campus que connecti l'eina d'activitats. Per retornar notes, habilita la qualificació i permet que l'eina externa enviï puntuacions. Fes servir el mateix enllaç d'activitat per a docents i estudiants.
 - Prepara un [assistent publicat amb una rúbrica](/ca/guides/0.9/rubrics/). Comprova el model i els permisos. L'avaluació envia al model configurat el text que extreu del PDF. Hi pot haver noms. Fes servir un servei autoritzat i treu les dades personals innecessàries.
 - Prova tot l'exercici en un curs de prova amb un altre compte d'estudiant.
 
@@ -22,18 +24,11 @@ weight: 220
 
 {{< capture src="/ca/guides/0.9/img/assessment-setup.png" alt="Exercici individual de tokenització amb l'enunciat ja inclòs a l'assistent i el termini a les 17:00 a Madrid." caption="El docent veu l'hora de Madrid. El mateix instant correspon a les 11:00 a Bogotà el 21 de gener de 2029." details="#screenshots" >}}
 
-## Estudiant · Lliura el PDF {#submit}
+## Prepara un lliurament de prova {#submit}
 
-Revisa la portada, les capçaleres i la signatura abans d’enviar el fitxer. El model pot rebre noms, cognoms, telèfons i números d’identificació inclosos al text extret. Omet els que la tasca no demani. [Què comprova la institució](/ca/privacy/).
+Facilita a la classe la [guia de l’estudiant per lliurar un PDF](/ca/guides/0.9/student-submission/). Explica quines dades identificatives cal ometre. Els noms, telèfons i identificadors del text extret poden arribar al model. Revisa abans la [política de dades](/ca/privacy/).
 
-1. Entra a l'activitat des del curs. Llegeix l'enunciat i comprova l'hora límit local. Exporta un PDF amb text que puguis seleccionar. Per a aquesta prova fes servir un document que només digui `Output: 2`.
-2. Tria `tokens.pdf` i comprova el nom del fitxer. Pots afegir una nota per al docent. Prem **Enviar** i espera la confirmació. Torna a obrir l'activitat per comprovar el fitxer lliurat.
-
-{{< capture src="/ca/guides/0.9/img/assessment-submit.png" alt="L'estudiant ha seleccionat tokens.pdf i hi pot afegir una nota abans d'enviar-lo." caption="Quan tries el fitxer, queda a punt. Envia'l i comprova la confirmació." details="#screenshots" >}}
-
-- **Grups.** Una persona puja el PDF i comparteix el codi del grup en privat. Les altres trien **Unir-se al grup** i hi introdueixen el codi. Comproveu els noms. Només qui ha pujat el fitxer el pot substituir.
-- **Substitucions.** Fes servir **Substituir lliurament** només quan calgui una altra revisió. La nota anterior pot continuar al llibre de qualificacions fins que el docent enviï la nova.
-- **Fitxers.** Només s'accepta un PDF real amb l'extensió `.pdf`. No serveix canviar el nom d'un fitxer de Word. Aquí no hi ha reconeixement òptic de caràcters. Un escaneig necessita una capa de text. Els límits de càrrega i del model depenen de la instal·lació i del proveïdor. Si falla un informe llarg, consulta aquests límits amb l'administració.
+Per practicar la revisió, demana a un estudiant de prova que lliuri `tokens.pdf` amb només el text `Output: 2`. Comprova que veus el fitxer al tauler docent. En treballs de grup revisa la llista de membres. Només qui ha fet el lliurament pot substituir el fitxer.
 
 ## Docent · Revisa i desa {#review}
 

@@ -2,22 +2,39 @@
 title: "Konektatu ikaskuntza-tresna laguntzaile bati"
 description: "Mugatu Creator APIaren gakoa nahi dituzun laguntzaileetara, probatu konexioa eta egiaztatu plataformatik abiarazten dela."
 translationKey: v09-learning-tool
-weight: 310
+weight: 210
+needs: "Zerbitzaria duen aplikazioa, proba-LAMBen helbidea eta argitaratutako laguntzaile bat erabiltzeko baimena eman dezakeen jabea."
+result: "Zerbitzariak adostutako laguntzailea bakarrik ikusten du eta haren identifikatzaile zehatza erabilita jasotzen du erantzuna."
 ---
 
-Ikastaroko txat arrunt baterako, [argitaratu laguntzailea](/eu/guides/0.9/publishing/) eta konfiguratu jarduera. Jarraitu gida honi interfaze propioa duen aplikazio bat sortzeko, adibidez tutore bat eta ondoren hausnarketa-inprimaki bat.
+Irakasleek **Creator** izeneko lan-eremuan prestatzen dituzte laguntzaileak. Zure aplikazioak laguntzaile horietako bati egingo dio dei, haren jarraibideekin eta iturriekin. Baliabideak terminaletik kudeatzeko, jo [Creatorren komando-lerrora](/eu/guides/0.9/cli/).
 
 ## 1. Aukeratu aplikazioaren sarbidea {#key}
 
-Eskatu erakundeko administratzaileari Creator APIrako sarbidea gaitzeko. Argitaratu probako laguntzailea eta ireki API gakoen orria. Sortu etiketa argia eta iraungitze-data dituen gakoa. Hautatu tresnak behar duen laguntzailea soilik. Aukeraketa hutsik utziz gero, **une horretan erabil ditzakezun argitaratutako laguntzaile guztiak** sar daitezke. Egiaztatu zerrenda berretsi aurretik.
+Eskatu erakundeari APIrako sarbidea gaitzeko. Adostu argitaratutako proba-laguntzaile bat eta egiaztatu haren zenbakizko identifikatzailea jabearekin. Baimendutako Creator kontuarekin, ireki API gakoen orria. Gehitu etiketa eta iraungitze-data, hautatu **laguntzaile hori bakarrik** eta egiaztatu hautapena. Zerrenda hutsik uzten baduzu, kontuak une horretan erabil ditzakeen argitaratutako laguntzaile guztiak har ditzake.
 
-Kopiatu gakoa agertzen denean eta gorde aplikazio-zerbitzariaren sekretu-biltegian. Ez sartu nabigatzailean edo plataformaren konfigurazioan. Ikaslearen [ereduetarako sarbide-gakoak](/eu/guides/0.9/llm-access/) beste helburu bat du.
+Kopiatu gakoa agertzen denean aplikazioaren zerbitzariko sekretu-biltegian. Ez jarri nabigatzailean edo ikastaroaren ezarpenetan.
 
 ## 2. Egiaztatu eskaera bat {#verify}
 
-Zerbitzaritik, erabili gakoa Bearer token gisa. Egin `GET /v1/models` eskaera eta egiaztatu zerrenda. Erabili laguntzailearen `id` zehatza `model` eremuan `POST /v1/chat/completions` eskaeran. Bidali datu pribaturik gabeko galdera bat. Zerrenda hutsik badago, berrikusi argitalpena, gakoaren hautaketa eta irakaslearen uneko baimenak.
+Bidali `Authorization: Bearer <key>` zure zerbitzaritik egiaztatutako LAMB helbidera bi eskaeretan. Hasi `GET /v1/models` eskaerarekin. Egiaztatu `data` zerrendan adostutako identifikatzailea bakarrik agertzen dela, adibidez `lamb_assistant.42`. Beste laguntzaile bat agertzen bada, gelditu eta berrikusi gakoaren baimenak. Zerrenda hutsik badago, begiratu argitalpena eta egungo baimenak.
 
-## 3. Probatu tresna bereizia {#tool}
+Ordeztu adibideko identifikatzailea jasotako balioarekin. Bidali JSON hau `POST /v1/chat/completions` helbidera eta egiaztatu erantzuna `choices[0].message.content` eremuan.
+
+```json
+{
+  "model": "lamb_assistant.42",
+  "stream": false,
+  "messages": [
+    {
+      "role": "user",
+      "content": "10:00etan bildu dut lagina. Noiz arte daukat entregatzeko?"
+    }
+  ]
+}
+```
+
+## 3. Aukeran · Probatu ikastaroarekiko integrazioa {#tool}
 
 [Aplikazio-txantiloiak](https://github.com/Lamb-Project/lamb-tool-template/tree/4ad73dc9e278c9a1da2d7f2095c92d96915a2614) LTI 1.1 ezarpen propioak ditu. Erregistratu aplikazioaren abiarazte-URLa eta kredentzialak proba-ikastaro batean. Egiaztatu irakaslearen hautaketa, ikaslearen erantzuna, gordetako lana eta kalifikazio-eskala berriro kargatu ondoren. Egiaztatu nota plataforman. Amaitzean, baliogabetu probako gakoa.
 
