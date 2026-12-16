@@ -2,7 +2,9 @@
 title: "Diseña y comprueba un evaluador"
 description: "Prueba tres entregas ficticias antes de que un modelo proponga una nota para un estudiante."
 translationKey: v09-evaluator
-weight: 210
+weight: 360
+needs: "Una [rúbrica guardada](/es/guides/0.9/rubrics/) y ejemplos que ya hayas calificado a mano."
+result: "Puedes comparar la propuesta del asistente con tus notas y decidir si está listo para usarlo con supervisión."
 ---
 
 ## Decide qué se puntúa {#policy}

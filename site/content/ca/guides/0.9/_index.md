@@ -1,6 +1,6 @@
 ---
 title: "Manual de LAMB 0.9"
-description: "Segueix una primera classe des dels apunts fins a la revisió, busca una tasca concreta o configura LAMB per al teu centre."
+description: "Comença com a docent, estudiant, responsable d’una organització, administrador del sistema o desenvolupador."
 translationKey: v09-guides
 weight: 2
 type: handbook
@@ -10,9 +10,7 @@ cascade:
     documentationVersion: "0.9"
 ---
 
-**[Comença la primera classe](/ca/guides/0.9/start-here/)** · [Índex general](#contents) · [Índex alfabètic](/ca/guides/0.9/topic-index/) · [Resolució de problemes](/ca/guides/0.9/troubleshooting/)
-
-Una estudiant recull aigua a les 10. Quan ha d’arribar la mostra al laboratori? Segueix els set primers capítols per crear un tutor que respongui a partir dels apunts i comprovar el resultat al curs. Per a una altra tasca, tria el teu perfil.
+Amb LAMB, el professorat crea assistents amb qui l’alumnat pot conversar des del curs. Tria la teva guia.
 
 {{< handbook-paths >}}
 
@@ -22,35 +20,43 @@ Una estudiant recull aigua a les 10. Quan ha d’arribar la mostra al laboratori
 
 {{< handbook-parts >}}
 
-## 1. Fes la primera classe {#first}
+## 1. La teva primera classe {#first}
 
 {{< handbook-list "first" >}}
 
-## 2. Organitza els materials del curs {#sources}
+## 2. La teva activitat del curs {#student}
 
-{{< handbook-list "sources" >}}
+{{< handbook-list "student" >}}
 
-## 3. Dissenya exercicis i treballa amb LEGATUS {#design}
+## 3. Prepara l’organització per a la docència {#organization}
 
-{{< handbook-list "design" >}}
+{{< handbook-list "organization" >}}
 
-## 4. Col·labora amb altres persones {#collaborate}
-
-{{< handbook-list "collaborate" >}}
-
-## 5. Avalua un lliurament {#assessment}
-
-{{< handbook-list "assessment" >}}
-
-## 6. Gestiona LAMB a la teva institució {#campus}
+## 4. Instal·la LAMB i connecta el campus {#campus}
 
 {{< handbook-list "campus" >}}
 
-## 7. Connecta altres eines {#tools}
+## 5. Crea una eina o fes servir la línia d’ordres {#tools}
 
 {{< handbook-list "tools" >}}
 
-## 8. Resol problemes i consulta termes {#about}
+## 6. Treballa amb col·leccions més grans {#sources}
+
+{{< handbook-list "sources" >}}
+
+## 7. Dissenya activitats per a l’aula {#design}
+
+{{< handbook-list "design" >}}
+
+## 8. Comparteix i treballa en equip {#collaborate}
+
+{{< handbook-list "collaborate" >}}
+
+## 9. Avalua un lliurament {#assessment}
+
+{{< handbook-list "assessment" >}}
+
+## 10. Resol problemes i consulta termes {#about}
 
 {{< handbook-list "about" >}}
 

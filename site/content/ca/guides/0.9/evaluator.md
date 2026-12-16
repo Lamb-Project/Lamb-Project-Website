@@ -2,7 +2,9 @@
 title: "Dissenya i comprova un avaluador"
 description: "Prova tres lliuraments ficticis abans que un model proposi una nota per a un estudiant."
 translationKey: v09-evaluator
-weight: 210
+weight: 360
+needs: "Una [rúbrica desada](/ca/guides/0.9/rubrics/) i exemples que ja hagis qualificat a mà."
+result: "Pots comparar la proposta de l’assistent amb les teves notes i decidir si està a punt per fer-lo servir amb supervisió."
 ---
 
 ## Decideix què es puntua {#policy}

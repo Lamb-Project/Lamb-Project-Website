@@ -10,7 +10,7 @@ LAMB brings generative AI into the institution’s learning environment. Teacher
 
 It is **free software under GNU GPL v3**, with source code available for inspection, adaptation and sharing under the license. LTI connects activities to LMS platforms such as Moodle and Canvas. The optional Moodle connector also gives LAMB LEGATUS, the agent for teachers, access to permitted course content and activity through standard web services, without installing a Moodle plugin.
 
-**Piloting LAMB 0.9?** [Set up the organization](/en/guides/0.9/first-administration/), [choose an LMS link](/en/guides/0.9/lti/) and check [who can review conversations](/en/guides/0.9/activity-analysis/).
+**Piloting LAMB 0.9?** [Set up a server and connect the campus](/en/guides/0.9/installation/) or [manage an organization on a running site](/en/guides/0.9/org-settings/). [Check access with a teacher and a student](/en/guides/0.9/organization-check/).
 
 ## Three ways to begin
 

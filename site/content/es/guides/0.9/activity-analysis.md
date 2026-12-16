@@ -3,6 +3,8 @@ title: "Revisa una clase y comprueba el análisis"
 description: "Consulta el panel del curso como docente y, si eres propietario del asistente, verifica las evidencias del informe de LEGATUS."
 translationKey: v09-activity-analysis
 weight: 70
+needs: "Un [chat de curso](/es/guides/0.9/publishing/) con una conversación de prueba que puedas reconocer."
+result: "Has localizado la conversación y comprobado si se ven los nombres. Puedes justificar con ejemplos qué cambiarías en la clase."
 ---
 
 ## Qué ve el profesorado del curso {#dashboard}
@@ -20,3 +22,7 @@ Exporta solo si tu institución lo permite. Aunque los nombres estén ocultos, l
 3. Abre el informe guardado. Compara el número de conversaciones disponibles, la muestra proporcionada y cuántas declara haber revisado el informe. Contrasta una conclusión con las conversaciones citadas. Una muestra puede dejar fuera a todo un grupo.
 
 Usa las evidencias para revisar la clase o el asistente. Evalúa a cada estudiante por separado. Para recuperar el resultado, abre el informe por fecha o pide «el último informe de análisis de actividad guardado para Field_tutor». [Ejemplo con cifras de cobertura](/es/releases/0.9/#activity-analysis).
+
+## Cómo seguir {#next}
+
+Para trabajar con un libro entero, [busca fragmentos en una colección](/es/guides/0.9/knowledge/). Si quieres colaborar, [invita a un colega](/es/guides/0.9/teams/). Para evaluar una entrega, [empieza por los criterios](/es/guides/0.9/rubrics/).

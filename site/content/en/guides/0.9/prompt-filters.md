@@ -2,7 +2,9 @@
 title: "Give each conversation its own values with prompt filters"
 description: "Write markers such as {{RANDOM:25-70}} in an assistant's instructions so that every conversation gets its own numbers: a different client, budget or exercise for each student, fixed for the whole conversation."
 translationKey: v09-prompt-filters
-weight: 130
+weight: 280
+needs: "An unpublished [practice assistant](/en/guides/0.9/first-assistant/) and an exercise where one value can vary."
+result: "The value stays fixed in one conversation. A fresh chat makes a new draw within the allowed range."
 ---
 
 **For teachers.** A prompt filter fills in values in an assistant's instructions when a conversation starts. With the filter that ships with LAMB 0.9, you write `{{RANDOM:25-70}}` in the system prompt and each new conversation gets its own whole number between 25 and 70. The number stays the same for the whole of that conversation.

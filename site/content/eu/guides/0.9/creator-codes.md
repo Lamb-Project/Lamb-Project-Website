@@ -1,23 +1,25 @@
 ---
-title: "Eman irakasleei beren kontua sortzaile-kode batekin"
-description: "Sortu sortzaile-kodeak zure erakunderako eta idatzi irakasleek irakurtzen duten testua. Irakasle gisa, sartu kode bat LAMB jarduera bat LMStik lehen aldiz irekitzean, eta mugitu jardueraren eta LAMB Creatorren artean."
+title: "Sortu irakasleentzako Creator kodea"
+description: "Kudeatu irakasleen sarbidea ikastarotik, mugatu erabilera eta idatzi laguntza-mezua."
 translationKey: v09-creator-codes
-weight: 250
+weight: 140
+needs: "[Erakundearen ezarpenak](/eu/guides/0.9/org-settings/) eta irakasleek campusean LAMB jarduera bat ireki dezaketela egiaztatuta izatea."
+result: "Kode aktibo bat pribatuan gorde duzu, erabilerak ikus ditzakezu eta badakizu zer irakurriko duen koderik gabeko irakasleak."
 ---
 
-**Erakundeko administratzaileentzat eta irakasleentzat.** LAMB 0.9 bertsioan, LAMB jarduera bat LMStik irekitzen duen eta LAMB Creatorren konturik ez duen irakasleak une horretan bertan sor dezake kontua, bere erakundearen **sortzaile-kode** batekin. Administratzaileak kodeak sortzen eta banatzen ditu. Irakasleak bat idazten du, behin bakarrik.
+**Creator kodeak** irakasleei ikastarotik lehen aldiz sartzean zure erakundearekin bat egiteko aukera ematen die. Bakoitzak bere kontua jasotzen du. Kode aktibo bera erabil dezakete hainbat irakaslek.
 
-Pantaila-argazkiak benetakoak dira, 0.9 hautagai-bertsiokoak, asmatutako erakunde, pertsona eta ikastaroarekin. Interfazea ingelesez erakusten dute; testuak LAMB euskaraz erabiltzean ikusten dituzun izenak darabiltza. [Pantaila-argazkiei buruz](#screenshots).
+**Irakaslea zara?** Joan zuzenean [kodea sartzeko urratsera](/eu/guides/0.9/start-here/#enter-the-code).
 
 ## Hasi aurretik {#before-you-start}
 
-- Zure instituzioak **LAMB 0.9** erabiltzen du eta bere LMSak LAMBen jarduera-tresna du. [Konektatu LAMB eta Moodle](/eu/guides/0.9/moodle/) gidak LTI 1.1 bidezko konfigurazioa erakusten du; [0.9 bertsioaren oharrek](/eu/releases/0.9/#lti-13) LTI 1.3 azaltzen dute.
+- Egiaztatu campuseko arduradunekin LAMB jarduera gisa erabilgarri dagoela proba-ikastaroan. Campuseko plataformak (LMS) irakaslea identifikatzen du jarduera irekitzean.
 - Kodeak **erakunde** batenak dira. Sistemaren erakundeak ere izan ditzake kodeak, eta hori baliagarria da beste erakunderik ez duen instalazio batentzat. Haren kode batekin sortutako kontua erabiltzaile arrunta da, ez administratzailea.
 - Administratzaileek administratzaile-rola behar dute erakunde horretan. Irakasleek irakasle-rola behar dute LMSko ikastaroan.
 
 Kode batek LMSak irakasle gisa aurkezten duen pertsona bati bakarrik balio dio, eta pertsona horrek jarduera bat irekitzean LAMBek itzultzen duen orrian bakarrik. Ikasle batek ezin du erabili, eta inork ezin du LMStik kanpo erabili. Muga horien barruan, kodea duen edozein irakasle sar daiteke zure erakundean kodea aktibo dagoen bitartean: erabili iraungitze-data, erabilera-muga eta **Desgaitu** botoia kontrolari eusteko.
 
-## Administratzaileak: sortu kode bat {#create-a-code}
+## Sortu kodea {#create-a-code}
 
 1. Hasi saioa LAMB Creatorren eta ireki **Erakunde Admin → Settings → LTI Creator**. Jaitsi **Sortzaile-kodeak** atalera.
 2. **Kode berria** atalean, idatzi **Etiketa** bat, adibidez lauhilekoa edo fakultatea. Etiketa zuretzat da: irakasleek ez dute ikusten. Gehitu **Iraungitze-data** bat, **Erabilera-muga** bat, biak edo bat ere ez.
@@ -31,40 +33,22 @@ Kode batek LMSak irakasle gisa aurkezten duen pertsona bati bakarrik balio dio, 
 
 **Desgaitu** botoiak berehala gelditzen du kode bat, eta **Gaitu** botoiak berreskuratzen du. Kode bat desgaitzeak ez die eragiten harekin lehendik sortutako kontuei. Data igarota duen kodea **Iraungita** agertzen da; mugara iritsi dena, **Agortuta**.
 
-## Administratzaileak: idatzi irakasleek irakurtzen duten testua {#write-the-text}
+## Idatzi irakasleek ikusiko duten mezua {#write-the-text}
 
-Konturik gabe, eta agian koderik gabe, iristen den irakasleak jakin behar du nori eskatu. Pantaila berean, **Konturik gabeko irakasleentzako testua** atalak mezu hori gordetzen du: idatzi **Erakunde honen testua** eremuan eta sakatu **Gorde testua**. **Leheneratu testu lehenetsia** botoiak testu lehenetsira itzultzen du.
+Konturik gabe, eta agian koderik gabe, iristen den irakasleak jakin behar du nori eskatu. Pantaila berean, **Konturik gabeko irakasleentzako testua** atalak mezu hori gordetzen du: idatzi **Erakunde honen testua** eremuan eta sakatu **Gorde testua**. **Leheneratu testu lehenetsia** botoiak testu lehenetsira itzultzen du. Eman harremanetarako helbide bat. Pantailara iristen den edonork irakur dezake. Ez jarri kodea mezu horretan.
 
 Testua non agertzen den LMSa nola konektatuta dagoen araberakoa da:
 
 - **LTI 1.1ekin**, LAMBek ez du irakaslearen erakundea ezagutzen kodea sartu arte; beraz, orriak **instalazioaren testu lehenetsia** erakusten du. Sistemaren administratzaileak idazten du pantaila honetan bertan, sistemaren erakundean. Zure erakundearen testua mezuaren azpian agertzen da zure kode bat desgaituta, iraungita edo agortuta dagoelako baztertzen denean.
 - **LTI 1.3rekin**, LMSaren erregistroa erakunde bakarrerako gaituta dagoenean, orriak hasieratik erakusten du erakunde horren testua.
 
-## Irakasleak: sartu kodea {#enter-the-code}
+## Zer bidali irakasleei {#enter-the-code}
 
-1. Zure ikastaroan, ireki LAMB jarduera. Jardueraren ordez **Set up this activity with LAMB** (konfiguratu jarduera hau LAMBekin) orria jasotzen duzu, zure instituzioaren mezuarekin.
-
-   {{< capture src="/images/guides/0.9/creator-codes-teacher-page.png" alt="Set up this activity with LAMB orria: LMSak irakasle gisa identifikatu zaitu Databases 101 ikastaroan, instituzioaren mezua lauki urdin batean, Creator code eremua eta Create my account and continue botoia" caption="Konturik gabeko irakasleak jarduera irekitzean ikusten duena. Lauki urdina instituzioaren testu propioa da. Erakusteko datuak." details="#screenshots" >}}
-
-2. Idatzi kodea **Creator code** eremuan. Letra larriek, zuriuneek eta marratxoek ez dute axola. Sakatu **Create my account and continue** (sortu nire kontua eta jarraitu).
-3. LAMB Creator leiho berean irekitzen da, saioa hasita duzula. Zure izena goian dago, eta zure erakundea haren azpian. Barra batek esaten du zein jardueratatik etorri zaren eta **Itzuli jarduerara** eskaintzen du.
-
-   {{< capture src="/images/guides/0.9/creator-codes-in-creator.png" alt="LAMB Creator, Learning Assistants orria, Robin Vale erabiltzailearentzat Tutorial University: Engineering erakundean; barra batek You came from the activity in Databases 101 dio, Back to the activity botoiarekin" caption="Zuzenean LAMB Creatorren, jarduerara itzultzeko bidearekin. Erakusteko datuak." details="#screenshots" >}}
-
-4. [Sortu laguntzaile bat](/eu/guides/0.9/first-assistant/) eta argitaratu. Laguntzaileak dituen jarduera batek gutxienez argitaratutako bat behar du.
-5. Sakatu **Itzuli jarduerara**. Orriak orain zure erakundean sor ditzakezun jarduera motak eskaintzen ditu. Aukeratu bat, markatu laguntzaileak eta gorde. [Konektatu LAMB eta Moodle](/eu/guides/0.9/moodle/) gidak konfigurazio-orria urratsez urrats azaltzen du.
-
-   {{< capture src="/images/guides/0.9/creator-codes-activity.png" alt="Databases 101 ikastaroaren LAMB Activity Setup orria: Tutorial University: Engineering erakundea argitaratutako laguntzaile batekin, Add an organization with a creator code esteka, Open LAMB Creator botoia, jarduera mota bat, AI Chat Activity, eta databases_tutor laguntzailea markatuta" caption="Jardueran berriro, laguntzaile bat argitaratuta: txat-jarduera bat sor daiteke. Erakusteko datuak." details="#screenshots" >}}
-
-Jarduerak erakundearen eta zure baimenen araberakoak dira. Txatak argitaratutako laguntzaileak erabiltzen ditu. [Gainbegiratutako ebaluazioak](/eu/guides/0.9/supervised-assessment/) errubrikadun ebaluatzailea behar du. [Ereduetarako sarbidea](/eu/guides/0.9/llm-access/) eta [taldeko RAG tailerra](/eu/guides/0.9/teams/#workshop) laguntzailerik argitaratu gabe eskain daitezke.
-
-Kodea behin bakarrik eskatzen da. Handik aurrera, LMS beretik jarduera hau edo LAMBen beste edozein jarduera irekitzeak jarduerara eramaten zaitu.
-
-Zure kontuak ez du pasahitzik: LAMBen sartzeko, jarduera bat irekitzen duzu LMStik. Bertsio honetan, kodea eskatzen duen orria ingelesez dago, LAMB edozein hizkuntzatan erabilita ere.
+Bidali modu pribatuan kodea, ikastaroaren izena, jardueraren izenburua, iraungitze-data eta [irakasle gisa sartzeko jarraibideak](/eu/guides/0.9/start-here/#enter-the-code). Lehendik kontua duenak konfigurazioa ikus dezake zuzenean. Sarbidea egiaztatzeko, galdetu zer erakunde agertzen den bere izenaren azpian Creatorren.
 
 ## Kodea baztertzen bada {#if-refused}
 
-Orriak eremua mantentzen du eta zergatia esaten du. Mezuak ingelesez daude.
+Galdetu zer mezu agertu den. Azken zutabeak zer erantzun dezakezun erakusten du. Ez eskatu kodea erakusten duen pantaila-argazkirik.
 
 {{< capture src="/images/guides/0.9/creator-codes-teacher-refused.png" alt="Orri bera mezu gorri batekin: That code is not valid. Check it and try again. Creator code eremua hutsik dago, beste saiakera baterako prest" caption="Existitzen ez den kode bat. Erakusteko datuak." details="#screenshots" >}}
 
@@ -83,42 +67,22 @@ Orriak eremua mantentzen du eta zergatia esaten du. Mezuak ingelesez daude.
 
 ## Erakunde bat baino gehiago {#several-organizations}
 
-Irakasle batek LAMB bereko hainbat erakundetan izan dezake kontua, adibidez bi fakultatetan, bakoitza bere kodearekin.
+Erakunde bakoitzak bere kodeak kudeatzen ditu. Norbaitek beste ikastetxe batean lan egiten badu, bidali [bigarren erakundea gehitzeko jarraibideak](/eu/guides/0.9/start-here/#several-organizations). Egiaztatu hautatutako erakundea jarduera gorde aurretik. Jarduera horri lotuta geratuko da.
 
-1. Jardueraren konfigurazio-orrian, sakatu **Gehitu erakunde bat sortzaile-kode batekin**.
+## Irakasleak itzultzeko esteka galdu badu {#activity-and-creator}
 
-   {{< capture src="/images/guides/0.9/creator-codes-add-organization.png" alt="Add an organization orria: dagoeneko LAMBen lan egiten duzu; beste erakunde baten sortzaile-kode batekin han ere kontu bat lortzen duzu; Creator code eremua, Add this organization botoia eta Back to your organizations esteka" caption="Bigarren erakunde bat gehitzea, bere kodearekin. Erakusteko datuak." details="#screenshots" >}}
+Itzultzeko barrak lau ordu irauten du gehienez jarduera irekitzen denetik. Konfigurazio-orria bi orduren buruan iraungitzen da. Kontua duen irakasleak [jarduera berriro ireki](/eu/guides/0.9/start-here/#returning) dezake beste koderik gabe. Beste jarduera bat agertzen bazaio, galdetu zer fitxa erabili duen.
 
-2. Sartu beste erakundearen kodea eta sakatu **Add this organization** (gehitu erakunde hau).
-3. Konfigurazio-orriak zure erakundeak erakusten ditu orain. Aukeratu jarduera hau zein erakunderena den: haren laguntzaileak dira jardueran eskain ditzakezunak. **Gero ezin da aldatu.**
+## Egiaztatu lehendik dagoen kontua {#identity}
 
-   {{< capture src="/images/guides/0.9/creator-codes-two-organizations.png" alt="LAMB Activity Setup orria, Choose Organization atalarekin: Tutorial University: Engineering eta Tutorial University: Education, bigarrena hautatuta, This cannot be changed later oharra, eta erakunde horretan oraindik ezin dela ezer sortu dioen oharra" caption="Jarduera bat erakunde bakar batena da, eta erakunde bakoitzak bere jarduera motak eskaintzen ditu: Education erakundean oraindik ez dago ezer argitaratuta. Erakusteko datuak." details="#screenshots" >}}
-
-LAMB Creatorren, zure izenaren azpiko erakundea menu bihurtzen da. **Aldatu erakundea** aukerak zure beste erakunde batera eramaten zaitu, LMSra itzuli gabe.
-
-{{< capture src="/images/guides/0.9/creator-codes-change-organization.png" alt="LAMB Creator, erakundearen menua irekita Robin Vale izenaren azpian: Change organization, Tutorial University: Education unekoa bezala markatuta, eta Tutorial University: Engineering" caption="Erakundea aldatzea LAMB Creatorren barruan. Erakusteko datuak." details="#screenshots" >}}
-
-## Jardueraren eta LAMB Creatorren artean {#activity-and-creator}
-
-- LAMB LMSak ireki duen leihoan geratzen da. Jardueraren orrietako **Ireki LAMB Creator** botoiak LAMB Creatorrera eramaten zaitu; **Itzuli jarduerara** botoiak itzultzen zaitu.
-- Horrek jarduera LMStik ireki eta **lau ordura arte** funtzionatzen du. Denbora hori igarota, edo orri batek "Session expired" erantzuten duenean, ireki jarduera berriro LMStik. Bi ordu baino gehiago irekita daraman konfigurazio-orria ere iraungitzen da.
-- Nabigatzailearen fitxa bakoitzak bere jarduera gogoratzen du. Beste fitxa batean beste jarduera bat irekitzeak ez du aldatzen lehenengoa nora itzultzen den.
-- Bi fitxak ez dituzte bi erakunde mantentzen: fitxa batean erakundea aldatzen duzunean, LAMB Creator bestean ere aldatzen da.
-
-## Nola ezagutzen zaituen LAMBek {#identity}
-
-LAMBek LMSko zure erabiltzailearen bidez ezagutzen zaitu, ez zure helbide elektronikoaren bidez. Zure instituzioak LMSak zuri buruz partekatzen duena aldatzen badu, hala nola izena edo posta, ez da ezer aldatzen zuretzat LAMBen: erakunde berak eta LAMB Creatorrerako sarbide bera. Beste LMS batetik datorren erabiltzaile-zenbaki bera beste pertsona bat da LAMBentzat.
-
-Kodea behar duzu soilik LAMBek LMStik datorren zure konturik ez duenean. Noizbait LMStik zure erakundearen LAMB Creator esteka ireki bazenuen (erakundearen LTI Creator tresna), badaukazu kontu bat: LMStik irekitako jarduera batek aurkitzen du, eta horrelako kontua duzun erakundeak eskaintzen dizkizu. Berdin dio LMSak LTI 1.1 edo LTI 1.3 erabiltzen duen, eta kontua zurea da oraindik LMSa bertsio batetik bestera aldatzen denean. LTI 1.3rekin, zure LMSrako gaitutako erakundeak bakarrik ikusten dituzu.
+Ikastarotik sartzeko, LAMBek campuseko identitatea erabiltzen du. Helbide elektronikoa aldatzeak ez du kontu berririk sortzen. Irakasleentzako Creator esteka erabili duenak campusari lotutako kontua izan dezake eta kodearen pantaila saltatu.
 
 ## Kode batek egiten ez duena {#limits}
 
 - Ez du inor administratzaile bihurtzen. Sistemaren administratzaile batek kontu bat sustatu dezake gero.
 - Ez du pasahitzik ematen. LAMBen posta eta pasahitzarekin sartzen den kontua kontu bereizia da: LAMBen saioa hasteko orrian erabiltzen da, eta ez du parte hartzen LMStik irekitzen diren jardueretan, nahiz eta bere posta LMSak bidaltzen duena izan.
 - Ez da erakundearen erregistro-gakoa; hori LAMBen saioa hasteko orriko izen-emate formularioarena da. Bakoitza baztertu egiten da bestearen lekuan.
-- [Creator esteka espezifikoak](/eu/guides/0.9/lti/) irakasleen lan-eremua irekitzen du. Talde-gonbidapenek eta ikasgelako kodeek [talde baterako](/eu/guides/0.9/teams/) sarbidea ematen dute.
-
-**Espero den emaitza:** administratzaile gisa, kode aktibo bat duzu, badakizu zenbat irakaslek erabili duten, eta koderik gabeko irakasleek nori eskatu irakurtzen dute. Irakasle gisa, LAMB Creator kontu bat duzu zure erakundean, laguntzaile bat sortu eta argitaratu duzu eta zure jarduera konfiguratuta dago, inori kontua sortzeko eskatu gabe.
+- Creator esteka espezifikoak irakasleen lan-eremua irekitzen du. Talde-gonbidapenek eta ikasgelako kodeek talde baterako sarbidea ematen dute.
 
 ## Pantaila-argazkiei buruz {#screenshots}
 

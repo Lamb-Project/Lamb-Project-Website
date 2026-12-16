@@ -1,27 +1,16 @@
 {{- $book := partialCached "handbook/book.html" .Page .Page.Language.Lang -}}
-{{- $paths := slice
-  (dict "label" "manualRoleTeach" "steps" (slice "start-here" "knowledge" "first-assistant" "publishing" "rubrics"))
-  (dict "label" "manualRoleLearn" "steps" (slice "student-chat" "supervised-assessment#submit" "teams#workshop" "llm-access#learner"))
-  (dict "label" "manualRoleAdmin" "steps" (slice "installation" "first-administration" "org-settings" "lti" "operations"))
-  (dict "label" "manualRoleBuilder" "steps" (slice "learning-tool" "cli" "lti#routes" "testing#repeat")) -}}
-<nav class="lamb-book-roles" aria-label="{{ T "manualRoles" }}">
-  {{- range $paths }}
-    <details>
-      <summary>{{ T .label }}</summary>
-      <ul>
-      {{- range .steps }}
-        {{- $ref := split . "#" -}}
-        {{- $page := (index $book.lookup (index $ref 0)).page -}}
-        {{- if gt (len $ref) 1 }}
-          {{- $anchor := index $ref 1 -}}
-          {{- with index $page.Fragments.HeadingsMap $anchor }}
-            <li><a href="{{ $page.RelPermalink }}#{{ $anchor }}">{{ .Title | plainify | htmlUnescape }}</a></li>
-          {{- else }}{{ errorf "Missing chapter section %s in %s" $anchor $page.RelPermalink }}{{ end -}}
-        {{- else }}
-          <li><a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></li>
-        {{- end }}
-      {{- end }}
-      </ul>
-    </details>
+<nav class="lamb-book-roles" id="profiles" aria-label="{{ T "manualRoles" }}">
+  {{- range $book.profiles }}
+    <a class="lamb-role-link" data-reader="{{ .reader }}" href="{{ .page.RelPermalink }}">
+      <strong>{{ .role }}</strong>
+      <span>{{ T (printf "manualEntry%s" .reader) }}</span>
+      <b aria-hidden="true">→</b>
+    </a>
   {{- end }}
+  <div class="lamb-role-help">
+    <strong>{{ T "manualTools" }}</strong>
+    <a href="{{ $book.home.RelPermalink }}#contents">{{ T "manualContents" }}</a>
+    <a href="{{ (index $book.lookup "topic-index").page.RelPermalink }}">{{ T "manualIndex" }}</a>
+    <a href="{{ (index $book.lookup "troubleshooting").page.RelPermalink }}">{{ T "manualHelp" }}</a>
+  </div>
 </nav>

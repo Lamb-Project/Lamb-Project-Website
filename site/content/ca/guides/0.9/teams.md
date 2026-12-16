@@ -2,7 +2,9 @@
 title: "Crea assistents en equip"
 description: "Convida un altre docent, comprova els permisos i organitza un taller pràctic de RAG per a l’alumnat."
 translationKey: v09-teams
-weight: 190
+weight: 340
+needs: "Accés a Creator, equips habilitats i un acord sobre qui publicarà."
+result: "Cada membre veu l’espai de treball correcte i sap quins canvis afecten tot l’equip."
 ---
 
 Un equip pertany a una organització, que aporta els models i n’assumeix el cost. Cadascú hi entra amb la seva identitat. Crea un equip a part per al taller de l’alumnat i evitaràs que els experiments modifiquin els assistents dels cursos.
@@ -22,12 +24,10 @@ Un equip pertany a una organització, que aporta els models i n’assumeix el co
 
 ## 3. Prova un taller a classe {#workshop}
 
-Com a propietari, crea un equip a part, per exemple `RAG Lab`. Obre una [activitat de curs](/ca/guides/0.9/lti/) nova com a docent, tria **Taller de RAG en equip**, selecciona l’equip i desa. Genera un codi de classe amb **Create class code** i dona’l a l’alumnat d’aquella activitat.
+Com a propietari, crea un equip a part, per exemple `RAG Lab`. Obre una [activitat de curs](/ca/guides/0.9/start-here/#roles) nova com a docent, tria **Taller de RAG en equip**, selecciona l’equip i desa. Genera un codi de classe amb **Create class code** i dona’l a l’alumnat d’aquella activitat.
 
 {{< capture src="/en/guides/0.9/img/workshop-setup.png" alt="El docent selecciona RAG Lab per al taller." caption="Els participants poden canviar o esborrar la feina compartida. Fes servir un equip de pràctiques." >}}
 
-**L’alumnat** obre aquell mateix enllaç, escriu el codi de classe i entra en una altra pestanya. No necessita compte personal de Creator. El codi d’una altra activitat falla encara que totes dues facin servir el mateix equip. Per tornar-hi, cal obrir l’enllaç original. El propietari pot veure noms i accions.
-
-{{< capture src="/en/guides/0.9/img/workshop-entry.png" alt="Es demana el codi de classe en entrar al taller." caption="Aquest taller no té termini, lliuraments ni notes." >}}
+Comparteix les [instruccions del taller per a estudiants](/ca/guides/0.9/student-workshop/) i explica que pots veure els noms i les accions. Comprova l’enllaç amb un estudiant de prova. Cada codi pertany a una activitat encara que triïs el mateix equip dues vegades.
 
 **Exercici.** Carrega el mateix manual breu en [dues bases de coneixement](/ca/guides/0.9/knowledge/) amb mides de fragment diferents. Fes la mateixa consulta a totes dues. Quin fragment conté la regla completa i l’excepció?

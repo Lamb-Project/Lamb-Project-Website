@@ -1,0 +1,6 @@
+{{- /* Use the same rule for reading, downloading and comparing replies. */ -}}
+{{- $rule := strings.TrimSpace .Inner -}}
+{{- $path := printf "%s/guides/%s/examples/field-course.txt" .Page.Language.Lang .Page.Params.documentationVersion -}}
+{{- $note := resources.FromString $path (printf "%s\n" $rule) -}}
+<blockquote class="lamb-course-note"><p>{{ $rule }}</p></blockquote>
+<p><a href="{{ $note.RelPermalink }}" download="field-course.txt">{{ .Get "label" }}</a></p>

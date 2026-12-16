@@ -1,17 +1,19 @@
 {{- $book := .book -}}
 {{- $current := .current -}}
-<nav class="lamb-book-nav" aria-label="{{ T "manualLabel" }}">
-  <a class="lamb-book-name" href="{{ $book.home.RelPermalink }}">{{ T "manualLabel" }}</a>
+<nav class="lamb-book-nav" aria-label="{{ $current.role }}">
+  <a class="lamb-book-name" href="{{ (index $book.starts $current.reader).page.RelPermalink }}">{{ $current.role }}</a>
   <div class="lamb-book-links">
+    <a href="{{ $book.home.RelPermalink }}#profiles">{{ T "manualRoles" }}</a>
     <a href="{{ $book.home.RelPermalink }}#contents">{{ T "manualContents" }}</a>
     <a href="{{ (index $book.lookup "topic-index").page.RelPermalink }}">{{ T "manualIndex" }}</a>
   </div>
-  {{- range $book.parts }}
+  {{- range where $book.parts "reader" $current.reader }}
+    {{- $linear := eq .mode "sequence" -}}
     <details class="lamb-book-group"{{ if eq $current.part .id }} open{{ end }}>
-      <summary><span>{{ .number }}</span> {{ .name }}</summary>
-      <ol start="{{ (index .chapters 0).number }}">
+      <summary>{{ .name }}</summary>
+      <ol>
         {{- range .chapters }}
-          <li><a href="{{ .page.RelPermalink }}"{{ if eq .slug $current.slug }} aria-current="page"{{ end }}><span>{{ .number }}</span> {{ .page.Title }}</a></li>
+          <li><a href="{{ .page.RelPermalink }}"{{ if eq .slug $current.slug }} aria-current="page"{{ end }}><span aria-hidden="true">{{ if $linear }}{{ .step }}{{ else }}·{{ end }}</span> {{ .page.Title }}</a></li>
         {{- end }}
       </ol>
     </details>

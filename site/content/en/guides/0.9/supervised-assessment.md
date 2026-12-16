@@ -2,14 +2,16 @@
 title: "Run a supervised assessment"
 description: "Collect a PDF from the course, review the assistant's mark and feedback, then send the teacher's grade to Moodle."
 translationKey: v09-supervised-assessment
-weight: 220
+weight: 370
+needs: "A [tested evaluator](/en/guides/0.9/evaluator/), permission to publish it and a practice course with an enrolled test student."
+result: "You know what the student can see after review and whether the grade reached the course gradebook."
 ---
 
-**LAMB 0.9 preview · teachers and students.** The student submits one PDF through an LMS activity. The teacher decides when to run the evaluation, what feedback to give and when to send the grade. A model's proposal is private to the teaching team.
+With **Supervised Assessment** you choose when to run the evaluation, what feedback to release and when to send the grade. The model’s proposal stays private until you review the work and decide what to share.
 
 ## Before you open the course {#before}
 
-- Ask your administrator to [connect the activity tool](/en/guides/0.9/first-administration/#activity). For grade return, enable grading and let the external tool send scores. Use the same activity link for teachers and students.
+- Ask your administrator to connect the activity tool. For grade return, enable grading and let the external tool send scores. Use the same activity link for teachers and students.
 - Prepare a [published assistant with a rubric](/en/guides/0.9/rubrics/). Check its model and permissions. The evaluation sends text extracted from the PDF to the configured model. Names in the file may travel with it. Use an approved service and remove unnecessary personal data.
 - Try the entire exercise in a test course with a separate student account.
 
@@ -22,18 +24,11 @@ weight: 220
 
 {{< capture src="/en/guides/0.9/img/assessment-setup.png" alt="Individual tokenizer exercise with an assignment already in the assistant and a deadline of 17:00 in Madrid." caption="The teacher sees Madrid time. The same instant appears as 11:00 in Bogotá on 21 January 2029." details="#screenshots" >}}
 
-## Student · Submit the PDF {#submit}
+## Prepare a practice submission {#submit}
 
-Read the cover, headers and signature before sending. The model can receive names, surnames, phone numbers and ID numbers in the extracted text. Omit any that the task does not require. [What the institution checks](/en/privacy/).
+Give the class the [student instructions for submitting a PDF](/en/guides/0.9/student-submission/). Explain which identifying information to leave out. Names, phone numbers and ID numbers in the extracted text can reach the model. Check the [data policy](/en/privacy/) first.
 
-1. Open the activity from the course. Read the task and check the local deadline. Export a PDF with selectable text. For this test use a document containing just `Output: 2`.
-2. Select `tokens.pdf` and check the filename. Add an optional note to the teacher, choose **Submit** and wait for confirmation. Reopen the activity to verify the submitted file.
-
-{{< capture src="/en/guides/0.9/img/assessment-submit.png" alt="The student has selected tokens.pdf and can add a note before submitting." caption="Selecting the file stages it. Submit it and check the confirmation." details="#screenshots" >}}
-
-- **Groups.** One person uploads the PDF and shares the group code privately. The others choose **Join group** and enter the code. Check the names. Only the person who uploaded the file can replace it.
-- **Replacement.** Use **Replace submission** only when a new review is needed. The previous mark can remain in the LMS gradebook until the teacher sends a new one.
-- **Files.** Only a real PDF with a `.pdf` name is accepted. Renaming a Word file will fail. There is no OCR here. A scan needs a text layer. Upload and model limits depend on the installation and provider. If a large report fails, check those limits with the administrator.
+For the practice review, ask a test student to submit `tokens.pdf` containing only `Output: 2`. Check that the file appears on the teacher dashboard. In group work check the member list. Only the person who submitted can replace the file.
 
 ## Teacher · Check and save the review {#review}
 

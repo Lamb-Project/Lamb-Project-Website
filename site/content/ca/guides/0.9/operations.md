@@ -2,7 +2,9 @@
 title: "Investiga errors, consum i actualitzacions"
 description: "Localitza l’origen d’una resposta fallida, interpreta la quota d’un curs i assaja un canvi de versió."
 translationKey: v09-operations
-weight: 300
+weight: 200
+needs: "Un servei en marxa, l’organització afectada i l’hora local d’una petició de prova."
+result: "Pots localitzar el servei que ha atès la petició i repetir-la després d’un canvi sense exposar dades del curs a l’informe."
 ---
 
 ## Identifica el servei que ha fallat {#log}
@@ -11,7 +13,7 @@ Al tauler de l’organització, desplega **Registre de serveis**. Busca l’hora
 
 {{< capture src="/ca/guides/0.9/img/service-log.png" alt="Registre de serveis amb dos errors del model agrupats en una entrada." caption="Comprova el nombre d’incidències a més del nombre de files." >}}
 
-- **Recuperació**. [Consulta la col·lecció](/ca/guides/0.9/knowledge/#query) directament. Si retorna el fragment, revisa la base i el processador de recuperació de l’assistent.
+- **Recuperació**. Consulta la col·lecció directament. Si retorna el fragment, revisa la base i el processador de recuperació de l’assistent.
 - **Model**. Revisa disponibilitat, credencials i límits de peticions. L’administrador del lloc pot comparar organitzacions a **Admin**. [Referència del registre](https://github.com/Lamb-Project/lamb/blob/d6c85bdf54a0f55811dae7ba26eebc3315758cd5/Documentation/organization-service-log.md).
 
 ## Interpreta l’informe d’accés a models {#usage}

@@ -63,7 +63,7 @@ Els passos següents configuren l’eina d’activitats de LAMB una sola vegada 
 
 Un docent ha de tenir ja un compte de LAMB per configurar una activitat. LAMB el troba pel correu electrònic que envia Moodle o pel compte que es va crear quan el docent va fer servir per primera vegada l’accés al Creator des de Moodle.
 
-**A LAMB 0.9** un compte amb contrasenya no s’associa pel correu. El docent obté el seu compte d’una de dues maneres: obrint una vegada des de Moodle l’enllaç al Creator de l’organització (la tercera via d’accés de la taula anterior), o introduint un codi de creador en el primer llançament d’una activitat. Un docent que té comptes així en diverses organitzacions tria entre elles a la pàgina de configuració. Consulta [Dona als docents el seu compte amb un codi de creador](/ca/guides/0.9/creator-codes/).
+**A LAMB 0.9** un compte amb contrasenya no s’associa pel correu. El docent obté el seu compte d’una de dues maneres: obrint una vegada des de Moodle l’enllaç al Creator de l’organització (la tercera via d’accés de la taula anterior), o introduint un codi de creador en el primer llançament d’una activitat. Un docent que té comptes així en diverses organitzacions tria entre elles a la pàgina de configuració. Consulta [Dona als docents el seu compte amb un codi de creador](/ca/guides/0.9/start-here/#enter-the-code).
 
 ### Retorn de qualificacions: què necessita {#grade-return}
 

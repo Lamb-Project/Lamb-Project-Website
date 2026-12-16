@@ -2,7 +2,9 @@
 title: "Turn a recording into course notes"
 description: "Choose a speech service, correct the transcript and keep a copy before leaving Creator."
 translationKey: v09-transcription
-weight: 110
+weight: 260
+needs: "An approved audio file and a transcription service enabled for your organization."
+result: "You can reopen the exported transcript and find the corrections you made."
 ---
 
 ## Check the destination {#service}

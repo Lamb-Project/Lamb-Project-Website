@@ -1,17 +1,19 @@
 ---
-title: "Gehitu eta egiaztatu ikastaroko materialak"
+title: "Bilatu pasarteak ezagutza-base batean"
 description: "Igo ohar bat, berreskuratu esaldi bat eta lotu ezagutza-basea laguntzaile berri bati."
 translationKey: v09-knowledge
-weight: 20
+weight: 230
+needs: "Ohar labur bat, indexatzeko baimena eta [fitxategi bakarreko laguntzaileekin](/eu/guides/0.9/files/) esperientzia."
+result: "Bilaketak araua eta fitxategiaren izena itzultzen ditu. Tutore berriak beste elkarrizketa batean erabil dezake."
 ---
 
-Berreskurapen bidez aberastutako sorkuntzan (RAG), LAMBek zure iturrietako pasarteak bilatzen ditu eta ereduari bidalitako eskaeran sartzen ditu. Hasi egiazta dezakezun esaldi batekin. Erabili erakundeak indexazio-zerbitzuetara eta ereduetara bidaltzeko baimendutako materiala bakarrik.
+[Fitxategi bakarreko tutoreak](/eu/guides/0.9/files/) ohar osoa irakurtzen du. Testu luzeetarako, **ezagutza-basea** LAMBek araka dezakeen bilduma bat da. Dokumentuak pasartetan banatu eta hautatutako pasarteak bidaltzen ditu galderarekin batera. Berreskurapen bidezko sorkuntza areagotuaren (RAG) adibide bat da.
 
 ## 1. Prestatu iturri bat {#note}
 
 Gorde esaldi hau `field-course.txt` izeneko testu arrunteko fitxategi batean. Ez idatzi ordezko tresneriaren prezioa. [Bigarren proba](/eu/guides/0.9/testing/) egiteko balioko dizu.
 
-> Ur-laginek gehienez lau orduko epean iritsi behar dute laborategira.
+> Ur laginak lau orduko epean iritsi behar dira laborategira.
 
 ## 2. Sortu eta bete ezagutza-basea {#ingest}
 
@@ -29,4 +31,6 @@ Ireki **Kontsulta**, idatzi «ur-laginak» eta sakatu **Bidali kontsulta**. Egia
 
 ## 4. Erabili laguntzaile batean {#attach}
 
-[Sortu tutorea](/eu/guides/0.9/first-assistant/). Gorde aurretik, hautatu **Simple Rag** eta markatu `field_course`. Egiaztatu txantiloiak `{context}` duela pasarteetarako eta `{user_input}` galderarako. Dagoeneko **No Rag** aukerarekin gorde baduzu, sortu beste laguntzaile bat. Ezin da prozesadorea aldatu editatzean.
+Sortu beste laguntzaile bat, adibidez `Field_library`. Berrerabili [tutorearen jarraibideak](/eu/guides/0.9/files/#attach). Gorde aurretik, hautatu **Simple Rag** eta markatu `field_course`. Mantendu `{context}` pasarteetarako eta `{user_input}` galderarako. [Errepikatu probak](/eu/guides/0.9/testing/#questions) eta alderatu erantzunak.
+
+{{< capture src="/eu/guides/0.9/img/assistant-field.png" alt="Field_tutor deskribapenarekin, jarraibideekin eta eredu lehenetsiarekin." caption="Simple Rag hautatuta dago eta field_course laukia markatuta dago." >}}

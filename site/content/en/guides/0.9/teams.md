@@ -2,7 +2,9 @@
 title: "Build assistants together in a Team"
 description: "Invite a colleague, check permissions and run a practical RAG workshop for students."
 translationKey: v09-teams
-weight: 190
+weight: 340
+needs: "Access to Creator, Teams enabled and a decision about who will be responsible for publishing."
+result: "Each member sees the intended workspace and knows which changes take effect for everyone."
 ---
 
 A Team belongs to one organization. The organization provides the models and pays for usage. Each person enters with their own identity. Choose a separate Team for a student workshop so that experiments cannot change your teaching assistants.
@@ -22,12 +24,10 @@ A Team belongs to one organization. The organization provides the models and pay
 
 ## 3. Try a class workshop {#workshop}
 
-As the owner, create a separate Team such as `RAG Lab`. Open a new [course activity](/en/guides/0.9/lti/) as an instructor, choose **Team RAG workshop**, select that Team and save. Choose **Create class code** and give it to the students in that activity.
+As the owner, create a separate Team such as `RAG Lab`. Open a new [course activity](/en/guides/0.9/start-here/#roles) as an instructor, choose **Team RAG workshop**, select that Team and save. Choose **Create class code** and give it to the students in that activity.
 
 {{< capture src="/en/guides/0.9/img/workshop-setup.png" alt="The teacher selects RAG Lab in a Team RAG workshop." caption="Workshop members can change or delete shared work. Use a practice Team." >}}
 
-**Students** open that exact course link, enter the class code and join in a new tab. They need no personal Creator account. A code for another activity fails even if both use the same Team. To return, use the original course link. The owner can see members’ names and actions.
-
-{{< capture src="/en/guides/0.9/img/workshop-entry.png" alt="A student is asked for the class code on entering the workshop." caption="This workshop has no deadline, submissions or grades." >}}
+Share the [workshop instructions for students](/en/guides/0.9/student-workshop/) and explain that you can see members’ names and actions. Check the link with a test student. Codes are specific to an activity, even if you choose the same Team twice.
 
 **Exercise.** Put the same short handbook into [two knowledge bases](/en/guides/0.9/knowledge/) with different chunk sizes. Ask the same question in each. Which passage contains the full rule and its exception?

@@ -2,7 +2,9 @@
 title: "Explica a LEGATUS en quin context ensenyes"
 description: "Desa la descripció d’una classe i prova la mateixa pregunta amb la descripció i sense."
 translationKey: v09-scenarios
-weight: 150
+weight: 300
+needs: "Una classe, un objectiu d’aprenentatge i una pregunta que puguis repetir."
+result: "Pots assenyalar quines parts de la resposta han canviat en aportar la descripció de la classe."
 ---
 
 ## Redacta un escenari d’aprenentatge {#plan}

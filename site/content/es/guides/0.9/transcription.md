@@ -2,7 +2,9 @@
 title: "Convierte una grabación en apuntes"
 description: "Elige el servicio de transcripción, corrige el texto y guarda una copia antes de salir de Creator."
 translationKey: v09-transcription
-weight: 110
+weight: 260
+needs: "Un audio autorizado y un servicio de transcripción habilitado en tu organización."
+result: "Puedes volver a abrir la transcripción exportada y localizar tus correcciones."
 ---
 
 ## Comprueba el destino {#service}

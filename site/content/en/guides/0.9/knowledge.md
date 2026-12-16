@@ -1,11 +1,13 @@
 ---
-title: "Add and check your course materials"
+title: "Search passages in a knowledge base"
 description: "Upload one note, retrieve a sentence and connect the knowledge base to a new assistant."
 translationKey: v09-knowledge
-weight: 20
+weight: 230
+needs: "A short note you can check, permission to index it and familiarity with [one-file assistants](/en/guides/0.9/files/)."
+result: "The query returns the rule with its filename and the new tutor can use it in a fresh conversation."
 ---
 
-With retrieval-augmented generation (RAG), LAMB looks up passages from your sources and includes them in the request to the model. Start with one sentence you can check. Use only material your institution permits you to send to its indexing and model services.
+Your [single-file tutor](/en/guides/0.9/files/) reads a whole note. For longer texts, a **knowledge base** is a collection LAMB can search. It divides documents into passages and sends a selection with the question. This is a form of retrieval-augmented generation (RAG).
 
 ## 1. Prepare one source {#note}
 
@@ -29,4 +31,6 @@ Open **Query**, enter “water samples” and choose **Submit query**. Check bot
 
 ## 4. Use it in an assistant {#attach}
 
-[Create the tutor](/en/guides/0.9/first-assistant/). Before saving, choose **Simple Rag** and tick `field_course`. Check that the template contains `{context}` for the passages and `{user_input}` for the question. If the assistant is already saved with **No Rag**, create another one. The processor is locked on edit.
+Create another assistant, for example `Field_library`. Reuse [the tutor’s instructions](/en/guides/0.9/files/#attach). Before saving, choose **Simple Rag** and tick `field_course`. Keep `{context}` for the passages and `{user_input}` for the question. [Repeat the tests](/en/guides/0.9/testing/#questions) and compare the answers.
+
+{{< capture src="/en/guides/0.9/img/assistant-field.png" alt="Field_tutor with a description, system prompt and Default model selected." caption="Simple Rag is selected and the field_course box is ticked." >}}

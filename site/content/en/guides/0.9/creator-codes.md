@@ -1,23 +1,25 @@
 ---
-title: "Give teachers their account with a creator code"
-description: "Create creator codes for your organization and write the text teachers read. As a teacher, enter a code the first time you open a LAMB activity from the LMS, and move between the activity and LAMB Creator."
+title: "Issue a Creator code for teachers"
+description: "Manage instructor access from the course, set limits and write the help message."
 translationKey: v09-creator-codes
-weight: 250
+weight: 140
+needs: "Your [organization settings](/en/guides/0.9/org-settings/) and confirmation that teachers can open a LAMB activity on campus."
+result: "You have an active code saved privately, can check its uses and know what a teacher without a code will read."
 ---
 
-**For organization administrators and teachers.** In LAMB 0.9 a teacher who opens a LAMB activity from the LMS and has no LAMB Creator account can create one on the spot, with a **creator code** from the institution. The administrator creates the codes and hands them out. The teacher types one, once.
+A **Creator code** lets instructors join your organization the first time they enter from a course. Each person gets a separate account. One active code can serve several teachers.
 
-The screenshots are real captures of the 0.9 release candidate with invented organizations, people and course. [About the screenshots](#screenshots).
+**Teaching a course?** Go directly to [where to enter the code](/en/guides/0.9/start-here/#enter-the-code).
 
 ## Before you start {#before-you-start}
 
-- Your institution runs **LAMB 0.9** and its LMS has the LAMB activity tool. [Connect LAMB and Moodle](/en/guides/0.9/moodle/) shows the setup with LTI 1.1; the [0.9 release notes](/en/releases/0.9/#lti-13) cover LTI 1.3.
+- Confirm with campus support that LAMB is available in the test course as an activity. The campus system (LMS) identifies the teacher when the activity opens.
 - The codes belong to an **organization**. The system organization can have codes too, which suits an installation that has no other organization. An account created with one of its codes is an ordinary user, not an administrator.
 - Administrators need the administrator role in that organization. Teachers need the instructor role in the LMS course.
 
 A code works only for a person the LMS presents as an instructor, and only on the page LAMB returns when that person opens an activity. A student cannot use it, and nobody can use it from outside the LMS. Within those limits, every instructor who has the code can join your organization while the code is active: use the expiry date, the use limit and the **Disable** button to stay in control.
 
-## Administrators: create a code {#create-a-code}
+## Create a code {#create-a-code}
 
 1. Sign in to LAMB Creator and open **Org Admin → Settings → LTI Creator**. Go down to **Creator codes**.
 2. Under **New code**, write a **Label** such as the term or the faculty. The label is for you: teachers never see it. Add an **Expiry date**, a **Use limit**, both or neither.
@@ -31,40 +33,22 @@ A code works only for a person the LMS presents as an instructor, and only on th
 
 **Disable** stops a code at once, and **Enable** brings it back. Disabling a code does not affect the accounts already created with it. A code that has passed its date shows **Expired**; one that has reached its limit shows **Used up**.
 
-## Administrators: write the text teachers read {#write-the-text}
+## Write the message teachers will see {#write-the-text}
 
-A teacher who arrives without an account, and perhaps without a code, needs to know whom to ask. On the same screen, **Text for instructors without an account** holds that message: write it under **Text of this organization** and select **Save text**. **Restore the default text** goes back to the default.
+A teacher who arrives without an account, and perhaps without a code, needs to know whom to ask. On the same screen, **Text for instructors without an account** holds that message: write it under **Text of this organization** and select **Save text**. **Restore the default text** goes back to the default. Give a contact address. Anyone who reaches this screen can read it. Keep the code itself out of the message.
 
 Where the text appears depends on how the LMS is connected:
 
 - **With LTI 1.1**, LAMB does not know the teacher's organization until the code is entered, so the page shows the **default text of the installation**. The system administrator writes it on this same screen, in the system organization. Your organization's text appears below the message when one of your codes is refused because it is disabled, expired or used up.
 - **With LTI 1.3**, when the LMS registration is enabled for a single organization, the page shows that organization's text from the start.
 
-## Teachers: enter the code {#enter-the-code}
+## What to send instructors {#enter-the-code}
 
-1. In your course, open the LAMB activity. Instead of the activity you get the page **Set up this activity with LAMB**, with your institution's message.
-
-   {{< capture src="/images/guides/0.9/creator-codes-teacher-page.png" alt="The page Set up this activity with LAMB: the LMS identified you as an instructor in Databases 101, the institution's message in a blue box, a Creator code field and the button Create my account and continue" caption="What a teacher without an account sees when opening the activity. The blue box is the institution's own text. Demonstration data." details="#screenshots" >}}
-
-2. Type the code in **Creator code**. Capitals, spaces and hyphens do not matter. Select **Create my account and continue**.
-3. LAMB Creator opens in the same window, with your session already started. Your name is at the top with your organization below it. A bar says which activity you came from and offers **Back to the activity**.
-
-   {{< capture src="/images/guides/0.9/creator-codes-in-creator.png" alt="LAMB Creator, Learning Assistants page, for Robin Vale in Tutorial University: Engineering; a bar reads You came from the activity in Databases 101 with the button Back to the activity" caption="Straight into LAMB Creator, with the way back to the activity. Demonstration data." details="#screenshots" >}}
-
-4. [Create an assistant](/en/guides/0.9/first-assistant/) and publish it. An activity with assistants needs at least one that is published.
-5. Select **Back to the activity**. The page now offers the kinds of activity you can create in your organization. Choose one, tick the assistants and save. [Connect LAMB and Moodle](/en/guides/0.9/moodle/) walks through the setup page.
-
-   {{< capture src="/images/guides/0.9/creator-codes-activity.png" alt="LAMB Activity Setup for the course Databases 101: the organization Tutorial University: Engineering with one published assistant, the link Add an organization with a creator code, the button Open LAMB Creator, one activity type, AI Chat Activity, and the assistant databases_tutor ticked" caption="Back in the activity, with one assistant published: a chat activity can be created. Demonstration data." details="#screenshots" >}}
-
-Available activities depend on the organization and your permissions. Chat uses published assistants. [Supervised Assessment](/en/guides/0.9/supervised-assessment/) needs a rubric evaluator. [LLM access](/en/guides/0.9/llm-access/) and a [Team RAG workshop](/en/guides/0.9/teams/#workshop) can be offered without a published assistant.
-
-The code is asked once. From then on, opening this or any other LAMB activity from the same LMS takes you to the activity.
-
-Your account has no password: you enter LAMB by opening an activity from the LMS. The page that asks for the code is in English in this version, whatever language you use in LAMB.
+Send the code privately with the course name, the activity title, the expiry date and [the teacher’s entry instructions](/en/guides/0.9/start-here/#enter-the-code). A returning instructor may see the setup page immediately. Ask for the organization name under their name in Creator to confirm access.
 
 ## If the code is refused {#if-refused}
 
-The page keeps the field and says why.
+Ask which message the instructor saw. The last column is what you can tell them. Never ask for a screenshot containing the code.
 
 {{< capture src="/images/guides/0.9/creator-codes-teacher-refused.png" alt="The same page with a red message: That code is not valid. Check it and try again. The Creator code field is empty and ready for another attempt" caption="A code that does not exist. Demonstration data." details="#screenshots" >}}
 
@@ -83,42 +67,22 @@ The page keeps the field and says why.
 
 ## More than one organization {#several-organizations}
 
-A teacher can have an account in several organizations of the same LAMB, for example two faculties, each with its own code.
+Each organization manages its own codes. If someone already works in another school, send [the instructions for adding a second organization](/en/guides/0.9/start-here/#several-organizations). Check the selected organization before the activity is saved. The choice is fixed for that activity.
 
-1. On the activity setup page, select **Add an organization with a creator code**.
+## If the teacher loses the return link {#activity-and-creator}
 
-   {{< capture src="/images/guides/0.9/creator-codes-add-organization.png" alt="The page Add an organization: you already work in LAMB; with a creator code from another organization you get an account there too; a Creator code field, the button Add this organization and the link Back to your organizations" caption="Adding a second organization with its own code. Demonstration data." details="#screenshots" >}}
+The return bar lasts up to four hours after opening the course activity. A setup page expires after two hours. An instructor who already has an account can [reopen the activity](/en/guides/0.9/start-here/#returning) without using a new code. If they report the wrong activity, ask which tab they used.
 
-2. Enter the other organization's code and select **Add this organization**.
-3. The setup page now lists your organizations. Choose the one this activity belongs to: its assistants are the ones you can offer in it. **This cannot be changed later.**
+## Check an existing account {#identity}
 
-   {{< capture src="/images/guides/0.9/creator-codes-two-organizations.png" alt="LAMB Activity Setup with Choose Organization: Tutorial University: Engineering and Tutorial University: Education, the second one selected, the warning This cannot be changed later, and a notice that nothing can be created in that organization yet" caption="One activity belongs to one organization, and each organization offers its own kinds of activity: nothing is published in Education yet. Demonstration data." details="#screenshots" >}}
-
-In LAMB Creator, the organization below your name becomes a menu. **Change organization** takes you to another of your organizations without going back to the LMS.
-
-{{< capture src="/images/guides/0.9/creator-codes-change-organization.png" alt="LAMB Creator with the organization menu open under the name Robin Vale: Change organization, Tutorial University: Education marked as current, and Tutorial University: Engineering" caption="Changing organization inside LAMB Creator. Demonstration data." details="#screenshots" >}}
-
-## Between the activity and LAMB Creator {#activity-and-creator}
-
-- LAMB stays in the window the LMS opened. **Open LAMB Creator**, on the activity pages, takes you to LAMB Creator; **Back to the activity** brings you back.
-- This works for up to **four hours** after you opened the activity from the LMS. After that, or when a page answers "Session expired", open the activity from the LMS again. An activity setup page left open for more than two hours also expires.
-- Each browser tab remembers its own activity. Opening another activity in another tab does not change where the first one returns to.
-- Two tabs do not hold two organizations: when you change organization in one tab, LAMB Creator changes in the other too.
-
-## How LAMB recognises you {#identity}
-
-LAMB recognises you by your user in the LMS, not by your email address. If your institution changes what the LMS shares about you, such as your name or your email, nothing changes for you in LAMB: the same organizations and the same way into LAMB Creator. The same user number arriving from a different LMS is a different person to LAMB.
-
-You need a code only when LAMB has no account for you that came from the LMS. If you once opened your organization's LAMB Creator link from the LMS (the organization's LTI Creator tool), you already have one: an activity opened from the LMS finds it and offers the organizations where you have such an account. It makes no difference whether the LMS uses LTI 1.1 or LTI 1.3, and the account stays yours when the LMS changes from one to the other. With LTI 1.3 you see only the organizations enabled for your LMS.
+LAMB uses the campus identity for course access. Changing the email address does not create a new account. Someone who already used the staff Creator link may have a course-linked account and skip the code screen.
 
 ## What a code does not do {#limits}
 
 - It does not make anyone an administrator. A system administrator can promote an account afterwards.
 - It does not give a password. An account that signs in to LAMB with an email and a password is a separate account: it is used on LAMB's login page and takes no part in activities opened from the LMS, even when its email is the one the LMS sends.
 - It is not the organization's sign-up key, which belongs to the sign-up form on LAMB's login page. Each is refused in the other's place.
-- The [dedicated Creator link](/en/guides/0.9/lti/) opens a staff workspace. A Team invitation or class code opens a [Team](/en/guides/0.9/teams/) instead.
-
-**Expected result:** as an administrator, you have an active code, you know how many teachers have used it, and teachers without a code read whom to ask. As a teacher, you have a LAMB Creator account in your organization, you have built and published an assistant, and your activity is set up, without asking anyone to create the account for you.
+- The dedicated Creator link opens a staff workspace. A Team invitation or class code opens a Team instead.
 
 ## About the screenshots {#screenshots}
 

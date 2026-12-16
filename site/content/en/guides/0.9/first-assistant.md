@@ -1,34 +1,41 @@
 ---
-title: "Create your first learning assistant"
-description: "Build a fieldwork tutor, choose who manages its model and check what it does before a student uses it."
+title: "Create your first assistant"
+description: "Give a tutor a single job. Check how it responds when a student leaves out an important detail."
 translationKey: v09-first-assistant
-weight: 30
+weight: 20
+needs: "[Open Creator](/en/guides/0.9/start-here/) in the organization you teach in. A course file can wait."
+result: "You can reopen `Field_coach` and get it to ask for the time. You know which instruction to change if it guesses."
 ---
 
-A student collects water at 10 am. When must the sample reach the lab? Build an assistant that helps the student work it out using the course notes.
+## Ask for a missing detail {#create}
 
-**Before opening the form**, [prepare the note and its knowledge base](/en/guides/0.9/knowledge/). You will choose the retrieval method on the first save.
+An **assistant** is a chat you prepare for a purpose. Imagine a student has collected water for the lab. Before calculating a delivery time, what should the assistant ask?
 
-## 1. Give the tutor a job {#create}
+1. In **Learning Assistants**, select **Create Assistant**. Enter `Field_coach` as the name and “Plan a sampling trip.” as the description.
+2. **System Prompt** contains the instructions the assistant will follow. Replace the example text with these instructions.
 
-1. Open Creator from your institution or [your course](/en/guides/0.9/creator-codes/). Check the organization and whether you are working in [a Team](/en/guides/0.9/teams/).
-2. In **Learning Assistants → Create Assistant**, name it `Field_tutor`. Describe it for students, for example “Plan a sampling trip and check the laboratory deadline.”
-3. In **System Prompt**, write the instructions the assistant should follow. Try this.
+> Help me plan a water sample delivery. Ask when I collected the sample. If I give no deadline, ask me for the lab rule. Never guess it.
 
-> Help students plan a sampling trip. Ask when they collected the sample. Use the course notes. If a rule is missing, say so.
+## Keep the organization’s model {#model}
 
-4. Under **RAG Processor**, choose **Simple Rag**. Tick `field_course`. Keep `{context}` and `{user_input}` in the template.
+The **model** generates the replies. Leave **Default model** selected. Under **RAG Processor** choose **No Rag**. This tells LAMB to leave out course files for now.
 
-{{< capture src="/en/guides/0.9/img/assistant-field.png" alt="Field_tutor with a description, system prompt and Default model selected." caption="Simple Rag is selected and the field_course box is ticked." >}}
+In **Prompt Template** replace the whole example with `{user_input}`, including the braces. LAMB puts the student’s message there. This keeps any sample instructions in the template out of the conversation.
 
-## 2. Choose a model {#model}
+{{< capture src="/en/guides/0.9/img/teacher-coach.png" alt="Field_coach with No Rag, the default model and a template containing only the message." caption="Check both text boxes before saving." >}}
+
+{{% details title="Later, if you need a different model" closed="true" %}}
 
 - **Default model** follows the organization’s choice. A change by the administrator can affect the next answer.
 - **Fast model** uses the organization’s fast option. If none is configured, LAMB uses the default and keeps your preference.
 - For a particular provider and model, enable **Advanced Mode → Specific model**. If the organization later disables that model, requests can fall back to the default. Check the warning when you edit. Saving the replacement makes the default your new choice.
 
-## 3. Ask the first question {#try}
+{{% /details %}}
 
-Save the assistant. Open its chat and say “I have a sample.” It should ask when you took it. This tests the tutor. The **LAMB LEGATUS** panel is for help with authoring.
+## Try it yourself {#try}
 
-[Test three questions](/en/guides/0.9/testing/). After changing the instructions, start a new conversation. An existing conversation keeps its original system prompt.
+Select **Save**. Open the saved assistant from **Learning Assistants** and select **Chat**. Enter this message as a student would.
+
+> I have a water sample.
+
+Did it ask for the time? Try adding “10 am”. The assistant still has no laboratory rule. If it invents a deadline, make the instruction more explicit, save and start a **new chat** (**Chat History → New**). The old conversation keeps its original instructions. Leave this assistant unpublished.

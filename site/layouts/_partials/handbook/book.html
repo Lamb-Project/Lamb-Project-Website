@@ -1,19 +1,34 @@
-{{- /* Resolve the complete edition once per language. Fail builds with dangling or duplicate chapters. */ -}}
+{{- /* Resolve a common reference index, with separate reading sequences. */ -}}
 {{- $home := .Site.GetPage "/guides/0.9" -}}
 {{- $list := slice -}}{{- $parts := slice -}}{{- $lookup := dict -}}
+{{- $starts := dict -}}{{- $profiles := slice -}}{{- $groups := dict -}}
 {{- range $index, $part := site.Data.handbook.parts -}}
+  {{- if or (isset $groups $part.id) (not $part.chapters) (not (in (slice "sequence" "choice") $part.mode)) -}}
+    {{- errorf "Invalid manual part %s" $part.id -}}
+  {{- end -}}
   {{- $chapters := slice -}}
   {{- $name := T (printf "manualGroup_%s" $part.id) -}}
-  {{- range $part.chapters -}}
+  {{- $role := T (printf "manualRole%s" $part.reader) -}}
+  {{- range $step, $chapter := $part.chapters -}}
     {{- if isset $lookup .slug }}{{ errorf "Duplicate manual chapter %s" .slug }}{{ end -}}
     {{- $page := $home.GetPage .slug -}}
     {{- if not $page }}{{ errorf "%s needs the chapter %s" $home.RelPermalink .slug }}{{ end -}}
-    {{- $item := dict "slug" .slug "page" $page "number" (add (len $list) 1) "related" .related "part" $part.id "group" $name -}}
+    {{- if and (ne $part.reader "Reference") (or (not $page.Params.needs) (not $page.Params.result)) -}}
+      {{- errorf "%s needs a starting point and a result" $page.RelPermalink -}}
+    {{- end -}}
+    {{- $item := dict "slug" .slug "page" $page "number" (add (len $list) 1) "related" .related "part" $part.id "group" $name "step" (add $step 1) "reader" $part.reader "role" $role -}}
     {{- $list = $list | append $item -}}
     {{- $lookup = merge $lookup (dict .slug $item) -}}
     {{- $chapters = $chapters | append $item -}}
   {{- end -}}
-  {{- $parts = $parts | append (dict "id" $part.id "name" $name "chapters" $chapters "number" (add 1 $index)) -}}
+  {{- $group := dict "id" $part.id "name" $name "chapters" $chapters "number" (add 1 $index) "reader" $part.reader "mode" $part.mode -}}
+  {{- $groups = merge $groups (dict $part.id $group) -}}
+  {{- $parts = $parts | append $group -}}
+  {{- if not (isset $starts $part.reader) -}}
+    {{- $first := index $chapters 0 -}}
+    {{- $starts = merge $starts (dict $part.reader $first) -}}
+    {{- if ne $part.reader "Reference" }}{{ $profiles = $profiles | append $first }}{{ end -}}
+  {{- end -}}
 {{- end -}}
 {{- if ne (len $home.RegularPages) (len $list) }}{{ errorf "Check manual coverage in %s, %d pages and %d entries" $home.RelPermalink (len $home.RegularPages) (len $list) }}{{ end -}}
-{{- return dict "home" $home "parts" $parts "chapters" $list "lookup" $lookup -}}
+{{- return dict "home" $home "parts" $parts "chapters" $list "lookup" $lookup "profiles" $profiles "starts" $starts "groups" $groups -}}

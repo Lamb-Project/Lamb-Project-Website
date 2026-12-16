@@ -2,14 +2,16 @@
 title: "Antolatu ebaluazio gainbegiratua"
 description: "Jaso PDFa ikastarotik, berrikusi laguntzailearen nota eta iruzkinak, eta bidali irakaslearen kalifikazioa Moodlera."
 translationKey: v09-supervised-assessment
-weight: 220
+weight: 370
+needs: "[Probatutako ebaluatzailea](/eu/guides/0.9/evaluator/), argitaratzeko baimena eta ikasle bat matrikulatuta duen proba-ikastaroa."
+result: "Badakizu zer ikus dezakeen ikasleak berrikuspenaren ondoren eta nota ikastaroko kalifikazio-liburura iritsi den."
 ---
 
-**LAMB 0.9ren aurrebista · Irakasle eta ikasleentzat.** Ikasleak PDF bat entregatzen du campus birtualeko jarduera batean. Irakasleak erabakitzen du noiz ebaluatu, zer iruzkin egin eta noiz bidali nota. Irakasle-taldeak bakarrik ikus dezake ereduaren proposamena.
+**Ebaluazio gainbegiratuan** zuk erabakitzen duzu noiz egin ebaluazioa, zer iruzkin eman eta noiz bidali nota. Ereduaren proposamena pribatua da lana berrikusi eta zer partekatu erabaki arte.
 
 ## Ikastaroa ireki aurretik {#before}
 
-- Eskatu campuseko administratzaileari [jardueren tresna konektatzeko](/eu/guides/0.9/first-administration/#activity). Notak itzultzeko, gaitu kalifikazioa eta baimendu kanpoko tresnak puntuazioak bidaltzea. Erabili jardueraren esteka bera irakasleentzat eta ikasleentzat.
+- Eskatu campuseko administratzaileari jardueren tresna konektatzeko. Notak itzultzeko, gaitu kalifikazioa eta baimendu kanpoko tresnak puntuazioak bidaltzea. Erabili jardueraren esteka bera irakasleentzat eta ikasleentzat.
 - Prestatu [errubrika duen laguntzaile bat eta argitaratu](/eu/guides/0.9/rubrics/). Egiaztatu eredua eta baimenak. Ebaluazioan, PDFtik ateratako testua konfiguratutako ereduari bidaltzen zaio. Izenak ere bidal daitezke. Erabili baimendutako zerbitzu bat eta kendu behar ez diren datu pertsonalak.
 - Egin ariketa osoa probako ikastaro batean ikasle baten beste kontu batekin.
 
@@ -22,18 +24,11 @@ weight: 220
 
 {{< capture src="/eu/guides/0.9/img/assessment-setup.png" alt="Banakako tokenizazio-ariketa, enuntziatua laguntzailean sartuta eta epea 17:00etan Madrilen." caption="Irakasleak Madrilgo ordua ikusten du. Une berean 11:00ak dira Bogotan, 2029ko urtarrilaren 21ean." details="#screenshots" >}}
 
-## Ikaslea · Entregatu PDFa {#submit}
+## Prestatu proba-entrega bat {#submit}
 
-Begiratu azala, goiburuak eta sinadura bidali aurretik. Ereduak erauzitako testuan dauden izenak, abizenak, telefono-zenbakiak eta identifikazio-zenbakiak jaso ditzake. Kendu lanerako behar ez direnak. [Erakundeak zer egiaztatzen duen](/eu/privacy/).
+Eman ikasleei [PDFa entregatzeko ikaslearen gida](/eu/guides/0.9/student-submission/). Azaldu zer datu pertsonal kendu behar dituzten. Testuko izenak, telefonoak eta identifikazio-zenbakiak eredura irits daitezke. Begiratu lehenik [datuen politika](/eu/privacy/).
 
-1. Ireki jarduera ikastarotik. Irakurri enuntziatua eta egiaztatu epea tokiko orduan. Esportatu testua hautatzeko aukera ematen duen PDF bat. Proba honetarako, erabili `Output: 2` besterik ez duen dokumentu bat.
-2. Hautatu `tokens.pdf` eta egiaztatu fitxategiaren izena. Nahi baduzu, gehitu ohar bat irakaslearentzat. Sakatu **Bidali** eta itxaron baieztapenari. Ireki berriro jarduera entregatutako fitxategia egiaztatzeko.
-
-{{< capture src="/eu/guides/0.9/img/assessment-submit.png" alt="Ikasleak tokens.pdf hautatu du eta ohar bat gehi dezake bidali aurretik." caption="Fitxategia hautatzean prest geratzen da. Bidali eta egiaztatu baieztapena." details="#screenshots" >}}
-
-- **Taldeak.** Pertsona batek PDFa igo eta talde-kodea pribatuan partekatzen du. Besteek **Taldera elkartu** hautatu eta kodea sartzen dute. Egiaztatu izenak. Fitxategia igo duenak bakarrik ordezka dezake.
-- **Ordezkapenak.** Erabili **Ordezkatu bidalketa** beste berrikuspen bat behar denean soilik. Aurreko nota kalifikazio-liburuan gera daiteke irakasleak berria bidali arte.
-- **Fitxategiak.** Benetako PDF bat behar da, `.pdf` luzapenarekin. Word fitxategi baten izena aldatzeak ez du balio. Hemen ez dago karaktereen ezagutze optikorik. Eskaneatutako dokumentuak testu-geruza bat behar du. Fitxategiak igotzeko mugak eta ereduaren mugak instalazioaren eta hornitzailearen araberakoak dira. Txosten luze batek huts egiten badu, galdetu administratzaileari muga horiei buruz.
+Berrikuspena probatzeko, eskatu proba-ikasle bati `Output: 2` testua soilik duen `tokens.pdf` fitxategia entregatzeko. Egiaztatu fitxategia irakaslearen panelean agertzen dela. Taldeko lanetan berrikusi kideak. Entrega egin duenak bakarrik ordezka dezake fitxategia.
 
 ## Irakaslea · Berrikusi eta gorde {#review}
 

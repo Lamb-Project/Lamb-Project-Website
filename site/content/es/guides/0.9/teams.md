@@ -2,7 +2,9 @@
 title: "Crea asistentes en equipo"
 description: "Invita a otro docente, comprueba los permisos y organiza un taller práctico de RAG para el alumnado."
 translationKey: v09-teams
-weight: 190
+weight: 340
+needs: "Acceso a Creator, equipos habilitados y un acuerdo sobre quién publicará."
+result: "Cada miembro ve el espacio de trabajo correcto y sabe qué cambios afectan a todo el equipo."
 ---
 
 Un equipo pertenece a una organización, que aporta los modelos y asume el coste. Cada persona entra con su propia identidad. Crea un equipo aparte para el taller del alumnado y evitarás que los experimentos modifiquen los asistentes de tus cursos.
@@ -22,12 +24,10 @@ Un equipo pertenece a una organización, que aporta los modelos y asume el coste
 
 ## 3. Prueba un taller en clase {#workshop}
 
-Como propietario, crea un equipo aparte, por ejemplo `RAG Lab`. Abre una [actividad de curso](/es/guides/0.9/lti/) nueva como docente, elige **Taller de RAG en equipo**, selecciona el equipo y guarda. Genera un código de clase con **Create class code** y dáselo al alumnado de esa actividad.
+Como propietario, crea un equipo aparte, por ejemplo `RAG Lab`. Abre una [actividad de curso](/es/guides/0.9/start-here/#roles) nueva como docente, elige **Taller de RAG en equipo**, selecciona el equipo y guarda. Genera un código de clase con **Create class code** y dáselo al alumnado de esa actividad.
 
 {{< capture src="/en/guides/0.9/img/workshop-setup.png" alt="El docente selecciona RAG Lab para el taller." caption="Los participantes pueden cambiar o borrar el trabajo compartido. Usa un equipo de prácticas." >}}
 
-**El alumnado** abre ese mismo enlace, escribe el código de clase y entra en otra pestaña. No necesita cuenta personal de Creator. El código de otra actividad falla aunque ambas usen el mismo equipo. Para volver, se usa el enlace original. El propietario puede ver nombres y acciones.
-
-{{< capture src="/en/guides/0.9/img/workshop-entry.png" alt="Se pide el código de clase al entrar en el taller." caption="Este taller no tiene plazo, entregas ni notas." >}}
+Comparte las [instrucciones del taller para estudiantes](/es/guides/0.9/student-workshop/) y explica que puedes ver los nombres y las acciones. Comprueba el enlace con un estudiante de prueba. Cada código pertenece a una actividad aunque elijas el mismo equipo dos veces.
 
 **Ejercicio.** Carga el mismo manual breve en [dos bases de conocimiento](/es/guides/0.9/knowledge/) con tamaños de fragmento distintos. Haz la misma consulta en ambas. ¿Qué fragmento contiene la regla completa y su excepción?

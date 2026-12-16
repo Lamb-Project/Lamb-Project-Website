@@ -2,7 +2,9 @@
 title: "Explica a LEGATUS en qué contexto enseñas"
 description: "Guarda la descripción de una clase y prueba la misma pregunta con y sin ella."
 translationKey: v09-scenarios
-weight: 150
+weight: 300
+needs: "Una clase, un objetivo de aprendizaje y una pregunta que puedas repetir."
+result: "Puedes señalar qué partes de la respuesta cambiaron al aportar la descripción de la clase."
 ---
 
 ## Redacta un escenario de aprendizaje {#plan}

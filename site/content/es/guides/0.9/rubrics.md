@@ -2,7 +2,9 @@
 title: "Prepara una rúbrica para una evaluación supervisada"
 description: "Define dos criterios, comprueba una nota a mano y vincula la rúbrica al asistente que revisará el PDF."
 translationKey: v09-rubrics
-weight: 200
+weight: 350
+needs: "Un enunciado y ejemplos de trabajos que merezcan notas distintas."
+result: "Puedes calcular una nota de ejemplo a mano y explicar cuánto aporta cada criterio."
 ---
 
 **Avance de LAMB 0.9 · Profesorado.** En este ejercicio el alumnado ejecuta un tokenizador y entrega el comando, el resultado y una explicación del recuento de tokens. Un informe con solo el resultado merece parte de la puntuación. Decide cuánta antes de configurar el asistente.

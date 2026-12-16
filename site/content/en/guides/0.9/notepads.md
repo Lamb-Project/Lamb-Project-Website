@@ -2,7 +2,9 @@
 title: "Give each chat a Notepad exercise"
 description: "Give the assistant a complete case by title, position or random draw and check which page it used."
 translationKey: v09-notepads
-weight: 140
+weight: 290
+needs: "Several practice cases and an assistant where you can [insert a filter](/en/guides/0.9/prompt-filters/)."
+result: "You can identify the selected page and confirm that the assistant uses the whole case."
 ---
 
 A [knowledge base](/en/guides/0.9/knowledge/) finds passages related to a question. A Notepad puts one complete page into the system prompt at the start of a conversation. Use it when the assistant needs the same case for the whole exercise.

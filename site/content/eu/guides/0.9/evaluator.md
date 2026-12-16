@@ -2,7 +2,9 @@
 title: "Diseinatu eta egiaztatu ebaluatzaile bat"
 description: "Probatu asmatutako hiru lan ereduak ikasle bati nota proposatu aurretik."
 translationKey: v09-evaluator
-weight: 210
+weight: 360
+needs: "[Gordetako errubrika](/eu/guides/0.9/rubrics/) eta eskuz kalifikatutako adibideak."
+result: "Laguntzailearen proposamena zure notekin alderatu eta gainbegiratuta erabiltzeko prest dagoen erabaki dezakezu."
 ---
 
 ## Erabaki zer baloratu {#policy}

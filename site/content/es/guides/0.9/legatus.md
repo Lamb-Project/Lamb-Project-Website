@@ -1,13 +1,17 @@
 ---
-title: "Trabaja con LAMB LEGATUS"
+title: "Opcional · Pide más pruebas a LEGATUS"
 description: "Pide una tarea docente, revisa un plan en modo Auto y comprueba el resultado en Creator."
 translationKey: v09-legatus
-weight: 160
+weight: 50
+needs: "Un asistente que [ya hayas probado](/es/guides/0.9/testing/). Si no tienes el panel de LEGATUS, [pasa a la publicación](/es/guides/0.9/publishing/)."
+result: "Distingues una prueba propuesta de una guardada y puedes verificar el resultado real en Creator."
 ---
+
+LEGATUS te ayuda a trabajar en Creator. En la pestaña **Chat** de `Field_tutor` pruebas el asistente que usará el alumnado. Si ya tienes suficientes pruebas, [publica tu tutor](/es/guides/0.9/publishing/).
 
 ## Empieza con una pregunta {#start}
 
-Abre **LAMB LEGATUS** en la barra superior de Creator. Elige **New conversation**. Si puedes elegir un escenario de aprendizaje, selecciona el que describa a tu alumnado y la tarea. Para el [tutor de campo](/es/guides/0.9/first-assistant/), prueba esta petición.
+Abre **LAMB LEGATUS** en la barra superior de Creator. Elige **New conversation**. Si puedes elegir un escenario de aprendizaje, selecciona el que describa a tu alumnado y la tarea. Para el [tutor de campo](/es/guides/0.9/files/), prueba esta petición.
 
 > Propón tres preguntas para Field_tutor. Incluye una que los apuntes no permitan responder. Todavía no guardes nada.
 
@@ -21,4 +25,4 @@ Abre **Tests** en el asistente y revisa [las respuestas](/es/guides/0.9/testing/
 
 ## Comprueba qué puede recibir el modelo {#data}
 
-La organización configura el modelo de LEGATUS por separado del modelo del asistente. También puede configurar un modelo de traducción para documentación o términos que faltan. Comprueba los servicios autorizados antes de usar [Moodle](/es/guides/0.9/moodle/), [el análisis de clase](/es/guides/0.9/activity-analysis/) o entregas. Nombres de cursos y estudiantes e identificadores presentes en el texto o los PDF pueden llegar al servicio configurado. Esta versión no los elimina automáticamente.
+La organización configura el modelo de LEGATUS por separado del modelo del asistente. También puede configurar un modelo de traducción para documentación o términos que faltan. Comprueba los servicios autorizados antes de usar [Moodle](/es/guides/0.9/moodle-tasks/), [el análisis de clase](/es/guides/0.9/activity-analysis/) o entregas. Nombres de cursos y estudiantes e identificadores presentes en el texto o los PDF pueden llegar al servicio configurado. Esta versión no los elimina automáticamente.

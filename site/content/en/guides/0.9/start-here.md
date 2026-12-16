@@ -1,27 +1,44 @@
 ---
-title: "Start with a course question"
-description: "Choose how to enter LAMB, see how an assistant reaches a course and decide what would count as a good answer."
+title: "How do I get into LAMB?"
+description: "Open your course, use a Creator code if prompted and find the place where you can build an assistant."
 translationKey: v09-start-here
 weight: 10
+needs: "A course where you teach. You can start here even if you have never signed in to LAMB."
+result: "You see **Learning Assistants**, the name of your organization and **Create Assistant**. You know which course activity to return to."
 ---
 
-## Choose your starting point {#roles}
+## Open your course as a teacher {#roles}
 
-- **Student.** Open your teacher’s link. [Ask a question](/en/guides/0.9/student-chat/#enter), [submit a PDF](/en/guides/0.9/supervised-assessment/#submit) or [join a RAG workshop](/en/guides/0.9/teams/#workshop). Only enter a code intended for that activity.
-- **Teacher.** Sign in to Creator with the account your institution provided or open the course activity as an instructor. If the LMS asks for a [Creator code](/en/guides/0.9/creator-codes/#enter-the-code), get it from the organization administrator.
-- **Administrator.** [Install LAMB](/en/guides/0.9/installation/) or [set up the first organization](/en/guides/0.9/first-administration/). Give a teacher access before testing with a student account.
-- **Developer.** [Connect an application](/en/guides/0.9/learning-tool/) or [use the command line](/en/guides/0.9/cli/).
+Start in **your institution’s Moodle or other course platform**. LAMB calls the link you open in a course an **activity**. **Creator** is the workspace where you prepare what the class will use.
 
-## What goes where? {#map}
+- **There is a LAMB activity.** Open it. Use a practice course for this lesson. If you land on a dashboard, someone has already set up that activity. Leave it as it is.
+- **You can add activities.** In Moodle, turn on editing, select **Add an activity or resource** and choose the LAMB tool your institution provides. It may appear under **External tool**. Name it `Field trip`, save it and open it.
+- **No link or tool?** Ask your campus support team to make LAMB available in this course and confirm that the course recognizes you as a teacher. Send the course name and the link to it.
 
-**Creator** is where you prepare a lesson. Check the organization under your name. It determines the available models and tools. Choose your own workspace or a [Team](/en/guides/0.9/teams/) before creating anything. Materials saved in a Team are shared work.
+## If you see “Creator code” {#enter-the-code}
 
-An **assistant** combines instructions, a model and optional sources. For this lesson, a **knowledge base** finds passages related to a question. LAMB sends those passages to the model with the question. This is retrieval-augmented generation, or **RAG**. Check both the passage and the answer.
+Use the code your institution gave you for teaching. If you have none, read the message above the field. Ask the person responsible for LAMB at your school for a **Creator code**. Keep it private.
 
-In the course, students open an **activity**. [Publishing](/en/guides/0.9/publishing/#publish) makes the assistant available for selection. The teacher still has to select it in the activity and save.
+{{< capture src="/en/guides/0.9/img/teacher-entry.png" alt="A first course visit asks the instructor for a Creator code." caption="This screen is in English. Your institution writes the message in the blue box." >}}
 
-## Run the fieldwork lesson {#lesson}
+Enter the code and select **Create my account and continue**. This creates your own account. Next time, open the activity from the same campus. You usually enter without a password or another code. If a code is refused, check the characters, then ask for a current code. If the session has expired, reopen the activity.
 
-1. [Save one rule](/en/guides/0.9/knowledge/#note). Samples must arrive within four hours. Omit the price of a replacement kit.
-2. [Build `Field_tutor`](/en/guides/0.9/first-assistant/). [Test](/en/guides/0.9/testing/#questions) a sample collected at 10 am. Expect a deadline of 2 pm. Ask the price too. A good answer says the notes give no price.
-3. [Connect the course](/en/guides/0.9/publishing/#setup). Try a student account. Reopen the link and [find the same conversation as a teacher](/en/guides/0.9/activity-analysis/#dashboard). Before the class starts, explain who can read the chat.
+## If the course opens another screen {#map}
+
+- **Activity setup.** Select your organization, then **Open LAMB Creator**. You can come back here after making the assistant.
+- **Teacher dashboard.** Use the link to Creator if available, or open a new practice activity. A student chat with no teacher controls is a reason to check your course role.
+- **Your school gave you a staff link or a sign-in address.** Use that route to practise in Creator. An email and password account is separate from the account you use through the course, even with the same email. For this lesson use the course account if you have one.
+
+## Check the name under your own {#several-organizations}
+
+Your **organization** is the school or department that gives you access to LAMB. If you teach at two schools, use the menu under your name to change organization. To add one, use **Add an organization with a creator code** on the activity setup screen and enter that school’s code.
+
+{{< capture src="/en/guides/0.9/img/teacher-home.png" alt="Creator with an empty list of assistants and the organization Campus Nord." caption="An empty list is normal on your first visit. The bar at the top takes you back to your course." >}}
+
+## How to get back to the course {#returning}
+
+When you are ready, choose **Back to the activity** at the top. Each tab remembers its activity, but switching organizations affects every Creator tab. If the bar disappears or a page says **Session expired**, reopen the activity from your course.
+
+## Your first lesson {#lesson}
+
+Stay in Creator. First you will teach an assistant to ask when a water sample was collected. Then you will give a second assistant one laboratory rule and check how its answer changes. The class will only use the assistant you choose later.

@@ -1,6 +1,27 @@
 {{- $book := .book -}}
 {{- $current := .current -}}
+{{- $group := index $book.groups $current.part -}}
+{{- $linear := eq $group.mode "sequence" -}}
+{{- $first := index $book.starts $current.reader -}}
 <div class="lamb-book-end">
+  <nav class="lamb-book-pager" aria-label="{{ T "manualOpen" }}">
+    {{- if and $linear (gt $current.step 1) }}
+      {{- with index $group.chapters (sub $current.step 2) }}
+        <a rel="prev" href="{{ .page.RelPermalink }}"><span>← {{ T "manualPrevious" }}</span>{{ .page.Title }}</a>
+      {{- end }}
+    {{- else if ne $first.slug $current.slug }}
+      <a href="{{ $first.page.RelPermalink }}"><span>← {{ $current.role }}</span>{{ $first.page.Title }}</a>
+    {{- else }}
+      <a href="{{ $book.home.RelPermalink }}#profiles"><span>← {{ T "manualLabel" }}</span>{{ T "manualRoles" }}</a>
+    {{- end }}
+    {{- if and $linear (lt $current.step (len $group.chapters)) }}
+      {{- with index $group.chapters $current.step }}
+        <a rel="next" href="{{ .page.RelPermalink }}"><span>{{ T "manualNext" }} →</span>{{ .page.Title }}</a>
+      {{- end }}
+    {{- else }}
+      <a href="{{ $book.home.RelPermalink }}#{{ $current.part }}"><span>↑ {{ T "manualContents" }}</span>{{ $group.name }}</a>
+    {{- end }}
+  </nav>
   <nav class="lamb-book-more" aria-label="{{ T "manualRelated" }}">
     <strong>{{ T "manualRelated" }}</strong>
     {{- range $current.related }}
@@ -8,27 +29,14 @@
       {{- $other := index $book.lookup (index $path 0) -}}
       {{- $id := index $path 1 -}}
       {{- with $other }}
+        {{- if and (ne $current.reader "Reference") (ne .reader $current.reader) -}}
+          {{- errorf "Related link changes reader from %s to %s in %s" $current.reader .reader $current.slug -}}
+        {{- end -}}
         {{- $target := .page -}}
         {{- with index $target.Fragments.HeadingsMap $id }}
           <a href="{{ $target.RelPermalink }}#{{ $id }}"><span>{{ $target.Title }}</span><b>{{ .Title | plainify | htmlUnescape }} ↗</b></a>
         {{- else }}{{ errorf "%s has no heading %s" $target.RelPermalink $id }}{{ end -}}
       {{- else }}{{ errorf "Unknown related chapter %s in %s" . $current.slug }}{{ end -}}
-    {{- end }}
-  </nav>
-  <nav class="lamb-book-pager" aria-label="{{ T "manualOpen" }}">
-    {{- if gt $current.number 1 }}
-      {{- with index $book.chapters (sub $current.number 2) }}
-        <a rel="prev" href="{{ .page.RelPermalink }}"><span>← {{ T "manualPrevious" }}</span>{{ .page.Title }}</a>
-      {{- end }}
-    {{- else }}
-      <a href="{{ $book.home.RelPermalink }}"><span>← {{ T "manualContents" }}</span>{{ T "manualLabel" }}</a>
-    {{- end }}
-    {{- if lt $current.number (len $book.chapters) }}
-      {{- with index $book.chapters $current.number }}
-        <a rel="next" href="{{ .page.RelPermalink }}"><span>{{ T "manualNext" }} →</span>{{ .page.Title }}</a>
-      {{- end }}
-    {{- else }}
-      <a href="{{ $book.home.RelPermalink }}#contents"><span>↑ {{ T "manualTop" }}</span>{{ T "manualLabel" }}</a>
     {{- end }}
   </nav>
 </div>

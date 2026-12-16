@@ -2,10 +2,14 @@
 title: "Install 0.9 or rehearse an upgrade"
 description: "Run the native build on a clean host or verify a migration on a restored copy before changing a service."
 translationKey: v09-installation
-weight: 230
+weight: 160
+needs: "A host you administer and a place to run a separate test. For a running installation, start with a verified backup."
+result: "The verification script reports the intended revision. You can open the sign-in page and recover the original service if needed."
 ---
 
 This guide covers the [0.9 candidate at `d6c85bdf`](https://github.com/Lamb-Project/lamb/tree/d6c85bdf54a0f55811dae7ba26eebc3315758cd5). Creator, student chat and Supervised Assessment share one public address. You do not need a separate Open WebUI service. **Already running LAMB? Go to [Rehearse the upgrade](#upgrade) first.**
+
+The service has three screens to check. Staff prepare assistants in **Creator**. Students open **Chat** or an assessment through the course. The knowledge base (KB) looks up passages for assistants. The library stores source material.
 
 ## Fresh local installation {#fresh}
 

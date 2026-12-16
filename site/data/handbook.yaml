@@ -1,32 +1,84 @@
-# The order here determines all three navigation views. Related links point to stable heading IDs.
+# The first part for a reader is their entry point. Only sequence parts have next/previous steps.
 parts:
   - id: first
+    reader: Teacher
+    mode: sequence
     chapters:
       - slug: start-here
-        related: ["creator-codes#enter-the-code", "first-assistant#create", "student-chat#enter"]
+        related: ["first-assistant#create", "first-assistant#try", "publishing#setup"]
+      - slug: first-assistant
+        related: ["start-here#map", "files#choose", "files#attach"]
+      - slug: files
+        related: ["first-assistant#try", "testing#questions", "knowledge#note"]
+      - slug: testing
+        related: ["files#compare", "legatus#start", "publishing#publish"]
+      - slug: legatus
+        related: ["testing#save", "publishing#setup", "scenarios#plan"]
+      - slug: publishing
+        related: ["start-here#enter-the-code", "testing#repeat", "activity-analysis#dashboard"]
+      - slug: activity-analysis
+        related: ["publishing#verify", "legatus#plan", "knowledge#note"]
+  - id: student
+    reader: Student
+    mode: choice
+    chapters:
+      - slug: student-activities
+        related: ["student-chat#enter", "student-submission#submit", "student-workshop#join"]
+      - slug: student-chat
+        related: ["student-activities#choose", "student-submission#submit", "student-activities#help"]
+      - slug: student-submission
+        related: ["student-activities#help", "student-chat#files", "student-activities#choose"]
+      - slug: student-workshop
+        related: ["student-activities#choose", "student-activities#help", "student-chat#enter"]
+      - slug: student-key
+        related: ["student-activities#choose", "student-chat#enter", "student-activities#help"]
+  - id: organization
+    reader: Organization
+    mode: sequence
+    chapters:
+      - slug: org-settings
+        related: ["creator-codes#before-you-start", "creator-codes#create-a-code", "organization-check#course"]
+      - slug: creator-codes
+        related: ["org-settings#models", "organization-check#invite", "organization-check#verify"]
+      - slug: organization-check
+        related: ["org-settings#limits", "creator-codes#write-the-text", "creator-codes#if-refused"]
+  - id: campus
+    reader: Site
+    mode: sequence
+    chapters:
+      - slug: installation
+        related: ["first-administration#sign-in", "operations#upgrade", "lti#register"]
+      - slug: first-administration
+        related: ["installation#fresh", "lti#register", "moodle#activity"]
+      - slug: lti
+        related: ["first-administration#activity", "moodle#activity", "operations#log"]
+      - slug: moodle
+        related: ["lti#register", "first-administration#check", "operations#log"]
+      - slug: operations
+        related: ["installation#upgrade", "first-administration#school", "lti#routes"]
+  - id: tools
+    reader: Developer
+    mode: choice
+    chapters:
+      - slug: learning-tool
+        related: ["cli#choose", "cli#install", "cli#check"]
+      - slug: cli
+        related: ["learning-tool#key", "learning-tool#verify", "learning-tool#tool"]
+  - id: sources
+    reader: Teacher
+    mode: choice
+    chapters:
       - slug: knowledge
         related: ["files#choose", "managing-knowledge#update", "first-assistant#create"]
-      - slug: first-assistant
-        related: ["templates#placeholders", "org-settings#models", "testing#questions"]
-      - slug: testing
-        related: ["knowledge#query", "activity-analysis#report", "troubleshooting#answers"]
-      - slug: publishing
-        related: ["sharing#compare", "lti#routes", "moodle#check"]
-      - slug: student-chat
-        related: ["supervised-assessment#submit", "teams#workshop", "troubleshooting#entry"]
-      - slug: activity-analysis
-        related: ["student-chat#return", "legatus#plan", "moodle-tasks#evidence"]
-  - id: sources
-    chapters:
-      - slug: files
-        related: ["first-assistant#model", "knowledge#ingest", "transcription#export"]
       - slug: managing-knowledge
         related: ["libraries#use", "testing#repeat", "teams#roles"]
       - slug: libraries
-        related: ["managing-knowledge#update", "knowledge#query", "org-settings#tools"]
+        related: ["managing-knowledge#update", "knowledge#query", "transcription#export"]
       - slug: transcription
-        related: ["files#manage", "knowledge#ingest", "org-settings#tools"]
+        related: ["files#manage", "knowledge#ingest", "libraries#import"]
   - id: design
+    reader: Teacher
+    mode: choice
     chapters:
       - slug: templates
         related: ["first-assistant#create", "prompt-filters#add", "scenarios#plan"]
@@ -36,49 +88,31 @@ parts:
         related: ["prompt-filters#rules", "activity-analysis#dashboard", "teams#roles"]
       - slug: scenarios
         related: ["legatus#start", "testing#questions", "activity-analysis#report"]
-      - slug: legatus
-        related: ["moodle-tasks#plan", "scenarios#plan", "evaluator#policy"]
       - slug: moodle-tasks
-        related: ["moodle#connector", "managing-knowledge#sources", "legatus#data"]
+        related: ["legatus#data", "managing-knowledge#sources", "activity-analysis#report"]
+      - slug: llm-access
+        related: ["publishing#setup", "teams#workshop", "activity-analysis#dashboard"]
   - id: collaborate
+    reader: Teacher
+    mode: choice
     chapters:
       - slug: sharing
-        related: ["teams#roles", "publishing#publish", "creator-codes#several-organizations"]
+        related: ["teams#roles", "publishing#publish", "start-here#several-organizations"]
       - slug: teams
-        related: ["sharing#compare", "knowledge#query", "org-settings#tools"]
+        related: ["sharing#compare", "knowledge#query", "files#attach"]
   - id: assessment
+    reader: Teacher
+    mode: sequence
     chapters:
       - slug: rubrics
         related: ["evaluator#calibrate", "supervised-assessment#setup", "templates#placeholders"]
       - slug: evaluator
         related: ["rubrics#score", "supervised-assessment#review", "testing#save"]
       - slug: supervised-assessment
-        related: ["rubrics#select", "evaluator#calibrate", "moodle#grade-return"]
-  - id: campus
-    chapters:
-      - slug: installation
-        related: ["first-administration#sign-in", "operations#upgrade", "lti#register"]
-      - slug: first-administration
-        related: ["org-settings#models", "creator-codes#create-a-code", "installation#upgrade"]
-      - slug: creator-codes
-        related: ["first-administration#teachers", "teams#workshop", "lti#routes"]
-      - slug: org-settings
-        related: ["legatus#data", "llm-access#teacher", "operations#usage"]
-      - slug: lti
-        related: ["first-administration#activity", "moodle#activity", "publishing#setup"]
-      - slug: moodle
-        related: ["lti#register", "moodle-tasks#plan", "supervised-assessment#return"]
-      - slug: llm-access
-        related: ["org-settings#models", "operations#usage", "learning-tool#key"]
-      - slug: operations
-        related: ["installation#upgrade", "org-settings#tools", "troubleshooting#support"]
-  - id: tools
-    chapters:
-      - slug: learning-tool
-        related: ["llm-access#learner", "cli#choose", "lti#routes"]
-      - slug: cli
-        related: ["learning-tool#verify", "testing#repeat", "templates#reuse"]
+        related: ["rubrics#select", "evaluator#calibrate", "activity-analysis#dashboard"]
   - id: about
+    reader: Reference
+    mode: choice
     chapters:
       - slug: troubleshooting
         related: ["student-chat#enter", "supervised-assessment#help", "operations#log"]

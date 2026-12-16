@@ -1,13 +1,17 @@
 ---
-title: "Lan egin LAMB LEGATUSekin"
+title: "Aukeran · Eskatu proba gehiago LEGATUSi"
 description: "Eskatu irakaskuntza-zeregin bat, berrikusi Auto moduko plana eta egiaztatu emaitza Creator aplikazioan."
 translationKey: v09-legatus
-weight: 160
+weight: 50
+needs: "[Zuk probatutako](/eu/guides/0.9/testing/) laguntzaile bat. LEGATUS panela ez baduzu, [jarraitu argitalpenarekin](/eu/guides/0.9/publishing/)."
+result: "Proposatutako eta gordetako probak bereizten dituzu eta benetako emaitza Creatorren egiazta dezakezu."
 ---
+
+LEGATUSek Creatorren lan egiten laguntzen dizu. `Field_tutor` laguntzailearen **Txata** fitxan ikasleek erabiliko duten laguntzailea probatzen duzu. Nahikoa proba badituzu, [argitaratu tutorea](/eu/guides/0.9/publishing/).
 
 ## Hasi galdera batekin {#start}
 
-Ireki **LAMB LEGATUS** Creator aplikazioaren goiko barran. Hautatu **New conversation**. Ikaskuntza-agertokia aukeratzerik baduzu, hautatu ikasleak eta zeregina deskribatzen dituena. [Landa-laneko tutorearentzat](/eu/guides/0.9/first-assistant/), probatu eskaera hau.
+Ireki **LAMB LEGATUS** Creator aplikazioaren goiko barran. Hautatu **New conversation**. Ikaskuntza-agertokia aukeratzerik baduzu, hautatu ikasleak eta zeregina deskribatzen dituena. [Landa-laneko tutorearentzat](/eu/guides/0.9/files/), probatu eskaera hau.
 
 > Proposatu hiru galdera Field_tutor laguntzailearentzat. Sartu apunteekin erantzun ezin den bat. Ez gorde ezer oraindik.
 
@@ -21,4 +25,4 @@ Ireki laguntzailearen **Tests** fitxa eta aztertu [erantzunak](/eu/guides/0.9/te
 
 ## Egiaztatu ereduak zer jaso dezakeen {#data}
 
-Erakundeak LEGATUSen eredua laguntzailearen eredutik bereizita konfiguratzen du. Itzulpen-eredu bat ere konfigura dezake falta diren dokumentazio edo glosarioko terminoetarako. Egiaztatu baimendutako zerbitzuak [Moodle](/eu/guides/0.9/moodle/), [ikasgelaren analisia](/eu/guides/0.9/activity-analysis/) edo entregak erabili aurretik. Ikastaroen eta ikasleen izenak eta testuetan edo PDFetan dauden identifikatzaileak zerbitzura irits daitezke. Bertsio honek ez ditu automatikoki kentzen.
+Erakundeak LEGATUSen eredua laguntzailearen eredutik bereizita konfiguratzen du. Itzulpen-eredu bat ere konfigura dezake falta diren dokumentazio edo glosarioko terminoetarako. Egiaztatu baimendutako zerbitzuak [Moodle](/eu/guides/0.9/moodle-tasks/), [ikasgelaren analisia](/eu/guides/0.9/activity-analysis/) edo entregak erabili aurretik. Ikastaroen eta ikasleen izenak eta testuetan edo PDFetan dauden identifikatzaileak zerbitzura irits daitezke. Bertsio honek ez ditu automatikoki kentzen.

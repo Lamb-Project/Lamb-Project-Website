@@ -2,7 +2,9 @@
 title: "Keep originals and inspect conversions"
 description: "Use a library to compare a document with its Markdown before making it searchable."
 translationKey: v09-libraries
-weight: 100
+weight: 250
+needs: "A course document you may upload. A library keeps a copy and the text extracted from it."
+result: "You compared the extract with the original and know which version you want an assistant to use."
 ---
 
 ## Store a document {#import}

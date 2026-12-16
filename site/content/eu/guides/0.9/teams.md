@@ -2,7 +2,9 @@
 title: "Sortu laguntzaileak taldean"
 description: "Gonbidatu beste irakasle bat, egiaztatu baimenak eta antolatu RAG tailer praktikoa ikasleentzat."
 translationKey: v09-teams
-weight: 190
+weight: 340
+needs: "Creator sarbidea, taldeak gaituta eta nork argitaratuko duen erabakita."
+result: "Kide bakoitzak dagokion lan-eremua ikusten du eta badaki zer aldaketak eragiten dieten guztiei."
 ---
 
 Taldea erakunde bati dagokio. Erakundeak ereduak eskaintzen ditu eta erabilera ordaintzen du. Bakoitza bere identitatearekin sartzen da. Sortu aparteko talde bat ikasleen tailerrerako, esperimentuek eskoletan erabiltzen dituzun laguntzaileak alda ez ditzaten.
@@ -22,12 +24,10 @@ Taldea erakunde bati dagokio. Erakundeak ereduak eskaintzen ditu eta erabilera o
 
 ## 3. Probatu tailer bat ikasgelan {#workshop}
 
-Jabe gisa, sortu aparteko talde bat, adibidez `RAG Lab`. Ireki [ikastaroko jarduera](/eu/guides/0.9/lti/) berri bat irakasle gisa, aukeratu **Taldeko RAG tailerra**, hautatu taldea eta gorde. Sortu ikasgelako kodea **Create class code** botoiarekin eta eman jarduera horretako ikasleei.
+Jabe gisa, sortu aparteko talde bat, adibidez `RAG Lab`. Ireki [ikastaroko jarduera](/eu/guides/0.9/start-here/#roles) berri bat irakasle gisa, aukeratu **Taldeko RAG tailerra**, hautatu taldea eta gorde. Sortu ikasgelako kodea **Create class code** botoiarekin eta eman jarduera horretako ikasleei.
 
 {{< capture src="/en/guides/0.9/img/workshop-setup.png" alt="Irakasleak RAG Lab hautatu du tailerrerako." caption="Parte-hartzaileek lan partekatua aldatu edo ezaba dezakete. Erabili praktiketarako taldea." >}}
 
-**Ikasleek** esteka hori ireki, ikasgelako kodea idatzi eta beste fitxa batean sartzen dira. Ez dute Creator kontu pertsonalik behar. Beste jarduera bateko kodeak ez du balio, talde bera izanda ere. Itzultzeko, erabili jatorrizko esteka. Jabeak kideen izenak eta ekintzak ikus ditzake.
-
-{{< capture src="/en/guides/0.9/img/workshop-entry.png" alt="Tailerrean sartzean ikasgelako kodea eskatzen da." caption="Tailer honek ez du eperik, entregarik edo kalifikaziorik." >}}
+Partekatu [ikasleentzako tailerreko jarraibideak](/eu/guides/0.9/student-workshop/) eta azaldu kideen izenak eta ekintzak ikus ditzakezula. Egiaztatu esteka proba-ikasle batekin. Kodea jarduerarena da, talde bera bitan hautatu arren.
 
 **Ariketa.** Igo eskuliburu labur bera [bi ezagutza-basetara](/eu/guides/0.9/knowledge/), zati-tamaina desberdinekin. Egin kontsulta bera bietan. Zer pasartek jasotzen ditu arau osoa eta salbuespena?

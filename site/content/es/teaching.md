@@ -7,7 +7,7 @@ weight: 1
 
 LAMB ofrece a los docentes un entorno para crear asistentes de aprendizaje RAG, preparar la preevaluación basada en rúbricas (PRE) y analizar y mejorar sus actividades, con LAMB LEGATUS y una conexión opcional con los cursos de Moodle del docente. Los estudiantes acceden a las herramientas configuradas desde el entorno virtual de aprendizaje (LMS) de la institución, incluidos Moodle o Canvas mediante LTI. Puedes preparar un asistente en una interfaz web sin escribir código de aplicación.
 
-**¿Trabajas con la versión preliminar 0.9?** [Crea un tutor](/es/guides/0.9/first-assistant/), [ponlo a prueba](/es/guides/0.9/testing/), [trabaja en equipo](/es/guides/0.9/teams/) o [evalúa un PDF](/es/guides/0.9/supervised-assessment/). Los ejemplos que siguen muestran la [edición 0.8](/es/guides/0.8/).
+**[Guía docente de LAMB 0.9](/es/guides/0.9/start-here/)** · Entra desde tu curso, crea un asistente y dale un archivo. [Prueba sus respuestas](/es/guides/0.9/testing/) antes de [abrirlo a la clase](/es/guides/0.9/publishing/). Los ejemplos de abajo usan [0.8](/es/guides/0.8/).
 
 ## Asistentes RAG a partir de los materiales del curso {#rag-assistants-from-course-materials}
 

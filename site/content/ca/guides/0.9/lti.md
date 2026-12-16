@@ -2,16 +2,18 @@
 title: "Tria l’enllaç adequat per al campus virtual"
 description: "Registra una activitat de curs, un accés docent a Creator o un assistent publicat amb LTI 1.1 o 1.3."
 translationKey: v09-lti
-weight: 270
+weight: 180
+needs: "L’adreça pública HTTPS, una [organització configurada](/ca/guides/0.9/first-administration/) i algú que pugui registrar eines al campus."
+result: "Pots identificar la destinació, el protocol i l’organització triats i veure la pantalla prevista des d’un curs de prova."
 ---
 
-Per a una classe nova, comença amb l’**activitat de curs**. Un docent la configura una vegada. Cada estudiant fa servir el mateix enllaç amb la seva identitat del campus. Fes servir els altres enllaços quan en necessitis la destinació específica.
+L’estàndard **Learning Tools Interoperability (LTI)** permet a una plataforma com Moodle obrir LAMB indicant el rol de la persona al curs. Per a un curs nou fes servir l’**activitat de curs**. El docent veu la configuració o el tauler. L’estudiant veu l’activitat assignada.
 
 ## Quina pàgina s’ha d’obrir? {#routes}
 
 | Destinació | Ruta de llançament LTI 1.1 | Paràmetres personalitzats LTI 1.3 |
 |---|---|---|
-| [Activitat de curs](/ca/guides/0.9/publishing/) | `/lamb/v1/lti/launch` | Omet `lamb_tool` |
+| Activitat de curs | `/lamb/v1/lti/launch` | Omet `lamb_tool` |
 | Creator | `/lamb/v1/lti_creator/launch` | `lamb_tool=creator` + `organization=<slug>` |
 | Un assistent publicat | `/lamb/v1/lti_users/lti` | `lamb_tool=assistant` + `assistant=<clau-de-publicació>` |
 

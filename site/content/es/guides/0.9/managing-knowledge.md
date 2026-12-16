@@ -2,7 +2,9 @@
 title: "Prepara los PDF y mejora la recuperación"
 description: "Elige cómo dividir una fuente, comprueba una ilustración y corrige un fragmento que ha perdido su contexto."
 translationKey: v09-managing-knowledge
-weight: 90
+weight: 240
+needs: "Una [base de conocimiento](/es/guides/0.9/knowledge/) que puedas editar y el original para comparar."
+result: "Puedes rastrear la respuesta hasta un fragmento que conserve las condiciones o excepciones del original."
 ---
 
 ## Elige un procesador {#sources}

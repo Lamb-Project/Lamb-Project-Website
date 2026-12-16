@@ -2,10 +2,14 @@
 title: "Instala 0.9 o ensaya una actualización"
 description: "Ejecuta la versión con chat nativo en una instalación limpia o verifica la migración en una copia restaurada antes de cambiar el servicio."
 translationKey: v09-installation
-weight: 230
+weight: 160
+needs: "Un servidor que administras y un entorno aparte para probar. Si LAMB ya está en servicio, parte de una copia verificada."
+result: "El script de verificación confirma la revisión esperada. Puedes abrir el acceso y recuperar el servicio original si hace falta."
 ---
 
 Esta guía corresponde a la [versión candidata 0.9 en `d6c85bdf`](https://github.com/Lamb-Project/lamb/tree/d6c85bdf54a0f55811dae7ba26eebc3315758cd5). Creator, el chat del alumnado y Evaluación supervisada comparten una dirección pública. No hace falta un servicio independiente de Open WebUI. **Si ya tienes LAMB, empieza por [ensayar la actualización](#upgrade).**
+
+Hay tres interfaces que comprobar. El profesorado prepara asistentes en **Creator**. El alumnado entra desde el curso en el **chat** o en una evaluación. La base de conocimiento (KB) busca fragmentos para los asistentes. La biblioteca guarda los materiales.
 
 ## Instalación local nueva {#fresh}
 

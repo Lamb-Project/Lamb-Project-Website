@@ -2,7 +2,9 @@
 title: "Prestatu PDFak eta hobetu bilaketa"
 description: "Aukeratu iturria nola zatitu, egiaztatu irudi bat eta zuzendu testuingurua galdu duen pasartea."
 translationKey: v09-managing-knowledge
-weight: 90
+weight: 240
+needs: "Edita dezakezun [ezagutza-basea](/eu/guides/0.9/knowledge/) eta jatorrizko iturria alderatzeko."
+result: "Erantzunaren jatorrian dagoen pasarteak jatorrizko baldintzak edo salbuespenak gordetzen dituen egiazta dezakezu."
 ---
 
 ## Aukeratu prozesadorea {#sources}
