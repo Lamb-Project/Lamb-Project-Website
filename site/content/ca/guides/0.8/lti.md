@@ -41,7 +41,7 @@ L’accés al Creator és una via d’autoria. Per si sol, no publica cap assist
 
 Una institució pot configurar l’eina d’activitats de LAMB al seu LMS. El primer llançament d’un docent configura l’activitat; els llançaments posteriors de docents i estudiants obren la vista corresponent. Un estudiant no pot completar la configuració inicial del docent.
 
-La versió candidata 0.8 inclou mòduls d’activitat de xat, d’avaluació de fitxers i LLM access. Les opcions disponibles per a un docent depenen de la instal·lació i de la seva configuració. Fes servir les instruccions exactes que et doni l’administrador per al mòdul seleccionat.
+LAMB 0.8 inclou mòduls d’activitat de xat, d’avaluació de fitxers i LLM access. Les opcions disponibles per a un docent depenen de la instal·lació i de la seva configuració. Fes servir les instruccions exactes que et doni l’administrador per al mòdul seleccionat.
 
 - **Xat:** selecciona els assistents publicats previstos i revisa els paràmetres de visibilitat de les converses.
 - **Avaluació de fitxers:** comprova la tasca, els requisits de lliurament, la rúbrica i la revisió del docent abans que es retorni cap qualificació. **A LAMB 0.9** aquesta activitat es diu **Supervised Assessment** (Avaluació supervisada).

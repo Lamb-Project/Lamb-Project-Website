@@ -10,6 +10,8 @@ LAMB lleva la IA generativa al entorno de aprendizaje de la institución. Docent
 
 Es **software libre con licencia GNU GPL v3**, con el código fuente disponible para inspeccionarlo, adaptarlo y compartirlo según la licencia. LTI conecta las actividades con plataformas LMS como Moodle y Canvas. El conector opcional de Moodle también da a LAMB LEGATUS, el agente para docentes, acceso al contenido y a la actividad del curso que estén permitidos, mediante servicios web estándar y sin instalar ningún plugin de Moodle.
 
+**¿Vas a probar LAMB 0.9?** [Configura la organización](/es/guides/0.9/first-administration/), [elige el enlace del LMS](/es/guides/0.9/lti/) y comprueba [quién puede revisar las conversaciones](/es/guides/0.9/activity-analysis/).
+
 ## Tres formas de empezar {#three-ways-to-begin}
 
 Elige el siguiente paso que encaje con tu equipo.

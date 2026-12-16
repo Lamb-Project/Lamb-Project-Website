@@ -18,7 +18,7 @@ Model access may incur costs. Account for generation, embedding and any enabled 
 
 ## Use instructions for the selected revision
 
-Start with the [0.8 installation guide](/en/guides/installation/) for pinned deployment references and the pilot sequence.
+Use the [0.8 installation guide](/en/guides/0.8/installation/) for `v0.8`. For 0.9, follow the [native deployment and upgrade guide](/en/guides/0.9/installation/). Check [organization settings](/en/guides/0.9/first-administration/) before adding the LMS tool.
 
 The [public LAMB repository](https://github.com/Lamb-Project/lamb) includes local and production deployment resources. Select the branch or tag you intend to deploy and use that revision's README and deployment instructions. Do not mix the documentation of one line with the containers of another.
 

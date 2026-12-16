@@ -18,7 +18,7 @@ El acceso a los modelos puede generar costes. Ten en cuenta la generación, los 
 
 ## Usa las instrucciones de la revisión elegida {#use-instructions-for-the-selected-revision}
 
-Empieza por la [guía de instalación de la 0.8](/es/guides/installation/), con referencias de despliegue fijadas y la secuencia del piloto.
+Usa la [guía de instalación de 0.8](/es/guides/0.8/installation/) para `v0.8`. Para 0.9 sigue la [guía de despliegue y actualización con chat integrado](/es/guides/0.9/installation/). Comprueba la [configuración de la organización](/es/guides/0.9/first-administration/) antes de añadir la herramienta al LMS.
 
 El [repositorio público de LAMB](https://github.com/Lamb-Project/lamb) incluye recursos para el despliegue local y en producción. Elige la rama o la etiqueta que vas a desplegar y usa el README y las instrucciones de despliegue de esa revisión. No mezcles la documentación de una línea con los contenedores de otra.
 

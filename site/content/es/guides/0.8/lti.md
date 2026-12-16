@@ -41,7 +41,7 @@ El acceso a Creator es una vía de autoría. Por sí solo no publica un asistent
 
 Una institución puede configurar la herramienta de actividades de LAMB en su LMS. El primer lanzamiento de un docente configura la actividad; los lanzamientos posteriores de docentes y estudiantes abren la vista correspondiente. Un estudiante no puede completar la configuración inicial que corresponde al docente.
 
-La versión candidata 0.8 incluye módulos de actividad de chat, de evaluación de archivos y LLM access. Las opciones disponibles para un docente dependen de la instalación y de su configuración. Usa las instrucciones exactas que te proporcione tu administrador para el módulo elegido.
+LAMB 0.8 incluye módulos de actividad de chat, de evaluación de archivos y LLM access. Las opciones disponibles para un docente dependen de la instalación y de su configuración. Usa las instrucciones exactas que te proporcione tu administrador para el módulo elegido.
 
 - **Chat:** selecciona los asistentes publicados previstos y revisa los ajustes de visibilidad de las conversaciones.
 - **Evaluación de archivos:** comprueba la tarea, los requisitos de entrega, la rúbrica y la revisión del docente antes de devolver ninguna calificación. **En LAMB 0.9** esta actividad se llama **Supervised Assessment** (Evaluación supervisada).

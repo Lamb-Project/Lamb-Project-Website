@@ -27,6 +27,8 @@ Some of these are product settings; others are institutional policies and operat
 
 When an assistant uses an external model provider, the content sent in that request is processed by that provider. The same holds for students' own tools in an LLM access activity: their requests go through the institution's gateway, which with LAMB's shipped configuration records the time, model and tokens of each request, linked to the student, and not the text ([the last mile for your AI](/en/institutions/ai-governance/)). This may include the student's message, conversation context and relevant passages from course materials. Document preparation or retrieval may also use an external embedding service. Authoring features can have their own model configuration.
 
+**Before enabling 0.9 for a class**, check the assistant's model and the organization default it can fall back to. Check the LEGATUS and translation models separately. [Moodle](/en/guides/0.9/moodle/) data can include names. Text from a [submitted PDF](/en/guides/0.9/supervised-assessment/#submit) can include surnames, IDs and phone numbers. This version does not automatically replace them with pseudonyms. Use services approved for that data.
+
 Running LAMB on your own server does not make these external services local. A local-model deployment must still account for every service it enables.
 
 ## Who can read conversations

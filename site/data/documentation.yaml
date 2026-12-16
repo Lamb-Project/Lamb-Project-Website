@@ -1,13 +1,13 @@
 current: "0.8"
 versions:
-  - version: "0.8"
-    label: "0.8"
-    status: "Preview"
-    path: "guides/0.8/"
   - version: "0.9"
     label: "0.9"
     status: "Release candidate"
     statusKey: "candidateStatus"
     candidate: true
     path: "guides/0.9/"
-reviewed: "16 October 2026"
+  - version: "0.8"
+    label: "0.8"
+    status: "v0.8"
+    path: "guides/0.8/"
+reviewed: "16 December 2026"

@@ -1,1 +1,8 @@
-<div class="lamb-guide-list">{{ range .Page.RegularPages.ByWeight }}<a href="{{ .RelPermalink }}"><strong>{{ .Title }} <span aria-hidden="true">↗</span></strong><span>{{ .Description }}</span></a>{{ end }}</div>
+{{- $pages := .Page.RegularPages.ByWeight -}}
+{{- with .Get "min" }}{{ $pages = where $pages "Weight" "ge" (int .) }}{{ end -}}
+{{- with .Get "max" }}{{ $pages = where $pages "Weight" "le" (int .) }}{{ end -}}
+<div class="lamb-guide-list">
+  {{- range $pages }}
+  <a href="{{ .RelPermalink }}"><strong>{{ .Title }} <span aria-hidden="true">↗</span></strong><span>{{ .Description }}</span></a>
+  {{- end }}
+</div>

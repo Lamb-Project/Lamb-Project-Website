@@ -15,17 +15,19 @@ Your teacher or institution provides the link to your activity, usually inside y
 
 You do not need to create an account with an AI company to use a LAMB activity. You enter through your course.
 
+**Using LAMB 0.9?** [Open the course chat](/en/guides/0.9/student-chat/), [submit a PDF](/en/guides/0.9/supervised-assessment/#submit) or [join a team](/en/guides/0.9/teams/).
+
 ## What LAMB is designed to give you
 
 LAMB was designed around the [Safe AI in Education Manifesto](/en/safe-ai/), written by the people who build LAMB. These are the parts that concern you most. Some depend on how your institution runs LAMB, and we say so where they do.
 
-**Your teacher stays responsible.** The teacher sets up the assistant and decides what it is for. When an AI helps evaluate your work in a file-evaluation activity, it only proposes a grade. Your teacher sets the final grade, you see nothing until the teacher publishes it, and then you see the AI's proposal and your teacher's grade as two separate lines. A chat assistant may also give you feedback or a score; treat that as practice, not as your grade.
+**Your teacher decides your grade.** In Supervised Assessment the model proposes a grade and feedback. Your teacher reviews the proposal and publishes the result. A score in an ordinary chat is practice feedback.
 
-**From LAMB 0.8, you are told when your teacher can read your chats with your name.** If your teacher chose to review chat transcripts, a notice appears the first time you open the activity, before the chat starts. It says that your teachers can read what you write and the assistant's answers, with your name. Entering the chat means you accept this. If you do not agree, do not enter, and talk to your teacher. Even without that option, the teacher who built the assistant can read the conversations held with it in LAMB's analytics, where students appear as numbered users rather than by name. Something you write can still identify you.
+**Check who can read the chat.** In new LAMB 0.9 course chats, teachers can read your questions and the answers. Read the notice to see whether they also see your account name. In 0.8 the notice concerns review by name. Some older links open directly. If you have doubts or disagree, stop before writing and talk to your teacher.
 
 **You can tell what the AI wrote.** Every answer in the chat appears under the assistant's name. AI answers can be incomplete or wrong, even when they sound confident. Check important claims against your course materials and ask your teacher when something is unclear.
 
-**The AI company does not get your name from your chats.** LAMB does not send your name or email to the model service with your chats or submissions. If your teacher uses LAMB LEGATUS with their Moodle course, course information it reads, such as names, forum posts and grades, does reach the model service your institution chose. What you type in the conversation, and the text of any file you submit for AI evaluation, does reach the model, including any name written in it. If your institution runs the model itself, that text stays with your institution; if it uses an outside provider, the provider receives it under the institution's account. If your course gives you a personal LLM key, the access page explains what is recorded before you take it.
+**Check your message and the PDF itself.** A model can receive your name, surname, phone number or student ID if it appears in the text sent for processing. Check the cover, headers and signature. Leave out personal details the task does not require, even if the course hides your account name.
 
 ## Who can see what I write?
 

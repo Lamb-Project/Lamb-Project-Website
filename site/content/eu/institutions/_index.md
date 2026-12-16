@@ -10,6 +10,8 @@ LAMBek AA sortzailea instituzioaren ikaskuntza-ingurunera ekartzen du. Irakaslee
 
 **GNU GPL v3 lizentziapeko software librea** da, eta iturburu-kodea eskuragarri dago lizentziaren arabera aztertu, egokitu eta partekatzeko. LTIk jarduerak Moodle eta Canvas bezalako LMS plataformekin konektatzen ditu. Aukerako Moodle konektoreak, gainera, LAMB LEGATUSi (irakasleentzako agenteari) ikastaroko eduki eta jarduera baimenduetarako sarbidea ematen dio web-zerbitzu estandarren bidez, Moodle-pluginik instalatu gabe.
 
+**LAMB 0.9 probatuko duzu?** [Konfiguratu erakundea](/eu/guides/0.9/first-administration/), [aukeratu LMSko esteka](/eu/guides/0.9/lti/) eta egiaztatu [nork berrikus ditzakeen elkarrizketak](/eu/guides/0.9/activity-analysis/).
+
 ## Hasteko hiru bide {#three-ways-to-begin}
 
 Aukeratu zure taldeari egokitzen zaion hurrengo urratsa.

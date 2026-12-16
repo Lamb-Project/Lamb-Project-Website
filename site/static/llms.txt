@@ -4,15 +4,19 @@
 
 ## By user purpose
 - [Teaching](/en/teaching/): RAG, PRE, assistant evaluation, LAMB LEGATUS (the agent for teachers, a harness that asks before it acts) and the Moodle connection (LTI 1.1 activities and the optional connector; no Moodle plugin).
-- [Guides and versions](/en/guides/): version selection; current documentation edition 0.8, plus a 0.9 edition for the release candidate.
+- [Guides and versions](/en/guides/) lists the tagged 0.8 release and the native 0.9 preview. Match the user's installation before giving instructions.
 - [0.8 guides](/en/guides/0.8/): illustrated user tasks and expected results.
-- [0.9 guides](/en/guides/0.9/): guides for what the 0.9 release candidate adds; the 0.8 guides remain the reference for everything else.
+- [0.9 guides](/en/guides/0.9/) cover the native preview at d6c85bdf. Start with [installation and migration](/en/guides/0.9/installation/) or [first administration](/en/guides/0.9/first-administration/).
+- [Build an assistant](/en/guides/0.9/first-assistant/), [connect sources](/en/guides/0.9/knowledge/), [test](/en/guides/0.9/testing/) and [publish](/en/guides/0.9/publishing/).
+- [Course chat](/en/guides/0.9/student-chat/), [activity analysis](/en/guides/0.9/activity-analysis/), [Teams](/en/guides/0.9/teams/) and [Notepads](/en/guides/0.9/notepads/).
+- [Rubrics](/en/guides/0.9/rubrics/) and [Supervised Assessment](/en/guides/0.9/supervised-assessment/) cover the PDF, human review and grade return.
+- [LTI routes](/en/guides/0.9/lti/), [Moodle](/en/guides/0.9/moodle/), [LEGATUS](/en/guides/0.9/legatus/), [prompt filters](/en/guides/0.9/prompt-filters/), [LLM access](/en/guides/0.9/llm-access/) and [learning tools](/en/guides/0.9/learning-tool/).
 - [Give teachers their account with a creator code](/en/guides/0.9/creator-codes/): LAMB 0.9: organization administrators create creator codes; a teacher who opens a LAMB activity from the LMS without a LAMB Creator account enters one, gets an account in that organization and moves between the activity and LAMB Creator.
-- [LTI entry paths](/en/guides/0.8/lti/): retained assistant, Creator, activity and application routes.
-- [Connect LAMB and Moodle](/en/guides/0.8/moodle/): LTI 1.1 External tool setup in Moodle, and connecting a teacher's Moodle account for LAMB LEGATUS through standard Moodle web services; no Moodle plugin.
-- [Work with LAMB LEGATUS](/en/guides/0.8/legatus/): the built-in agent for teachers, example requests, approvals, limits, model and data.
-- [Give students model access under your rules](/en/guides/0.8/llm-access/): LLM access activities: organization policy, teacher allowances, per-student limits, timetables, personal student keys.
-- [Installation](/en/guides/0.8/installation/): candidate-pinned setup references.
+- **0.8** [LTI entry paths](/en/guides/0.8/lti/): retained assistant, Creator, activity and application routes.
+- **0.8** [Connect LAMB and Moodle](/en/guides/0.8/moodle/): LTI 1.1 External tool setup in Moodle, and connecting a teacher's Moodle account for LAMB LEGATUS through standard Moodle web services; no Moodle plugin.
+- **0.8** [Work with LAMB LEGATUS](/en/guides/0.8/legatus/): the built-in agent for teachers, example requests, approvals, limits, model and data.
+- **0.8** [Give students model access under your rules](/en/guides/0.8/llm-access/): LLM access activities: organization policy, teacher allowances, per-student limits, timetables, personal student keys.
+- **0.8** [Installation](/en/guides/0.8/installation/): setup references pinned to v0.8.
 - [Work with the LAMB team](/en/contact/): training and consultancy (both covering AI governance; consultancy includes demonstrations), keynotes and seminars, and research collaboration (software engineering for AI agents, AI governance, AI in education, assessment with AI agents) from the LAMB team, for educators, developers and institutions; referrals to LAMB integrators for hosting and support; enquiries to contact-lamb-project@proton.me.
 - [Institutions](/en/institutions/): pilot planning and institutional responsibilities.
 - [The last mile for your AI](/en/institutions/ai-governance/): AI governance in LAMB 0.8: organization rules, teacher allowances and per-student keys with limits and timetables to the institution's models, through an optional gateway; scope of 0.8 and what comes next.
@@ -23,7 +27,7 @@
 - [Safe AI principles](/en/safe-ai/): why the LAMB authors wrote the Safe AI in Education Manifesto, LAMB's response and limits for each of its seven principles, and the EU AI Act and GDPR points relevant to education; not legal advice.
 - [Research](/en/research/): research lines; research groups EduSTEAM (UPC), ONEKIN (UPV/EHU), GRIAL (Universidad de Salamanca) and Smart Learning (Universidad de Alicante) and their researchers; framework and Smart Learning Applications publications, the 2026 RIED assessment proof of concept, educational RAG terminology research and its archived software, authorship and citation.
 - [Availability](/en/availability/): version and deployment boundaries.
-- [Release notes](/en/releases/): what each version changes and why, with upgrade notes: [0.9 release candidate](/en/releases/0.9/) (LTI 1.3 for course activities, creator codes for teachers who arrive from the LMS, conversation-start prompt filters, LAMB LEGATUS Auto mode, assistant activity analysis) and [0.8](/en/releases/0.8/) (activity modules, file evaluation, LLM access).
+- [Release notes](/en/releases/) cover the [0.9 preview and upgrade](/en/releases/0.9/) and the [0.8 release](/en/releases/0.8/).
 - [Agent reading guide](/en/agents/): how to use these public sources.
 
 ## Limits

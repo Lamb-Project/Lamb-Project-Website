@@ -6,19 +6,19 @@ weight: 8
 aliases: [/guides/installation/]
 ---
 
-**Para administradores de sistemas.** Empieza en un entorno de pruebas aislado. Esta edición documenta la candidata 0.8; no anuncia una versión estable ni sustituye el proceso de despliegue de tu institución.
+**Para administradores de sistemas.** Empieza en un entorno de pruebas aislado. Estas instrucciones cubren la versión 0.8. Para el chat integrado, sigue la [guía de instalación y actualización de 0.9](/es/guides/0.9/installation/).
 
 ## 1. Elige la versión que vas a ejecutar {#1-select-the-version-you-will-run}
 
 Usa la [línea de código fuente de LAMB 0.8](https://github.com/Lamb-Project/lamb/tree/v0.8). Anota la revisión exacta que despliegas y usa su documentación. No combines instrucciones de otra rama con los contenedores que has elegido.
 
-Las referencias siguientes están fijadas a la candidata revisada para esta edición, `ee28560e`:
+Estas referencias apuntan a `v0.8` (`ab4dafa4`).
 
-- [Instrucciones de instalación con Docker](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployLocal.md).
-- [Despliegue en producción en Hetzner Cloud](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployNext.md).
-- [README del repositorio](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/README.md).
+- [Instrucciones de instalación con Docker](https://github.com/Lamb-Project/lamb/blob/ab4dafa4f6c6b51b5158f9f79ff1afce97ac419f/Documentation/installation/deployLocal.md).
+- [Despliegue en producción en Hetzner Cloud](https://github.com/Lamb-Project/lamb/blob/ab4dafa4f6c6b51b5158f9f79ff1afce97ac419f/Documentation/installation/deployNext.md).
+- [README del repositorio](https://github.com/Lamb-Project/lamb/blob/ab4dafa4f6c6b51b5158f9f79ff1afce97ac419f/README.md).
 
-Algunos documentos de despliegue conservan el nombre **LAMB NEXT**. Usa los archivos y la configuración de la revisión elegida en lugar de tratar ese nombre como si fuera otra versión. La rama predeterminada de la guía general de instalación no sustituye a elegir explícitamente la candidata 0.8.
+Algunos documentos llaman **LAMB NEXT** a este despliegue. Sigue los archivos de la etiqueta elegida.
 
 ## 2. Prepara el entorno {#2-prepare-the-environment}
 
@@ -31,6 +31,8 @@ Una instalación local con Docker y un servicio en producción tienen requisitos
 Usa la plantilla de entorno y las instrucciones de despliegue de esa revisión. Configura de forma explícita los servicios de modelo y de embeddings previstos. Que la página web funcione no demuestra que el acceso a los modelos, la recuperación o la conexión con el LMS estén listos.
 
 En una instalación existente, haz una copia de seguridad de los datos persistentes y ensaya la actualización en una copia aparte. Confirma una restauración antes de cambiar el servicio que usan docentes o estudiantes.
+
+**Siguiente paso** · [Configura tu primera organización](/es/guides/0.8/first-administration/) (0.8) · [0.9](/es/guides/0.9/first-administration/). Cuando los servicios estén en marcha, asigna la administración del centro y prueba una cuenta de docente.
 
 ## 4. Comprueba un flujo docente pequeño {#4-verify-a-small-teaching-workflow}
 

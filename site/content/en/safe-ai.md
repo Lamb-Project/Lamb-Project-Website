@@ -9,7 +9,7 @@ weight: 6
 
 The principles were written down before LAMB was first described. In February 2024, Marc Alier, Francisco José García-Peñalvo and Jorge D. Camba set out five points for "Safe AI in Education" in an editorial of the International Journal of Interactive Multimedia and Artificial Intelligence. The LAMB paper, submitted in July 2024, took those points as design requirements: one of its stated goals was "examining the implications of AI safety in the context of education for the design of LAMB". The authors published the points as the manifesto on 29 August 2024, when a first LAMB prototype already existed, and extended them to seven principles in September 2024. Version 0.4.0 followed on 8 October 2024. The current text is version 0.5.0, of 9 March 2026, which renamed principle 6 and left the wording of the principles unchanged.
 
-This page takes each principle in turn: what the manifesto asks, how LAMB responds by design, what stays with the institution and the teacher, and where LAMB does not yet deliver. It describes LAMB 0.8, the current candidate (October 2026). Your installation may run another version.
+This page looks at each principle, the safeguards in LAMB 0.8 and the decisions left to the institution and teacher. For the 0.9 preview, also read the [student chat notice](/en/guides/0.9/student-chat/#enter) and check [how submissions are handled](/en/guides/0.9/supervised-assessment/).
 
 {{< callout type="info" >}}
 LAMB is software. The institution that runs it is responsible for how it is used. Nothing on this page is legal advice, a certification or a compliance statement for any installation.
@@ -39,7 +39,7 @@ Teachers can read chat transcripts with students' names only if they turned that
 
 **LAMB's response.** LAMB is free software under GNU GPL v3, and an institution can run all of it on its own servers, including a local model service. Students reach LAMB from their course in the LMS and never register with LAMB or with an AI company. Each organization in LAMB sets its own model providers and keys.
 
-The model provider does not receive the student's name or email. LAMB rebuilds every chat request, so the provider receives the model name, the teacher's instructions, the conversation and any retrieved course excerpts, and no identity details. In the LLM access activity, which gives students a personal key for their own tools, the gateway sees an opaque reference instead of a name or email. The analytics that an assistant's owner sees include the text of students' conversations, with each student shown as a numbered user, never by name or email.
+In an ordinary chat, the model receives the instructions, conversation and any retrieved passages. The chat does not need to add the student's account name or email. The LLM access gateway uses an opaque reference. Neither measure removes identifying details from the content itself.
 
 When a teacher can read the transcripts of a chat activity, LAMB 0.8 shows each student a one-time notice before the chat opens. It says that the teachers of the activity can read everything the student writes and the assistant's answers, with the student's name. A student who does not agree is told not to enter and to talk to the teacher. No notice tells students that the assistant's owner can read their conversations, without names, in the analytics.
 
@@ -173,7 +173,7 @@ The General Data Protection Regulation applies to every LAMB installation that h
 
 | GDPR point | How LAMB helps | What the institution still decides |
 |---|---|---|
-| Data minimization | Providers receive the conversation without the student's name or email; LLM access keys use an opaque reference; teacher analytics show conversations with numbered users instead of names | What students are told not to type; LAMB does not filter personal data out of messages |
+| Data minimization | LLM access keys use an opaque reference. Hiding an account name leaves the words of the conversation intact. | Check what the selected service will receive, including personal details inside messages or documents. |
 | Information to students | The transcript notice and the LLM access notice explain, before use, named transcript review and what the gateway records; no notice mentions that the assistant's owner can read conversations, without names, in the analytics | The privacy notice, the lawful basis and how to exercise rights; the transcript notice is information, not a legal basis |
 | Processors and transfers | Local models keep conversations on campus; providers are chosen per organization | Contracts with any cloud provider and the conditions for any transfer outside the EU |
 | Automated decisions | In file evaluation, the teacher's grade is the decision | That no significant decision rests on an AI output alone, and how students can contest one |

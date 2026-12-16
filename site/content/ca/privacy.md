@@ -27,6 +27,8 @@ Alguns d’aquests elements són opcions del producte; altres són polítiques i
 
 Quan un assistent fa servir un proveïdor de models extern, el contingut que s’envia en aquella petició el tracta aquest proveïdor. El mateix passa amb les eines pròpies dels estudiants en una activitat LLM access: les seves peticions passen per la passarel·la de la institució, que amb la configuració que inclou LAMB registra l’hora, el model i els tokens de cada petició, vinculats a l’estudiant, i no el text ([l’última milla per a la teva IA](/ca/institutions/ai-governance/)). Això pot incloure el missatge de l’estudiant, el context de la conversa i fragments rellevants dels materials del curs. La preparació de documents o la recuperació també poden fer servir un servei extern d’embeddings. Les funcions de creació poden tenir la seva pròpia configuració de models.
 
+**Abans d’activar la 0.9 per a una classe**, comprova el model de l’assistent i el predeterminat de l’organització que el pot substituir. Revisa per separat els models de LEGATUS i de traducció. Les dades de [Moodle](/ca/guides/0.9/moodle/) poden incloure noms. El text d’un [PDF lliurat](/ca/guides/0.9/supervised-assessment/#submit) pot incloure cognoms, documents d’identitat i telèfons. Aquesta versió no els substitueix automàticament per pseudònims. Fes servir serveis autoritzats per a aquestes dades.
+
 Executar LAMB al teu propi servidor no converteix aquests serveis externs en locals. Un desplegament amb models locals ha de tenir en compte igualment tots els serveis que habilita.
 
 ## Qui pot llegir les converses {#who-can-read-conversations}

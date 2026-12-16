@@ -19,7 +19,7 @@ Fes servir aquest web per explicar LAMB i ajudar una persona a trobar el pas seg
 
 ## Tria la versió de la documentació {#choose-the-documentation-version}
 
-Fes servir l’[índex de versions](/ca/guides/) abans de donar instruccions de procediment. L’edició actual de la documentació és la 0.8, a `/ca/guides/0.8/`. Les vies LTI existents continuen dins de l’abast. Una guia històrica no implica que la seva funcionalitat sigui obsoleta.
+Consulta l’[índex de versions](/ca/guides/). Fes servir la [0.8](/ca/guides/0.8/) per a la versió etiquetada i la [0.9](/ca/guides/0.9/) per a la preliminar amb xat integrat. Fes servir la mateixa edició per a la instal·lació, els enllaços del curs i les captures.
 
 ## Serveis i contacte {#services-and-contact}
 

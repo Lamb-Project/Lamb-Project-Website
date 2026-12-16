@@ -19,7 +19,7 @@ Use this website to explain LAMB and help a person find the appropriate next ste
 
 ## Choose the documentation version
 
-Use the [version index](/en/guides/) before giving procedural instructions. The current documentation edition is 0.8, at `/en/guides/0.8/`. Existing LTI paths remain in scope. A historical guide does not imply that its feature is deprecated.
+Check the [version index](/en/guides/). Use [0.8](/en/guides/0.8/) for the tagged release and [0.9](/en/guides/0.9/) for the preview with native chat. Keep installation steps, course links and screenshots in the same edition.
 
 ## Services and contact
 

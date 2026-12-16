@@ -7,7 +7,7 @@ weight: 3
 
 Desenvolupem LAMB a [GitHub](https://github.com/Lamb-Project/lamb) i fem servir la [branca `dev`](https://github.com/Lamb-Project/lamb/tree/dev) per al desenvolupament. Pots instal·lar LAMB en local passant a un agent de programació el fitxer [`Documentation/installation/deployLocal.md`](https://github.com/Lamb-Project/lamb/blob/dev/Documentation/installation/deployLocal.md): està escrit perquè el segueixi un agent, que et demana les dades que necessita. Tot funciona a localhost amb Docker.
 
-Vols desplegar LAMB en un servidor? Consulta la [guia d’instal·lació per al desplegament en producció a Hetzner Cloud](/ca/guides/0.8/installation/#1-select-the-version-you-will-run).
+**Tria la versió corresponent.** Per a la 0.9 amb xat integrat, [instal·la o actualitza](/ca/guides/0.9/installation/) i [connecta una eina educativa](/ca/guides/0.9/learning-tool/). Per a `v0.8` fes servir les [referències de desplegament de la 0.8](/ca/guides/0.8/installation/).
 
 LAMB ofereix una capa de gestió d’assistents i d’accés a models que les aplicacions educatives poden fer servir dins d’un entorn institucional. Construeix una eina docent nova, automatitza un flux de treball o contribueix a l’ecosistema de programari lliure. LAMB té llicència GNU GPL v3.
 

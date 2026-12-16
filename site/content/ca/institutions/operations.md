@@ -18,7 +18,7 @@ L’accés als models pot tenir costos. Tingues en compte la generació, els emb
 
 ## Fes servir les instruccions de la revisió seleccionada {#use-instructions-for-the-selected-revision}
 
-Comença per la [guia d’instal·lació de la 0.8](/ca/guides/installation/), que té les referències de desplegament fixades i la seqüència de la prova pilot.
+Fes servir la [guia d’instal·lació de la 0.8](/ca/guides/0.8/installation/) per a `v0.8`. Per a la 0.9 segueix la [guia de desplegament i actualització amb xat integrat](/ca/guides/0.9/installation/). Comprova la [configuració de l’organització](/ca/guides/0.9/first-administration/) abans d’afegir l’eina a l’LMS.
 
 El [repositori públic de LAMB](https://github.com/Lamb-Project/lamb) inclou recursos per al desplegament local i en producció. Selecciona la branca o l’etiqueta que vols desplegar i fes servir el README i les instruccions de desplegament d’aquesta revisió. No barregis la documentació d’una línia amb els contenidors d’una altra.
 

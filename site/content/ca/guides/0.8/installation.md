@@ -6,19 +6,19 @@ weight: 8
 aliases: [/guides/installation/]
 ---
 
-**Per a administradors de sistemes.** Comença en un entorn de proves aïllat. Aquesta edició documenta la versió candidata 0.8; no anuncia una versió estable ni substitueix el procés de desplegament de la teva institució.
+**Per a administradors de sistemes.** Comença en un entorn de proves aïllat. Aquestes instruccions cobreixen la versió 0.8. Per al xat integrat, segueix la [guia d’instal·lació i actualització de la 0.9](/ca/guides/0.9/installation/).
 
 ## 1. Selecciona la versió que faràs servir {#1-select-the-version-you-will-run}
 
 Fes servir la [línia de codi font de LAMB 0.8](https://github.com/Lamb-Project/lamb/tree/v0.8). Anota la revisió exacta que desplegues i fes servir la seva documentació. No combinis instruccions d’una altra branca amb els contenidors seleccionats.
 
-Les referències següents apunten a la versió candidata revisada per a aquesta edició, `ee28560e`:
+Aquestes referències apunten a `v0.8` (`ab4dafa4`).
 
-- [Instruccions d’instal·lació amb Docker](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployLocal.md).
-- [Desplegament en producció a Hetzner Cloud](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployNext.md).
-- [README del repositori](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/README.md).
+- [Instruccions d’instal·lació amb Docker](https://github.com/Lamb-Project/lamb/blob/ab4dafa4f6c6b51b5158f9f79ff1afce97ac419f/Documentation/installation/deployLocal.md).
+- [Desplegament en producció a Hetzner Cloud](https://github.com/Lamb-Project/lamb/blob/ab4dafa4f6c6b51b5158f9f79ff1afce97ac419f/Documentation/installation/deployNext.md).
+- [README del repositori](https://github.com/Lamb-Project/lamb/blob/ab4dafa4f6c6b51b5158f9f79ff1afce97ac419f/README.md).
 
-Alguns documents de desplegament conserven el nom **LAMB NEXT**. Fes servir els fitxers i la configuració de la revisió seleccionada en lloc de tractar aquest nom com una versió diferent. La branca per defecte de la guia general d’instal·lació no substitueix la selecció explícita de la versió candidata 0.8.
+Alguns documents anomenen **LAMB NEXT** aquest desplegament. Segueix els fitxers de l’etiqueta triada.
 
 ## 2. Prepara l’entorn {#2-prepare-the-environment}
 
@@ -31,6 +31,8 @@ Una instal·lació local amb Docker i un servei en producció tenen requisits di
 Fes servir la plantilla d’entorn i les instruccions de desplegament d’aquesta revisió. Configura explícitament els serveis de model i d’embeddings previstos. Que la pàgina web funcioni no demostra que l’accés als models, la recuperació o la connexió amb l’LMS estiguin a punt.
 
 En una instal·lació existent, fes una còpia de seguretat de les dades persistents i assaja l’actualització en una còpia a part. Comprova que pots restaurar-la abans de canviar el servei que fan servir docents o estudiants.
+
+**Pas següent** · [Configura la primera organització](/ca/guides/0.8/first-administration/) (0.8) · [0.9](/ca/guides/0.9/first-administration/). Quan els serveis funcionin, assigna l'administració del centre i prova un compte de docent.
 
 ## 4. Comprova un flux de treball docent petit {#4-verify-a-small-teaching-workflow}
 

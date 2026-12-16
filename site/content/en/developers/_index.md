@@ -7,7 +7,7 @@ weight: 3
 
 We develop LAMB on [GitHub](https://github.com/Lamb-Project/lamb) and use the [`dev` branch](https://github.com/Lamb-Project/lamb/tree/dev) for development. You can install LAMB on your own machine by giving an AI coding agent the file [`Documentation/installation/deployLocal.md`](https://github.com/Lamb-Project/lamb/blob/dev/Documentation/installation/deployLocal.md): it is written for an agent to follow, and the agent asks you for the values it needs. Everything runs on localhost with Docker.
 
-Deploying LAMB on a server? See the [installation guide for production deployment on Hetzner Cloud](/en/guides/0.8/installation/#1-select-the-version-you-will-run).
+**Choose the matching build.** For native 0.9, [install or upgrade](/en/guides/0.9/installation/) and [connect a learning tool](/en/guides/0.9/learning-tool/). For `v0.8` use the [0.8 deployment references](/en/guides/0.8/installation/).
 
 LAMB provides a management layer for assistants and model access that educational applications can use within an institutional environment. Build a new teaching tool, automate a workflow or contribute to the free-software ecosystem. LAMB is licensed under GNU GPL v3.
 

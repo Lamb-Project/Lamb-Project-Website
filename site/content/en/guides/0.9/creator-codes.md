@@ -2,7 +2,7 @@
 title: "Give teachers their account with a creator code"
 description: "Create creator codes for your organization and write the text teachers read. As a teacher, enter a code the first time you open a LAMB activity from the LMS, and move between the activity and LAMB Creator."
 translationKey: v09-creator-codes
-weight: 1
+weight: 5
 ---
 
 **For organization administrators and teachers.** In LAMB 0.9 a teacher who opens a LAMB activity from the LMS and has no LAMB Creator account can create one on the spot, with a **creator code** from the institution. The administrator creates the codes and hands them out. The teacher types one, once.
@@ -11,7 +11,7 @@ The screenshots are real captures of the 0.9 release candidate with invented org
 
 ## Before you start {#before-you-start}
 
-- Your institution runs **LAMB 0.9** and its LMS has the LAMB activity tool. [Connect LAMB and Moodle](/en/guides/0.8/moodle/) shows the setup with LTI 1.1; the [0.9 release notes](/en/releases/0.9/#lti-13) cover LTI 1.3.
+- Your institution runs **LAMB 0.9** and its LMS has the LAMB activity tool. [Connect LAMB and Moodle](/en/guides/0.9/moodle/) shows the setup with LTI 1.1; the [0.9 release notes](/en/releases/0.9/#lti-13) cover LTI 1.3.
 - The codes belong to an **organization**. The system organization can have codes too, which suits an installation that has no other organization. An account created with one of its codes is an ordinary user, not an administrator.
 - Administrators need the administrator role in that organization. Teachers need the instructor role in the LMS course.
 
@@ -22,7 +22,7 @@ A code works only for a person the LMS presents as an instructor, and only on th
 1. Sign in to LAMB Creator and open **Org Admin → Settings → LTI Creator**. Go down to **Creator codes**.
 2. Under **New code**, write a **Label** such as the term or the faculty. The label is for you: teachers never see it. Add an **Expiry date**, a **Use limit**, both or neither.
 
-   {{< capture src="/images/guides/0.9/creator-codes-admin-new.png" alt="The Creator codes section of an organization with no codes yet: the New code form with label Autumn term 2026 and use limit 30, and below it the text for instructors without an account" caption="A first code for the autumn term, for at most thirty teachers. Demonstration data." details="#screenshots" >}}
+   {{< capture src="/en/guides/0.9/img/codes-form.png" alt="Creator code form with label Field course and use limit 30." caption="Each instructor gets a separate account. Returning instructors use no further allowance." >}}
 
 3. Select **Create code**. LAMB shows the code once: three groups of four characters. **Copy** it, pass it on to your teachers, then select **I have saved it**.
 4. From now on the list shows the code's last four characters, its status, how many teachers have used it and when it expires. LAMB does not keep the code itself, so it cannot show it again. If a code is lost, create another.
@@ -51,12 +51,12 @@ Where the text appears depends on how the LMS is connected:
 
    {{< capture src="/images/guides/0.9/creator-codes-in-creator.png" alt="LAMB Creator, Learning Assistants page, for Robin Vale in Tutorial University: Engineering; a bar reads You came from the activity in Databases 101 with the button Back to the activity" caption="Straight into LAMB Creator, with the way back to the activity. Demonstration data." details="#screenshots" >}}
 
-4. [Create an assistant](/en/guides/0.8/first-assistant/) and publish it. An activity with assistants needs at least one that is published.
-5. Select **Back to the activity**. The page now offers the kinds of activity you can create in your organization. Choose one, tick the assistants and save. [Connect LAMB and Moodle](/en/guides/0.8/moodle/) walks through the setup page.
+4. [Create an assistant](/en/guides/0.9/first-assistant/) and publish it. An activity with assistants needs at least one that is published.
+5. Select **Back to the activity**. The page now offers the kinds of activity you can create in your organization. Choose one, tick the assistants and save. [Connect LAMB and Moodle](/en/guides/0.9/moodle/) walks through the setup page.
 
    {{< capture src="/images/guides/0.9/creator-codes-activity.png" alt="LAMB Activity Setup for the course Databases 101: the organization Tutorial University: Engineering with one published assistant, the link Add an organization with a creator code, the button Open LAMB Creator, one activity type, AI Chat Activity, and the assistant databases_tutor ticked" caption="Back in the activity, with one assistant published: a chat activity can be created. Demonstration data." details="#screenshots" >}}
 
-The page shows only what you can create, and hides the rest. Until you publish an assistant it says that nothing can be created in the organization yet. **Supervised Assessment** (File Evaluation in LAMB 0.8) appears when one of your published assistants has a rubric. **LLM access** appears when your organization has set it up and your allowance leaves room.
+Available activities depend on the organization and your permissions. Chat uses published assistants. [Supervised Assessment](/en/guides/0.9/supervised-assessment/) needs a rubric evaluator. [LLM access](/en/guides/0.9/llm-access/) and a [Team RAG workshop](/en/guides/0.9/teams/#workshop) can be offered without a published assistant.
 
 The code is asked once. From then on, opening this or any other LAMB activity from the same LMS takes you to the activity.
 
@@ -116,10 +116,10 @@ You need a code only when LAMB has no account for you that came from the LMS. If
 - It does not make anyone an administrator. A system administrator can promote an account afterwards.
 - It does not give a password. An account that signs in to LAMB with an email and a password is a separate account: it is used on LAMB's login page and takes no part in activities opened from the LMS, even when its email is the one the LMS sends.
 - It is not the organization's sign-up key, which belongs to the sign-up form on LAMB's login page. Each is refused in the other's place.
-- It is separate from the organization's LTI Creator tool, described under "Educator access to Creator" in [Choose your LMS entry path](/en/guides/0.8/lti/). That tool gives an account to whoever opens it from the LMS; a creator code serves teachers who arrive through an activity.
+- The [dedicated Creator link](/en/guides/0.9/lti/) opens a staff workspace. A Team invitation or class code opens a [Team](/en/guides/0.9/teams/) instead.
 
 **Expected result:** as an administrator, you have an active code, you know how many teachers have used it, and teachers without a code read whom to ask. As a teacher, you have a LAMB Creator account in your organization, you have built and published an assistant, and your activity is set up, without asking anyone to create the account for you.
 
 ## About the screenshots {#screenshots}
 
-The images are real captures of LAMB 0.9 (version label `v0.9-dev.1`), taken on 15 November 2026 from a test deployment running the release candidate. The organizations, the people, the course and the addresses are invented, and the launches from the LMS were signed by a test script as an LMS signs them. No image shows a creator code: the panel that shows a new code once was not photographed. The teacher's assistant was created and published through LAMB's API with her own session.
+The Field course form was captured on 16 December on `d6c85bdf`. Two test instructors used one code and received separate accounts. The other images show the 15 November 0.9 preview. Some labels have changed. All course data is fictional.

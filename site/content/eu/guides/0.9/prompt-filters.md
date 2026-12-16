@@ -2,7 +2,7 @@
 title: "Eman elkarrizketa bakoitzari bere balioak prompt-iragazkiekin"
 description: "Idatzi {{RANDOM:25-70}} bezalako markatzaileak laguntzaile baten jarraibideetan, elkarrizketa bakoitzak bere zenbakiak jaso ditzan: beste bezero bat, beste aurrekontu bat edo beste ariketa bat ikasle bakoitzarentzat, elkarrizketa osoan finko."
 translationKey: v09-prompt-filters
-weight: 2
+weight: 90
 ---
 
 **Irakasleentzat.** Prompt-iragazki batek laguntzaile baten jarraibideetan balioak betetzen ditu elkarrizketa bat hasten denean. LAMB 0.9rekin datorren iragazkiarekin, `{{RANDOM:25-70}}` idazten duzu sistemaren prompt-ean, eta elkarrizketa berri bakoitzak 25 eta 70 arteko bere zenbaki osoa jasotzen du. Zenbakia ez da aldatzen elkarrizketa horretan zehar.
@@ -36,7 +36,7 @@ Pantaila-argazkiak benetakoak dira, 0.9 hautagai-bertsioarenak, asmatutako eraku
 
 3. **Prompt-iragazkiak** atalean, aukeratu **Gehitu ausazko zenbaki osoak**. Iragazkia zerrendan agertzen da **1. Ausazko zenbaki osoak** gisa, markatuta.
 4. Aukeratu **Ikusi adibidea**. Panelak jarraibideak erakusten ditu zozketa posible batekin. Aurrebistak ez du ezer aldatzen: idatzi zenituen jarraibideak eta benetako elkarrizketak berdin geratzen dira.
-5. Gorde laguntzailea (**Aldaketak Gorde**, edo sortzeko botoia berria bada).
+5. Gorde laguntzailea eta ireki txat berri bat.
 
 {{< capture src="/images/guides/0.9/prompt-filters-editor.png" alt="Laguntzailearen editorea Advanced Mode moduan: okindegi bateko jabearekin egiten den rol-joko baten sistemaren prompt-a, hiru RANDOM markatzailerekin, eta eskuinean Prompt filters panela, Random integers iragazki batekin eta markatzaileak 4, 46 eta 8 bihurtu diren lagin batekin" caption="Elkarrizketatu beharreko okindegiko jabea. Eskuineko lagina zozketa posible bat da. LAMB 0.9, asmatutako datuak." >}}
 
@@ -70,11 +70,10 @@ Pantaila-argazkiak benetakoak dira, 0.9 hautagai-bertsioarenak, asmatutako eraku
   lamb assistant preview-filters 42
   ```
 
-## Oraindik egiten ez duena {#limits}
+## Beste iragazki eta muga batzuk {#limits}
 
-- **Ausazko zenbaki osoak dira iragazki bakarra** 0.9 bertsioan. Zerrenda geroago beste mota batzuk onartzeko pentsatuta dago.
-- **Ezin duzu ikusi ikasle bati zein balio tokatu zitzaizkion.** Pantaila batek ere ez ditu erakusten elkarrizketa baten balioak.
-- **Ikasleen txateko bi aukera desaktibatuta egon behar dute.** Aldi baterako txatek eta ikasleak definitutako sistemaren prompt pertsonal batek errore batean amaitzen dute laguntzaileekin. Zure administratzaileak bi baimenak desaktibatzen ditu ikasleen txataren administrazioan ([bertsioaren oharrak](/eu/releases/0.9/#upgrade-notes)).
+- Ariketa oso baterako, [hautatu ohar-blokeko orria](/eu/guides/0.9/notepads/) izenburuaren, kokapenaren edo zozketaren arabera. Kontrol-panelak orria eta berrikuspena jasotzen ditu.
+- Zozketa elkarrizketa baterako finkatzen da. Bi ikasleri balio bera egokitu dakieke. Ez erabili kalifikatzeko galdera bakarrak esleitzeko.
 - **LAMBi zuzenean deitzen dioten programek** elkarrizketa, edo finkatutako jarraibideak, gorde behar dituzte mezu batetik hurrengora ([bertsioaren oharrak](/eu/releases/0.9/#prompt-lifecycle)).
 
 **Espero den emaitza:** zure laguntzaileak elkarrizketa berri bakoitzari bere balioak ematen dizkio, balioak elkarrizketa baten barruan mantentzen dira, eta egiaztatu duzu zozketa bakoitzak kasu onargarri bat ematen duela.
