@@ -2,7 +2,7 @@
 title: "Tria l’enllaç adequat per al campus virtual"
 description: "Registra una activitat de curs, un accés docent a Creator o un assistent publicat amb LTI 1.1 o 1.3."
 translationKey: v09-lti
-weight: 110
+weight: 270
 ---
 
 Per a una classe nova, comença amb l’**activitat de curs**. Un docent la configura una vegada. Cada estudiant fa servir el mateix enllaç amb la seva identitat del campus. Fes servir els altres enllaços quan en necessitis la destinació específica.

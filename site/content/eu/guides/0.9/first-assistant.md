@@ -2,7 +2,7 @@
 title: "Sortu zure lehen ikaskuntza-laguntzailea"
 description: "Prestatu landa-lanerako tutore bat, aukeratu nork kudeatuko duen eredua eta probatu ikasleek erabili aurretik."
 translationKey: v09-first-assistant
-weight: 10
+weight: 30
 ---
 
 Ikasle batek 10:00etan hartu du ur-lagina. Zer ordutarako iritsi behar du laborategira? Sortu ikasleari erantzuna apunteetan oinarrituta aurkitzen lagunduko dion laguntzailea.

@@ -2,7 +2,7 @@
 title: "Probatu laguntzailea argitaratu aurretik"
 description: "Gorde hiru galdera, aztertu berreskuratutako pasarteak eta jaso zer zuzendu behar den."
 translationKey: v09-testing
-weight: 30
+weight: 40
 ---
 
 Ireki [Field_tutor](/eu/guides/0.9/first-assistant/) [landa-oharra](/eu/guides/0.9/knowledge/) lotuta duela. Probatu galdera bakoitza txat berri batean, aurreko erantzunak pistarik eman ez dezan.

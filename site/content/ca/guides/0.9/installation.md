@@ -2,7 +2,7 @@
 title: "Instal·la la 0.9 o assaja una actualització"
 description: "Executa la versió amb xat natiu en una instal·lació neta o verifica la migració en una còpia restaurada abans de canviar el servei."
 translationKey: v09-installation
-weight: 150
+weight: 230
 ---
 
 Aquesta guia correspon a la [versió candidata 0.9 a `d6c85bdf`](https://github.com/Lamb-Project/lamb/tree/d6c85bdf54a0f55811dae7ba26eebc3315758cd5). Creator, el xat de l’alumnat i Avaluació supervisada comparteixen una adreça pública. No cal un servei independent d’Open WebUI. **Si ja tens LAMB, comença per [assajar l’actualització](#upgrade).**

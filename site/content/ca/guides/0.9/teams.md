@@ -2,7 +2,7 @@
 title: "Crea assistents en equip"
 description: "Convida un altre docent, comprova els permisos i organitza un taller pràctic de RAG per a l’alumnat."
 translationKey: v09-teams
-weight: 70
+weight: 190
 ---
 
 Un equip pertany a una organització, que aporta els models i n’assumeix el cost. Cadascú hi entra amb la seva identitat. Crea un equip a part per al taller de l’alumnat i evitaràs que els experiments modifiquin els assistents dels cursos.

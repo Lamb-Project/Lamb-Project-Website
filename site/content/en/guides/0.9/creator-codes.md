@@ -2,7 +2,7 @@
 title: "Give teachers their account with a creator code"
 description: "Create creator codes for your organization and write the text teachers read. As a teacher, enter a code the first time you open a LAMB activity from the LMS, and move between the activity and LAMB Creator."
 translationKey: v09-creator-codes
-weight: 5
+weight: 250
 ---
 
 **For organization administrators and teachers.** In LAMB 0.9 a teacher who opens a LAMB activity from the LMS and has no LAMB Creator account can create one on the spot, with a **creator code** from the institution. The administrator creates the codes and hands them out. The teacher types one, once.

@@ -1,0 +1,19 @@
+{{- /* Resolve the complete edition once per language. Fail builds with dangling or duplicate chapters. */ -}}
+{{- $home := .Site.GetPage "/guides/0.9" -}}
+{{- $list := slice -}}{{- $parts := slice -}}{{- $lookup := dict -}}
+{{- range $index, $part := site.Data.handbook.parts -}}
+  {{- $chapters := slice -}}
+  {{- $name := T (printf "manualGroup_%s" $part.id) -}}
+  {{- range $part.chapters -}}
+    {{- if isset $lookup .slug }}{{ errorf "Duplicate manual chapter %s" .slug }}{{ end -}}
+    {{- $page := $home.GetPage .slug -}}
+    {{- if not $page }}{{ errorf "%s needs the chapter %s" $home.RelPermalink .slug }}{{ end -}}
+    {{- $item := dict "slug" .slug "page" $page "number" (add (len $list) 1) "related" .related "part" $part.id "group" $name -}}
+    {{- $list = $list | append $item -}}
+    {{- $lookup = merge $lookup (dict .slug $item) -}}
+    {{- $chapters = $chapters | append $item -}}
+  {{- end -}}
+  {{- $parts = $parts | append (dict "id" $part.id "name" $name "chapters" $chapters "number" (add 1 $index)) -}}
+{{- end -}}
+{{- if ne (len $home.RegularPages) (len $list) }}{{ errorf "Check manual coverage in %s, %d pages and %d entries" $home.RelPermalink (len $home.RegularPages) (len $list) }}{{ end -}}
+{{- return dict "home" $home "parts" $parts "chapters" $list "lookup" $lookup -}}

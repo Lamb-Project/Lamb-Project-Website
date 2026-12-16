@@ -2,7 +2,7 @@
 title: "Eman txat bakoitzari ohar-blokeko ariketa bat"
 description: "Aukeratu kasu oso bat izenburuaren, kokapenaren edo zozketaren arabera eta egiaztatu zer orri erabili duen laguntzaileak."
 translationKey: v09-notepads
-weight: 95
+weight: 140
 ---
 
 [Ezagutza-baseak](/eu/guides/0.9/knowledge/) galderarekin lotutako pasarteak bilatzen ditu. Ohar-blokak orri oso bat sartzen du sistemaren mezuan elkarrizketa hastean. Erabili ariketa osoan kasu bera mantentzeko.

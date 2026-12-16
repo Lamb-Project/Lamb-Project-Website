@@ -25,7 +25,7 @@ mascotCredit: Mascota y logotipo diseñados sin IA por
 openFullSize: 'Abrir la captura a tamaño completo:'
 privacyControl: Privacidad y control
 readingIndex: Índice público de lectura
-releaseText: La 0.9 incorpora chat nativo, equipos y evaluación supervisada. Elige la guía de tu instalación.
+releaseText: Sigue tu primera clase con el manual de la 0.9 o consulta las guías de la versión publicada 0.8.
 reviewEdition: Copia de revisión
 officialEdition: Documentación
 safeAI: Principios de IA segura
@@ -42,3 +42,33 @@ previousVersion: Versión anterior
 nextVersion: Versión siguiente
 allReleaseNotes: Todas las notas de versión
 whatsNewLink: Novedades de cada versión ↗
+
+# Native 0.9 manual
+manualContents: "Índice general"
+manualIndex: "Índice alfabético"
+manualOpen: "Explorar el manual"
+manualLabel: "Manual de LAMB 0.9"
+manualPart: "Parte"
+manualNext: "Siguiente"
+manualPrevious: "Anterior"
+manualRelated: "Guías relacionadas"
+manualHere: "En esta página"
+manualStart: "Empieza aquí"
+manualRoles: "Busca una tarea"
+manualChapter: "Capítulo %d de %d"
+manualTop: "Volver al índice"
+manualFirst: "Empezar la primera clase"
+manualSections: "Secciones"
+manualRoleTeach: "Soy docente"
+manualRoleLearn: "Soy estudiante"
+manualRoleAdmin: "Administro LAMB"
+manualRoleBuilder: "Desarrollo herramientas"
+manualTools: "Accesos rápidos"
+manualGroup_first: "Da tu primera clase"
+manualGroup_sources: "Organiza los materiales del curso"
+manualGroup_design: "Diseña ejercicios y trabaja con LEGATUS"
+manualGroup_collaborate: "Colabora con otras personas"
+manualGroup_assessment: "Evalúa una entrega"
+manualGroup_campus: "Gestiona LAMB en tu institución"
+manualGroup_tools: "Conecta otras herramientas"
+manualGroup_about: "Resuelve problemas y consulta términos"

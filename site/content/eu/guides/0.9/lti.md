@@ -2,7 +2,7 @@
 title: "Aukeratu ikastarorako esteka egokia"
 description: "Erregistratu ikastaroko jarduera, irakasleentzako Creator sarbidea edo argitaratutako laguntzaile bat LTI 1.1 edo 1.3 bidez."
 translationKey: v09-lti
-weight: 110
+weight: 270
 ---
 
 Eskola berri baterako, hasi **ikastaroko jarduerarekin**. Irakasleak behin konfiguratzen du. Ikasle bakoitzak esteka bera erabiltzen du bere identitatearekin. Beste estekek helmuga zehatzak dituzte.

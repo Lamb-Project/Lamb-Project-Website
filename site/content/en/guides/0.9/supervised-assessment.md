@@ -2,7 +2,7 @@
 title: "Run a supervised assessment"
 description: "Collect a PDF from the course, review the assistant's mark and feedback, then send the teacher's grade to Moodle."
 translationKey: v09-supervised-assessment
-weight: 105
+weight: 220
 ---
 
 **LAMB 0.9 preview · teachers and students.** The student submits one PDF through an LMS activity. The teacher decides when to run the evaluation, what feedback to give and when to send the grade. A model's proposal is private to the teaching team.

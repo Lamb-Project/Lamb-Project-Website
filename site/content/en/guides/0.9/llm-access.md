@@ -2,7 +2,7 @@
 title: "Give students model access in their own tools"
 description: "Set a class budget, issue individual gateway keys and distinguish blocking a student from retiring a key."
 translationKey: v09-llm-access
-weight: 130
+weight: 290
 ---
 
 For a programming lab where students use their own editor, choose **LLM access**. Each learner gets a personal key to the institution’s gateway. This activity requires the optional gateway and a teacher allowance. You can set it up without publishing an assistant.

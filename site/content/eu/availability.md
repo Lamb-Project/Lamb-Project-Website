@@ -17,7 +17,7 @@ aliases: [/roadmap/]
 | Moodleko ikastaro-edukia eta jarduera | LAMB LEGATUSerako aukerako konektorea, web-zerbitzu estandarrak erabiltzen dituena. Administratzaileak gaitzea, Moodle zerbitzu erabilgarriak eta ikastarorako sarbide baimendua behar ditu; ez du Moodle-plugin pertsonalizaturik behar. |
 | LLM access (zure AAren azken kilometroa) | Berria 0.8 bertsioan. Ikasleentzako gako pertsonalak erakundearen ereduetarako, erakundearen arauekin, irakasleen kuotekin, ikasle bakoitzeko mugekin eta ordutegiekin. Atebidearen aukerako gehigarria eta sistema-administratzailearen konfigurazioa behar ditu; LLM access jarduerak hartzen ditu, ez txat-jarduerak edo fitxategien ebaluazioko jarduerak. |
 | LAMB 0.8 | [Etiketatutako bertsioaren gidak](/eu/guides/0.8/) (`v0.8`, 2026ko azaroaren 11a). |
-| LAMB 0.9 | [Aurrebistako gidak](/eu/guides/0.9/) txat integraturako, taldeetarako, ohar-koadernoetarako, gainbegiratutako ebaluaziorako eta LTI 1.3rako. [Bertsio-oharrak](/eu/releases/0.9/) |
+| LAMB 0.9 | [Aurrebistako eskuliburua](/eu/guides/0.9/) · [Aurkibide alfabetikoa](/eu/guides/0.9/topic-index/) · [Bertsio-oharrak](/eu/releases/0.9/) |
 
 ## Zure bertsioarekin geratzen den dokumentazioa {#documentation-that-stays-with-your-version}
 

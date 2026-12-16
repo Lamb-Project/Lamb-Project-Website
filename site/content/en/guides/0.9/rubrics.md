@@ -2,7 +2,7 @@
 title: "Build a rubric for a supervised assessment"
 description: "Define two criteria, check a mark by hand and attach the rubric to the assistant that will review a PDF."
 translationKey: v09-rubrics
-weight: 100
+weight: 200
 ---
 
 **LAMB 0.9 preview · teachers.** In this exercise students run a tokenizer and submit the command, its output and one explanation of the token count. A report that shows only the output deserves some credit. Decide how much before you configure the assistant.

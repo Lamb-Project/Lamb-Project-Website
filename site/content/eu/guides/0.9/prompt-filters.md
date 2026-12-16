@@ -2,7 +2,7 @@
 title: "Eman elkarrizketa bakoitzari bere balioak prompt-iragazkiekin"
 description: "Idatzi {{RANDOM:25-70}} bezalako markatzaileak laguntzaile baten jarraibideetan, elkarrizketa bakoitzak bere zenbakiak jaso ditzan: beste bezero bat, beste aurrekontu bat edo beste ariketa bat ikasle bakoitzarentzat, elkarrizketa osoan finko."
 translationKey: v09-prompt-filters
-weight: 90
+weight: 130
 ---
 
 **Irakasleentzat.** Prompt-iragazki batek laguntzaile baten jarraibideetan balioak betetzen ditu elkarrizketa bat hasten denean. LAMB 0.9rekin datorren iragazkiarekin, `{{RANDOM:25-70}}` idazten duzu sistemaren prompt-ean, eta elkarrizketa berri bakoitzak 25 eta 70 arteko bere zenbaki osoa jasotzen du. Zenbakia ez da aldatzen elkarrizketa horretan zehar.

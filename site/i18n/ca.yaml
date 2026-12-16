@@ -53,7 +53,7 @@ previousImage: Imatge anterior
 privacyControl: Privadesa i control
 readMore: Llegeix-ne més →
 readingIndex: Índex públic de lectura
-releaseText: La 0.9 incorpora xat natiu, equips i avaluació supervisada. Tria la guia de la teva instal·lació.
+releaseText: Segueix la primera classe amb el manual de la 0.9 o consulta les guies de la versió publicada 0.8.
 resultsFound: S’han trobat %d resultats
 reviewEdition: Còpia de revisió
 officialEdition: Documentació
@@ -81,3 +81,33 @@ previousVersion: Versió anterior
 nextVersion: Versió següent
 allReleaseNotes: Totes les notes de versió
 whatsNewLink: Novetats de cada versió ↗
+
+# Native 0.9 manual
+manualContents: "Índex general"
+manualIndex: "Índex alfabètic"
+manualOpen: "Explora el manual"
+manualLabel: "Manual de LAMB 0.9"
+manualPart: "Part"
+manualNext: "Següent"
+manualPrevious: "Anterior"
+manualRelated: "Guies relacionades"
+manualHere: "En aquesta pàgina"
+manualStart: "Comença aquí"
+manualRoles: "Cerca una tasca"
+manualChapter: "Capítol %d de %d"
+manualTop: "Torna a l’índex"
+manualFirst: "Comença la primera classe"
+manualSections: "Seccions"
+manualRoleTeach: "Soc docent"
+manualRoleLearn: "Soc estudiant"
+manualRoleAdmin: "Administro LAMB"
+manualRoleBuilder: "Desenvolupo eines"
+manualTools: "Dreceres"
+manualGroup_first: "Fes la primera classe"
+manualGroup_sources: "Organitza els materials del curs"
+manualGroup_design: "Dissenya exercicis i treballa amb LEGATUS"
+manualGroup_collaborate: "Col·labora amb altres persones"
+manualGroup_assessment: "Avalua un lliurament"
+manualGroup_campus: "Gestiona LAMB a la teva institució"
+manualGroup_tools: "Connecta altres eines"
+manualGroup_about: "Resol problemes i consulta termes"

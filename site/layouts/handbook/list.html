@@ -1,0 +1,12 @@
+{{ define "main" }}
+  <div class="hx:mx-auto hx:flex hextra-max-page-width">
+    {{ partial "sidebar.html" (dict "context" . "disableSidebar" true) }}
+    <main id="content" class="lamb-book-home">
+      {{ partial "custom/page-begin.html" . }}
+      <div class="content">
+        <h1>{{ .Title }}</h1>
+        {{ .Content }}
+      </div>
+    </main>
+  </div>
+{{ end }}

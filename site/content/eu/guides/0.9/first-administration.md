@@ -2,7 +2,7 @@
 title: "Konfiguratu lehen erakundea"
 description: "Sartu guneko administrazioan, aukeratu ikastetxeko arduraduna, konektatu eredu bat eta probatu ikastaro bat bi konturekin."
 translationKey: v09-first-administration
-weight: 160
+weight: 240
 ---
 
 **LAMB 0.9ren aurrebista · Guneko eta ikastetxeko administratzaileentzat.** Instalazioa amaitutakoan, jarraitu Campus Nordeko adibideari probako ikastaro batean. [0.8 erabiltzen baduzu, ikusi haren gida](/eu/guides/0.8/first-administration/).

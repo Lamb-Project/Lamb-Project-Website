@@ -2,7 +2,7 @@
 title: "Work with LAMB LEGATUS"
 description: "Ask for a teaching task, check an Auto plan and verify the result in Creator."
 translationKey: v09-legatus
-weight: 80
+weight: 160
 ---
 
 ## Start with a question {#start}

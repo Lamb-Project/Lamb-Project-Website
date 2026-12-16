@@ -2,7 +2,7 @@
 title: "Configura la primera organització"
 description: "Entra a l'administració del lloc, tria qui gestionarà el centre, connecta un model i prova un curs amb dos comptes diferents."
 translationKey: v09-first-administration
-weight: 160
+weight: 240
 ---
 
 **Avanç del LAMB 0.9 · Administració del lloc i del centre.** Després de la instal·lació, segueix l'exemple del Campus Nord amb un curs de prova. Si fas servir la [0.8, consulta'n la guia](/ca/guides/0.8/first-administration/).

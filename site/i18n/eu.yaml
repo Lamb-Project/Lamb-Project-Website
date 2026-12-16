@@ -53,7 +53,7 @@ previousImage: Aurreko irudia
 privacyControl: Pribatutasuna eta kontrola
 readMore: Irakurri gehiago →
 readingIndex: Irakurketa-aurkibide publikoa
-releaseText: 0.9 bertsioak berezko txata, taldeak eta ebaluazio gainbegiratua dakartza. Aukeratu zure instalazioaren gida.
+releaseText: Egin lehen eskola 0.9 eskuliburuarekin edo kontsultatu argitaratutako 0.8 bertsioaren gidak.
 resultsFound: '%d emaitza aurkitu dira'
 reviewEdition: Berrikusteko kopia
 officialEdition: Dokumentazioa
@@ -81,3 +81,33 @@ previousVersion: Aurreko bertsioa
 nextVersion: Hurrengo bertsioa
 allReleaseNotes: Bertsio-ohar guztiak
 whatsNewLink: Bertsio bakoitzaren berritasunak ↗
+
+# Native 0.9 manual
+manualContents: "Aurkibide orokorra"
+manualIndex: "Aurkibide alfabetikoa"
+manualOpen: "Arakatu eskuliburua"
+manualLabel: "LAMB 0.9 eskuliburua"
+manualPart: "Atala"
+manualNext: "Hurrengoa"
+manualPrevious: "Aurrekoa"
+manualRelated: "Lotutako gidak"
+manualHere: "Orri honetan"
+manualStart: "Hasi hemen"
+manualRoles: "Bilatu zeregin bat"
+manualChapter: "%d. kapitulua (%d guztira)"
+manualTop: "Itzuli aurkibidera"
+manualFirst: "Hasi lehen eskola"
+manualSections: "Azpiatalak"
+manualRoleTeach: "Irakaslea naiz"
+manualRoleLearn: "Ikaslea naiz"
+manualRoleAdmin: "LAMB kudeatzen dut"
+manualRoleBuilder: "Tresnak garatzen ditut"
+manualTools: "Lasterbideak"
+manualGroup_first: "Prestatu lehen eskola"
+manualGroup_sources: "Antolatu ikastaroko materialak"
+manualGroup_design: "Diseinatu ariketak eta lan egin LEGATUSekin"
+manualGroup_collaborate: "Lan egin besteekin"
+manualGroup_assessment: "Ebaluatu lan bat"
+manualGroup_campus: "Kudeatu LAMB zure erakundean"
+manualGroup_tools: "Konektatu beste tresna batzuk"
+manualGroup_about: "Konpondu arazoak eta kontsultatu terminoak"

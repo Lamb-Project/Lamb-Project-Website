@@ -1,35 +1,57 @@
 ---
-title: "LAMB 0.9 gidak"
-description: "Sortu eta probatu tutorea, erabili berezko txata, antolatu taldeko tailerra, berrikusi PDFa eta konfiguratu LAMB ikastetxerako."
+title: "LAMB 0.9 eskuliburua"
+description: "Jarraitu lehen eskola apunteetatik berrikuspenera, bilatu zeregin jakin bat edo konfiguratu LAMB ikastetxerako."
 translationKey: v09-guides
 weight: 2
+type: handbook
 cascade:
+  type: handbook
   params:
     documentationVersion: "0.9"
 ---
 
-**Bertsio hautagaia · 2026ko abenduaren 16a.** Gida hauek `dev` adarreko [berezko txata duen bertsioari](https://github.com/Lamb-Project/lamb/commit/d6c85bdf54a0f55811dae7ba26eebc3315758cd5) dagozkio. Ikasleek oraindik Open WebUI irekitzen badute, egiaztatu [bertsioa](/eu/guides/).
+**[Hasi lehen eskola](/eu/guides/0.9/start-here/)** · [Aurkibide orokorra](#contents) · [Aurkibide alfabetikoa](/eu/guides/0.9/topic-index/) · [Arazoak konpondu](/eu/guides/0.9/troubleshooting/)
 
-[Ikasleen txata](/eu/guides/0.9/student-chat/) · [Lehen laguntzailea](/eu/guides/0.9/first-assistant/) · [PDF bat entregatu](/eu/guides/0.9/supervised-assessment/#submit) · [Lehen erakundea](/eu/guides/0.9/first-administration/)
+Ikasle batek ur-lagina hartu du 10etan. Noiz iritsi behar du laginak laborategira? Jarraitu lehen zazpi kapituluak zure apunteetan oinarrituta erantzuten duen tutorea sortzeko eta emaitza ikastaroan egiaztatzeko. Beste zeregin bat egiteko, aukeratu zure rola.
 
-## Prestatu lehen eskola {#first}
+{{< handbook-paths >}}
 
-{{< guide-list min="1" max="60" >}}
+**0.9 aurrebista** · [`d6c85bdf` berrikuspena](https://github.com/Lamb-Project/lamb/commit/d6c85bdf54a0f55811dae7ba26eebc3315758cd5) · 2026ko abenduaren 16a. Ikasleek Open WebUIko txata erabiltzen badute, ikusi [0.8ko gidak](/eu/guides/0.8/).
 
-## Lan egin taldean eta prestatu ariketen aldaerak {#design}
+## Aurkibide orokorra {#contents}
 
-{{< guide-list min="61" max="99" >}}
+{{< handbook-parts >}}
 
-## Ebaluatu entrega bat {#assessment}
+## 1. Prestatu lehen eskola {#first}
 
-{{< guide-list min="100" max="109" >}}
+{{< handbook-list "first" >}}
 
-## Konfiguratu LAMB eta konektatu plataforma {#campus}
+## 2. Antolatu ikastaroko materialak {#sources}
 
-{{< guide-list min="110" max="169" >}}
+{{< handbook-list "sources" >}}
 
-## Edizio honi buruz {#about}
+## 3. Diseinatu ariketak eta lan egin LEGATUSekin {#design}
 
-{{< guide-list min="170" >}}
+{{< handbook-list "design" >}}
 
-[Bertsioaren oharrak](/eu/releases/0.9/) · [Bertsio guztiak](/eu/guides/)
+## 4. Lan egin besteekin {#collaborate}
+
+{{< handbook-list "collaborate" >}}
+
+## 5. Ebaluatu lan bat {#assessment}
+
+{{< handbook-list "assessment" >}}
+
+## 6. Kudeatu LAMB zure erakundean {#campus}
+
+{{< handbook-list "campus" >}}
+
+## 7. Konektatu beste tresna batzuk {#tools}
+
+{{< handbook-list "tools" >}}
+
+## 8. Konpondu arazoak eta kontsultatu terminoak {#about}
+
+{{< handbook-list "about" >}}
+
+[Bertsio-oharrak](/eu/releases/0.9/) · [Bertsio guztiak](/eu/guides/)

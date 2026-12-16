@@ -2,7 +2,7 @@
 title: "About these screenshots"
 description: "Check the build, dates and test conditions behind the examples."
 translationKey: v09-screenshots
-weight: 180
+weight: 350
 ---
 
 ## Which build is shown? {#build}

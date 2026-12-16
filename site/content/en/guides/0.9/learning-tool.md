@@ -2,7 +2,7 @@
 title: "Connect a learning tool to an assistant"
 description: "Limit a Creator API key to the intended assistants, test the connection and check a separate LMS launch."
 translationKey: v09-learning-tool
-weight: 140
+weight: 310
 ---
 
 For an ordinary course chat, [publish an assistant](/en/guides/0.9/publishing/) and configure the course activity. Follow this guide when building a separate application with its own interface, such as a tutor followed by a reflection form.

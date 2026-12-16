@@ -2,7 +2,7 @@
 title: "Use the course chat as a student"
 description: "Read the notice, ask a question, attach a file and find the conversation again."
 translationKey: v09-student-chat
-weight: 50
+weight: 60
 ---
 
 ## Open the course link {#enter}

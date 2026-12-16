@@ -2,7 +2,7 @@
 title: "Revisa una clase y comprueba el análisis"
 description: "Consulta el panel del curso como docente y, si eres propietario del asistente, verifica las evidencias del informe de LEGATUS."
 translationKey: v09-activity-analysis
-weight: 60
+weight: 70
 ---
 
 ## Qué ve el profesorado del curso {#dashboard}

@@ -2,7 +2,7 @@
 title: "Treballa amb LAMB LEGATUS"
 description: "Demana una tasca docent, revisa un pla en mode Auto i comprova el resultat a Creator."
 translationKey: v09-legatus
-weight: 80
+weight: 160
 ---
 
 ## Comença amb una pregunta {#start}

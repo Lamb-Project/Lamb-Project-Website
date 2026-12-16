@@ -2,7 +2,7 @@
 title: "Assigna un exercici del bloc de notes a cada xat"
 description: "Tria un cas complet per títol, posició o sorteig i comprova quina pàgina ha fet servir l’assistent."
 translationKey: v09-notepads
-weight: 95
+weight: 140
 ---
 
 Una [base de coneixement](/ca/guides/0.9/knowledge/) cerca fragments relacionats amb una pregunta. El bloc de notes incorpora una pàgina completa al missatge de sistema a l’inici de la conversa. Fes-lo servir per mantenir el mateix cas durant tot l’exercici.

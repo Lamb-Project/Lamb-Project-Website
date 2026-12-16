@@ -2,7 +2,7 @@
 title: "Asigna un ejercicio del bloc de notas a cada chat"
 description: "Elige un caso completo por título, posición o sorteo y comprueba qué página ha usado el asistente."
 translationKey: v09-notepads
-weight: 95
+weight: 140
 ---
 
 Una [base de conocimiento](/es/guides/0.9/knowledge/) busca fragmentos relacionados con una pregunta. El bloc de notas incorpora una página completa al mensaje de sistema al inicio de la conversación. Úsalo para mantener el mismo caso durante todo el ejercicio.

@@ -2,7 +2,7 @@
 title: "Dona als docents el seu compte amb un codi de creador"
 description: "Crea codis de creador per a la teva organització i escriu el text que llegeixen els docents. Com a docent, introdueix un codi la primera vegada que obres una activitat de LAMB des de l’LMS i mou-te entre l’activitat i LAMB Creator."
 translationKey: v09-creator-codes
-weight: 5
+weight: 250
 ---
 
 **Per a administradors d’organització i docents.** A LAMB 0.9, un docent que obre una activitat de LAMB des de l’LMS i no té compte a LAMB Creator el pot crear en aquell moment, amb un **codi de creador** de la seva institució. L’administrador crea els codis i els reparteix. El docent n’escriu un, una sola vegada.

@@ -17,7 +17,7 @@ aliases: [/roadmap/]
 | Contingut i activitat dels cursos de Moodle | Connector opcional de serveis web estàndard per a LAMB LEGATUS. Requereix que l’administrador l’habiliti, que els serveis de Moodle estiguin disponibles i un accés autoritzat al curs; sense cap plugin de Moodle fet a mida. |
 | LLM access (l’última milla per a la teva IA) | Nou a la 0.8. Claus personals dels estudiants per als models de l’organització, amb regles de l’organització, assignacions per docent, límits per estudiant i horaris. Requereix el complement opcional de la passarel·la i la configuració per part de l’administrador del sistema; cobreix les activitats LLM access, no les de xat ni les d’avaluació de fitxers. |
 | LAMB 0.8 | [Guies de la versió etiquetada](/ca/guides/0.8/) (`v0.8`, 11 de novembre de 2026). |
-| LAMB 0.9 | [Guies preliminars](/ca/guides/0.9/) del xat integrat, equips, blocs de notes, avaluació supervisada i LTI 1.3. [Notes de versió](/ca/releases/0.9/) |
+| LAMB 0.9 | [Manual de la versió preliminar](/ca/guides/0.9/) · [Índex alfabètic](/ca/guides/0.9/topic-index/) · [Notes de versió](/ca/releases/0.9/) |
 
 ## Documentació que es manté amb la teva versió {#documentation-that-stays-with-your-version}
 

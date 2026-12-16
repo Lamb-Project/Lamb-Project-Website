@@ -2,7 +2,7 @@
 title: "Dona accés a models des de les eines de l’alumnat"
 description: "Defineix el pressupost de la classe, dona claus individuals i distingeix entre blocar l’accés i revocar una clau."
 translationKey: v09-llm-access
-weight: 130
+weight: 290
 ---
 
 Per a una pràctica de programació amb l’editor de cada estudiant, tria l’activitat d’accés a models. Cada participant obté una clau personal de la passarel·la de la institució. Calen la passarel·la opcional i una assignació per al docent. Pots configurar-la sense publicar cap assistent.
