@@ -12,6 +12,8 @@ Requires Hugo extended 0.146.0 or later (the deployment uses 0.155.1) and Python
 bash preview.sh
 ```
 
+If that port is in use, run `bash preview.sh 21979` and open `http://localhost:21979/en/`. The optional port also sets the preview's base URL.
+
 Open http://localhost:18910/en/. `setup.py` downloads the pinned Hextra v0.13.0 archive from its official repository, checks its SHA-256 and installs it under `site/themes/` (ignored by Git). `serve.py` serves `site/public/` on loopback only and tells the browser not to cache, so replaced images show at once. To rebuild while the server runs:
 
 ```bash
@@ -34,10 +36,11 @@ hugo --source site --minify --destination public
 
 - `site/content/<lang>/`: the pages, Markdown with front matter (`title`, `description`, `translationKey`, `weight`). English is the source.
 - `site/content/<lang>/guides/0.8/`: the illustrated 0.8 guides. Old guide addresses redirect through `aliases`.
+- `site/content/<lang>/guides/0.9/` contains the native chat preview, including its own installation and migration guide. Use the same slug for equivalent tasks across editions. Their version banners link directly to each other. The 0.9 index groups pages by weight using `guide-list`.
 - `site/content/<lang>/releases/`: the release notes, one page per version (what changed, why, and what an administrator must do when upgrading) and an index. Their screenshots are under `site/static/images/releases/<version>/` and each page has its own "About the screenshots" section; the `capture` shortcode takes a `details` address for them. Pages are ordered by `weight` (1 is the newest version); `layouts/_partials/custom/release-nav.html` builds the previous and next version links from that order, at the top and at the bottom of each page, and the home page panel links to the index. To add a version, give its page weight 1 in every language and add one to the weight of each older page.
 - `site/layouts/`: homepage, footer and shortcodes. `site/i18n/<lang>.yaml`: layout and shortcode text.
 - `site/data/documentation.yaml`: the documented version and its status; `site/data/contact.yaml`: the contact mailbox.
-- `site/static/images/guides/`: real screenshots of LAMB 0.8 with synthetic data. `screenshot-manifest.json` records each one's capture date, product version, deployed revision and SHA-256.
+- `site/static/images/guides/` holds shared screenshots. Language-specific screenshots live under `site/content/<lang>/guides/<version>/img/`. Each original has a date, product version, revision and SHA-256 in `screenshot-manifest.json`.
 - `site/static/llms.txt`: the reading index for AI agents.
 
 ## Rules the content follows
@@ -47,7 +50,7 @@ hugo --source site --minify --destination public
 3. Moodle integration uses standard LTI (1.1, and from LAMB 0.9 also 1.3 for the activity tool) and standard Moodle web services only. Do not document or suggest any Moodle plugin or Moodle-side code.
 4. No em-dashes in the text. One `#` heading per page (the title); sections use `##`.
 5. The Safe AI page (`safe-ai.md`) is not legal advice and says so. Keep legal statements tied to their sources and dates.
-6. LAMB 0.8 is documented as a release candidate (`status: "Preview"` in `site/data/documentation.yaml`) until it is tagged. When it is, change the status and the wording on the availability and guides pages in all four languages.
+6. `v0.8` was tagged on 11 November 2026. Keep 0.8 as the current tagged edition and label 0.9 as a release candidate until its tag exists. At release, update `site/data/documentation.yaml`, the version index, availability, release notes and translated copy in all four languages.
 7. Release notes describe a version as it is in the code on the stated revision. A candidate's notes say "release candidate" until the version is tagged, and state the known limits an administrator must act on. Security findings are not described there.
 
 ## Language editions
@@ -55,12 +58,12 @@ hugo --source site --minify --destination public
 The site has four editions: English (`content/en/`, the source), Spanish (`content/es/`), Catalan (`content/ca/`) and Basque (`content/eu/`). Each page has the same `translationKey` and path in every edition. Rules for a translated page:
 
 - Every `##`/`###` heading carries the English heading's id as `{#english-id}`, so cross-page and cross-language anchors keep working.
-- Internal links use the edition's prefix (`/es/…`); `src` and email `subject` values stay as in English.
+- Internal links use the edition's prefix (`/es/…`). Use a localized screenshot when available. Keep shared image paths and email `subject` values as in English.
 - Bold interface labels use LAMB's own string from `frontend/*/src/lib/locales/<lang>.json` when it exists, otherwise the English label shown on screen.
 - Layout and shortcode text comes from `site/i18n/<lang>.yaml`; Catalan uses the typographic apostrophe (the theme puts some strings inside single-quoted JavaScript).
 - A change to an English page must reach the three other editions.
 
-The Basque edition was machine-translated and reviewed by a model; it needs a native reader. Screenshots and the last-mile diagram are in English in every edition.
+The Basque edition still needs review by a native reader. Some examples, shared screenshots and the last-mile diagram remain in English.
 
 ## History
 

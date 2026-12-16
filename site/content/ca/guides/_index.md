@@ -1,27 +1,22 @@
 ---
 title: "Guies i versions"
-description: "Tria la documentació de LAMB que correspon a la teva instal·lació."
+description: "Tria la documentació de la instal·lació i cerca la tasca docent, d’estudiant o d’administració."
 translationKey: guides
 weight: 4
 aliases: [/manual/]
 ---
 
-Tria la versió que fa servir la teva institució. La documentació comença amb **LAMB 0.8** i cobreix els fluxos de treball existents i també les noves vies d’activitat. L’edició de **LAMB 0.9** afegeix guies del que introdueix aquesta versió candidata; per a tota la resta es recolza en les guies de la 0.8.
+Comprova la versió al costat del logotip de LAMB a Creator. **0.9** incorpora el xat de l’alumnat a LAMB. **0.8** és la versió publicada amb etiqueta. Els enllaços i les pantalles poden variar segons la versió.
 
 {{< documentation-versions >}}
 
-## Troba la teva tasca següent {#find-your-next-task}
+## Comença amb LAMB 0.9 {#find-your-next-task}
 
-- [Crea el teu primer assistent](/ca/guides/0.8/first-assistant/).
-- [Afegeix materials del curs](/ca/guides/0.8/knowledge/) i [prova les respostes](/ca/guides/0.8/testing/).
-- [Tria una via d’accés des de l’LMS](/ca/guides/0.8/lti/) i [publica per al teu curs](/ca/guides/0.8/publishing/).
-- [Construeix una eina educativa](/ca/guides/0.8/learning-tool/).
-- [Prepara una instal·lació de la 0.8](/ca/guides/0.8/installation/).
-- Amb LAMB 0.9: [dona als docents el seu compte amb un codi de creador](/ca/guides/0.9/creator-codes/).
-- [Llegeix què ha canviat a la 0.8 i a la versió candidata 0.9](/ca/releases/).
+- **Docents** · [Crea un tutor](/ca/guides/0.9/first-assistant/) · [Materials](/ca/guides/0.9/knowledge/) · [Proves](/ca/guides/0.9/testing/) · [Publicació](/ca/guides/0.9/publishing/)
+- **Estudiants** · [Xat del curs](/ca/guides/0.9/student-chat/) · [Lliura un PDF](/ca/guides/0.9/supervised-assessment/#submit) · [Participa en un taller](/ca/guides/0.9/teams/#workshop)
+- **Avaluació** · [Crea una rúbrica](/ca/guides/0.9/rubrics/) · [Avaluació supervisada](/ca/guides/0.9/supervised-assessment/)
+- **Administració** · [Instal·la o actualitza](/ca/guides/0.9/installation/) · [Primera organització](/ca/guides/0.9/first-administration/) · [LTI](/ca/guides/0.9/lti/) · [Moodle](/ca/guides/0.9/moodle/)
 
-## Documentació anterior {#earlier-documentation}
+## Fas servir LAMB 0.8? {#earlier-documentation}
 
-Encara no hi ha edicions arxivades en aquesta col·lecció. Les guies de la 0.8 són l’edició actual i continuaran a les seves adreces específiques de versió quan una edició més nova n’ocupi el lloc. Que una guia estigui arxivada no vol dir, per si sol, que la funcionalitat que descriu sigui obsoleta.
-
-L’etiqueta de versió indica l’abast de la guia. La disponibilitat continua depenent de la revisió instal·lada i de la configuració de la teva institució. [Llegeix les notes de disponibilitat](/ca/availability/).
+[Totes les guies de la 0.8](/ca/guides/0.8/) · [Primera organització](/ca/guides/0.8/first-administration/) · [Primer assistent](/ca/guides/0.8/first-assistant/) · [Notes de versió](/ca/releases/)

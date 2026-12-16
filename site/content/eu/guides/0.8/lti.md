@@ -41,7 +41,7 @@ Creator sarbidea egiletza-bide bat da. Berez ez du laguntzailerik argitaratzen e
 
 Instituzio batek LAMBen jarduera-tresna konfigura dezake bere LMSan. Irakaslearen lehen abiarazteak jarduera konfiguratzen du; irakasleen eta ikasleen hurrengo abiarazteek dagokien ikuspegia irekitzen dute. Ikasle batek ezin du irakaslearen hasierako konfigurazioa osatu.
 
-0.8 hautagaiak txat-, fitxategien ebaluazio- eta LLM sarbide-jarduerako moduluak ditu. Irakasle batek dituen aukerak instalazioaren eta haren konfigurazioaren araberakoak dira. Erabili zure administratzaileak hautatutako modulurako ematen dituen jarraibide zehatzak.
+LAMB 0.8 bertsioak txat-, fitxategien ebaluazio- eta LLM sarbide-jarduerako moduluak ditu. Irakasle batek dituen aukerak instalazioaren eta haren konfigurazioaren araberakoak dira. Erabili zure administratzaileak hautatutako modulurako ematen dituen jarraibide zehatzak.
 
 - **Txata:** hautatu aurreikusitako argitaratutako laguntzaileak eta berrikusi elkarrizketen ikusgarritasun-ezarpenak.
 - **Fitxategien ebaluazioa:** egiaztatu zeregina, bidalketaren baldintzak, errubrika eta irakaslearen berrikuspena, kalifikaziorik itzuli aurretik. **LAMB 0.9n** jarduera honek **Supervised Assessment** (Ebaluazio gainbegiratua) du izena.

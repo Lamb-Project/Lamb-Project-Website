@@ -2,7 +2,7 @@
 title: "Eman irakasleei beren kontua sortzaile-kode batekin"
 description: "Sortu sortzaile-kodeak zure erakunderako eta idatzi irakasleek irakurtzen duten testua. Irakasle gisa, sartu kode bat LAMB jarduera bat LMStik lehen aldiz irekitzean, eta mugitu jardueraren eta LAMB Creatorren artean."
 translationKey: v09-creator-codes
-weight: 1
+weight: 5
 ---
 
 **Erakundeko administratzaileentzat eta irakasleentzat.** LAMB 0.9 bertsioan, LAMB jarduera bat LMStik irekitzen duen eta LAMB Creatorren konturik ez duen irakasleak une horretan bertan sor dezake kontua, bere erakundearen **sortzaile-kode** batekin. Administratzaileak kodeak sortzen eta banatzen ditu. Irakasleak bat idazten du, behin bakarrik.
@@ -11,7 +11,7 @@ Pantaila-argazkiak benetakoak dira, 0.9 hautagai-bertsiokoak, asmatutako erakund
 
 ## Hasi aurretik {#before-you-start}
 
-- Zure instituzioak **LAMB 0.9** erabiltzen du eta bere LMSak LAMBen jarduera-tresna du. [Konektatu LAMB eta Moodle](/eu/guides/0.8/moodle/) gidak LTI 1.1 bidezko konfigurazioa erakusten du; [0.9 bertsioaren oharrek](/eu/releases/0.9/#lti-13) LTI 1.3 azaltzen dute.
+- Zure instituzioak **LAMB 0.9** erabiltzen du eta bere LMSak LAMBen jarduera-tresna du. [Konektatu LAMB eta Moodle](/eu/guides/0.9/moodle/) gidak LTI 1.1 bidezko konfigurazioa erakusten du; [0.9 bertsioaren oharrek](/eu/releases/0.9/#lti-13) LTI 1.3 azaltzen dute.
 - Kodeak **erakunde** batenak dira. Sistemaren erakundeak ere izan ditzake kodeak, eta hori baliagarria da beste erakunderik ez duen instalazio batentzat. Haren kode batekin sortutako kontua erabiltzaile arrunta da, ez administratzailea.
 - Administratzaileek administratzaile-rola behar dute erakunde horretan. Irakasleek irakasle-rola behar dute LMSko ikastaroan.
 
@@ -22,7 +22,7 @@ Kode batek LMSak irakasle gisa aurkezten duen pertsona bati bakarrik balio dio, 
 1. Hasi saioa LAMB Creatorren eta ireki **Erakunde Admin → Settings → LTI Creator**. Jaitsi **Sortzaile-kodeak** atalera.
 2. **Kode berria** atalean, idatzi **Etiketa** bat, adibidez lauhilekoa edo fakultatea. Etiketa zuretzat da: irakasleek ez dute ikusten. Gehitu **Iraungitze-data** bat, **Erabilera-muga** bat, biak edo bat ere ez.
 
-   {{< capture src="/images/guides/0.9/creator-codes-admin-new.png" alt="Oraindik koderik ez duen erakunde baten Creator codes atala: New code formularioa Autumn term 2026 etiketarekin eta 30eko erabilera-mugarekin eta, azpian, konturik gabeko irakasleentzako testua" caption="Udazkeneko lauhilekorako lehen kodea, gehienez hogeita hamar irakaslerentzat. Erakusteko datuak." details="#screenshots" >}}
+   {{< capture src="/en/guides/0.9/img/codes-form.png" alt="Creator kodearen inprimakia, Field course etiketarekin eta 30 erabilerako mugarekin." caption="Irakasle bakoitzak bere kontua du. Berriro sartzeak ez du beste erabilerarik kontsumitzen." >}}
 
 3. Sakatu **Sortu kodea**. LAMBek behin bakarrik erakusten du kodea: lau karaktereko hiru talde. Sakatu **Kopiatu**, eman kodea zure irakasleei eta gero sakatu **Gorde dut**.
 4. Une horretatik aurrera, zerrendak kodearen azken lau karaktereak, egoera, zenbat irakaslek erabili duten eta noiz iraungitzen den erakusten ditu. LAMBek ez du kodea gordetzen; beraz, ezin du berriro erakutsi. Kode bat galtzen bada, sortu beste bat.
@@ -51,12 +51,12 @@ Testua non agertzen den LMSa nola konektatuta dagoen araberakoa da:
 
    {{< capture src="/images/guides/0.9/creator-codes-in-creator.png" alt="LAMB Creator, Learning Assistants orria, Robin Vale erabiltzailearentzat Tutorial University: Engineering erakundean; barra batek You came from the activity in Databases 101 dio, Back to the activity botoiarekin" caption="Zuzenean LAMB Creatorren, jarduerara itzultzeko bidearekin. Erakusteko datuak." details="#screenshots" >}}
 
-4. [Sortu laguntzaile bat](/eu/guides/0.8/first-assistant/) eta argitaratu. Laguntzaileak dituen jarduera batek gutxienez argitaratutako bat behar du.
-5. Sakatu **Itzuli jarduerara**. Orriak orain zure erakundean sor ditzakezun jarduera motak eskaintzen ditu. Aukeratu bat, markatu laguntzaileak eta gorde. [Konektatu LAMB eta Moodle](/eu/guides/0.8/moodle/) gidak konfigurazio-orria urratsez urrats azaltzen du.
+4. [Sortu laguntzaile bat](/eu/guides/0.9/first-assistant/) eta argitaratu. Laguntzaileak dituen jarduera batek gutxienez argitaratutako bat behar du.
+5. Sakatu **Itzuli jarduerara**. Orriak orain zure erakundean sor ditzakezun jarduera motak eskaintzen ditu. Aukeratu bat, markatu laguntzaileak eta gorde. [Konektatu LAMB eta Moodle](/eu/guides/0.9/moodle/) gidak konfigurazio-orria urratsez urrats azaltzen du.
 
    {{< capture src="/images/guides/0.9/creator-codes-activity.png" alt="Databases 101 ikastaroaren LAMB Activity Setup orria: Tutorial University: Engineering erakundea argitaratutako laguntzaile batekin, Add an organization with a creator code esteka, Open LAMB Creator botoia, jarduera mota bat, AI Chat Activity, eta databases_tutor laguntzailea markatuta" caption="Jardueran berriro, laguntzaile bat argitaratuta: txat-jarduera bat sor daiteke. Erakusteko datuak." details="#screenshots" >}}
 
-Orriak sor dezakezuna bakarrik erakusten du, eta gainerakoa ezkutatzen du. Laguntzaile bat argitaratu arte, erakundean oraindik ezin dela ezer sortu dio. **Supervised Assessment** (Ebaluazio gainbegiratua; File Evaluation LAMB 0.8n) agertzen da zure argitaratutako laguntzaileetako batek errubrika bat duenean. **LLM access** agertzen da zure erakundeak konfiguratu duenean eta zure esleipenak tartea uzten duenean.
+Jarduerak erakundearen eta zure baimenen araberakoak dira. Txatak argitaratutako laguntzaileak erabiltzen ditu. [Gainbegiratutako ebaluazioak](/eu/guides/0.9/supervised-assessment/) errubrikadun ebaluatzailea behar du. [Ereduetarako sarbidea](/eu/guides/0.9/llm-access/) eta [taldeko RAG tailerra](/eu/guides/0.9/teams/#workshop) laguntzailerik argitaratu gabe eskain daitezke.
 
 Kodea behin bakarrik eskatzen da. Handik aurrera, LMS beretik jarduera hau edo LAMBen beste edozein jarduera irekitzeak jarduerara eramaten zaitu.
 
@@ -116,10 +116,10 @@ Kodea behar duzu soilik LAMBek LMStik datorren zure konturik ez duenean. Noizbai
 - Ez du inor administratzaile bihurtzen. Sistemaren administratzaile batek kontu bat sustatu dezake gero.
 - Ez du pasahitzik ematen. LAMBen posta eta pasahitzarekin sartzen den kontua kontu bereizia da: LAMBen saioa hasteko orrian erabiltzen da, eta ez du parte hartzen LMStik irekitzen diren jardueretan, nahiz eta bere posta LMSak bidaltzen duena izan.
 - Ez da erakundearen erregistro-gakoa; hori LAMBen saioa hasteko orriko izen-emate formularioarena da. Bakoitza baztertu egiten da bestearen lekuan.
-- Erakundearen LTI Creator tresnatik bereizita dago; tresna hori [Aukeratu zure LMSaren sarbide-bidea](/eu/guides/0.8/lti/) gidako "Hezitzaileen sarbidea Creatorrera" atalean deskribatzen da. Tresna horrek kontu bat ematen dio LMStik irekitzen duen edonori; sortzaile-kode batek jarduera baten bidez iristen diren irakasleei balio die.
+- [Creator esteka espezifikoak](/eu/guides/0.9/lti/) irakasleen lan-eremua irekitzen du. Talde-gonbidapenek eta ikasgelako kodeek [talde baterako](/eu/guides/0.9/teams/) sarbidea ematen dute.
 
 **Espero den emaitza:** administratzaile gisa, kode aktibo bat duzu, badakizu zenbat irakaslek erabili duten, eta koderik gabeko irakasleek nori eskatu irakurtzen dute. Irakasle gisa, LAMB Creator kontu bat duzu zure erakundean, laguntzaile bat sortu eta argitaratu duzu eta zure jarduera konfiguratuta dago, inori kontua sortzeko eskatu gabe.
 
 ## Pantaila-argazkiei buruz {#screenshots}
 
-Irudiak LAMB 0.9 bertsioaren benetako pantaila-argazkiak dira (bertsio-etiketa: `v0.9-dev.1`), 2026ko azaroaren 15ean hautagai-bertsioa darabilen proba-hedapen batean aterak. Erakundeak, pertsonak, ikastaroa eta helbideak asmatuak dira, eta LMSko abiarazteak proba-script batek sinatu zituen, LMS batek sinatzen dituen bezala. Irudi batek ere ez du sortzaile-koderik erakusten: kode berri bat behin erakusten duen panela ez zen argazkitan jaso. Irakaslearen laguntzailea LAMBen APIaren bidez sortu eta argitaratu zen, bere saioarekin.
+Field course inprimakia abenduaren 16an jaso zen `d6c85bdf` bertsioan. Probako bi irakaslek kode bera erabilita kontu bana lortu zuten. Gainerako irudiek azaroaren 15eko aurrebista erakusten dute. Etiketa batzuk aldatu dira. Datuak asmatuak dira.

@@ -19,7 +19,7 @@ Erabili webgune hau LAMB azaltzeko eta pertsona bati hurrengo urrats egokia aurk
 
 ## Aukeratu dokumentazioaren bertsioa {#choose-the-documentation-version}
 
-Erabili [bertsioen aurkibidea](/eu/guides/) prozedura-jarraibideak eman aurretik. Dokumentazioaren egungo edizioa 0.8 da, `/eu/guides/0.8/` helbidean. Lehendik dauden LTI bideak esparruan jarraitzen dute. Gida historiko batek ez du esan nahi bere funtzioa zaharkituta dagoenik.
+Begiratu [bertsioen aurkibidea](/eu/guides/). Erabili [0.8](/eu/guides/0.8/) etiketatutako bertsiorako eta [0.9](/eu/guides/0.9/) txat integratua duen aurrebistarako. Erabili edizio bera instalaziorako, ikastaroko esteketarako eta pantaila-argazkietarako.
 
 ## Zerbitzuak eta harremanetarako bidea {#services-and-contact}
 

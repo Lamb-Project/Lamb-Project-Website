@@ -2,7 +2,7 @@
 title: "Dona a cada conversa els seus propis valors amb els filtres del prompt"
 description: "Escriu marcadors com {{RANDOM:25-70}} a les instruccions d’un assistent perquè cada conversa rebi els seus propis números: un altre client, un altre pressupost o un altre exercici per a cada estudiant, fix durant tota la conversa."
 translationKey: v09-prompt-filters
-weight: 2
+weight: 90
 ---
 
 **Per a docents.** Un filtre del prompt omple valors a les instruccions d’un assistent quan comença una conversa. Amb el filtre que inclou LAMB 0.9, escrius `{{RANDOM:25-70}}` al prompt del sistema i cada conversa nova rep el seu propi nombre enter entre 25 i 70. El nombre es manté durant tota aquella conversa.
@@ -36,7 +36,7 @@ Les captures són reals, de la versió candidata 0.9, amb una organització i un
 
 3. A **Filtres del prompt**, tria **Afegeix enters aleatoris**. El filtre apareix a la llista com a **1. Enters aleatoris**, marcat.
 4. Tria **Mostra un exemple**. El tauler mostra les instruccions amb un sorteig possible. La previsualització no canvia res: les instruccions que vas escriure i les converses reals queden igual.
-5. Desa l’assistent (**Desar Canvis**, o el botó de creació si és nou).
+5. Desa l’assistent i obre un xat nou.
 
 {{< capture src="/images/guides/0.9/prompt-filters-editor.png" alt="Editor de l’assistent en Advanced Mode: el prompt del sistema d’un joc de rol amb la propietària d’una fleca, amb tres marcadors RANDOM, i a la dreta el tauler Prompt filters amb un filtre Random integers i una mostra en què els marcadors van passar a 4, 46 i 8" caption="La propietària de la fleca a qui cal entrevistar. La mostra de la dreta és un sorteig possible. LAMB 0.9, dades inventades." >}}
 
@@ -70,11 +70,10 @@ Les captures són reals, de la versió candidata 0.9, amb una organització i un
   lamb assistant preview-filters 42
   ```
 
-## El que encara no fa {#limits}
+## Altres filtres i límits {#limits}
 
-- **Els nombres enters aleatoris són l’únic filtre** a la 0.9. La llista està pensada per admetre altres tipus més endavant.
-- **No pots veure quins valors li van tocar a un estudiant.** Cap pantalla no mostra els valors d’una conversa.
-- **Dues opcions del xat dels estudiants han d’estar desactivades.** Els xats temporals i un prompt del sistema personal definit per l’estudiant acaben en un error amb els assistents. El teu administrador desactiva els dos permisos a l’administració del xat dels estudiants ([notes de la versió](/ca/releases/0.9/#upgrade-notes)).
+- Per a un exercici sencer, [tria una pàgina del bloc de notes](/ca/guides/0.9/notepads/) per títol, posició o sorteig. El tauler registra la pàgina i la revisió.
+- El sorteig es fixa per a una conversa. Dos estudiants poden obtenir el mateix valor. Evita fer-lo servir per repartir preguntes avaluables úniques.
 - **Els programes que criden directament LAMB** han de conservar la conversa, o les instruccions ja fixades, d’un missatge al següent ([notes de la versió](/ca/releases/0.9/#prompt-lifecycle)).
 
 **Resultat esperat:** el teu assistent dona a cada conversa nova els seus propis valors, els valors es mantenen dins d’una conversa i has comprovat que cada sorteig dona un cas acceptable.

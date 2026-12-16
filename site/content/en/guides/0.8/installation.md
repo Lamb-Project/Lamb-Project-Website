@@ -6,19 +6,19 @@ weight: 8
 aliases: [/guides/installation/]
 ---
 
-**For system administrators.** Begin in an isolated test environment. This edition documents the 0.8 candidate; it does not announce a stable release or replace your institution's deployment process.
+**For system administrators.** Start in an isolated test environment. These instructions cover 0.8. For native chat, follow the [0.9 installation and upgrade guide](/en/guides/0.9/installation/).
 
 ## 1. Select the version you will run
 
 Use the [LAMB 0.8 source line](https://github.com/Lamb-Project/lamb/tree/v0.8). Record the exact revision you deploy and use its documentation. Do not combine instructions from a different branch with the selected containers.
 
-The references below are pinned to the candidate reviewed for this edition, `ee28560e`:
+These references point to `v0.8` (`ab4dafa4`).
 
-- [Docker installation instructions](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployLocal.md).
-- [Production deployment on Hetzner Cloud](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployNext.md).
-- [Repository README](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/README.md).
+- [Docker installation instructions](https://github.com/Lamb-Project/lamb/blob/ab4dafa4f6c6b51b5158f9f79ff1afce97ac419f/Documentation/installation/deployLocal.md).
+- [Production deployment on Hetzner Cloud](https://github.com/Lamb-Project/lamb/blob/ab4dafa4f6c6b51b5158f9f79ff1afce97ac419f/Documentation/installation/deployNext.md).
+- [Repository README](https://github.com/Lamb-Project/lamb/blob/ab4dafa4f6c6b51b5158f9f79ff1afce97ac419f/README.md).
 
-Some deployment documents retain the name **LAMB NEXT**. Use the selected revision's files and configuration rather than treating that name as a different release. The general installation guide's default branch is not a substitute for selecting the 0.8 candidate explicitly.
+Some documents use **LAMB NEXT** for this deployment. Follow the files in the selected tag.
 
 ## 2. Prepare the environment
 
@@ -31,6 +31,8 @@ A local Docker setup and a production service have different requirements. A stu
 Use that revision's environment template and deployment instructions. Set the intended model and embedding services explicitly. A working web page does not establish that model access, retrieval or the LMS connection is ready.
 
 For an existing installation, back up the persistent data and rehearse the upgrade on a separate copy. Confirm a restore before changing the service used by teachers or students.
+
+**Next step** · [Set up your first organization](/en/guides/0.8/first-administration/) (0.8) · [0.9](/en/guides/0.9/first-administration/). Once the services are running, give the school its own administrator and test a teacher account.
 
 ## 4. Verify a small teaching workflow
 

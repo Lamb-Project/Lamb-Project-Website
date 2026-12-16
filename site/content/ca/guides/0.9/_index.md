@@ -1,6 +1,6 @@
 ---
 title: "Guies de LAMB 0.9"
-description: "Guies del que afegeix LAMB 0.9. Els codis de creador, que donen el compte de LAMB Creator als docents que arriben des de l’LMS, i els filtres del prompt, que donen a cada conversa els seus propis valors."
+description: "Crea i prova un tutor, fes servir el xat natiu, organitza un taller en equip, revisa un PDF i configura LAMB per al centre."
 translationKey: v09-guides
 weight: 2
 cascade:
@@ -8,14 +8,28 @@ cascade:
     documentationVersion: "0.9"
 ---
 
-Aquestes guies cobreixen el que afegeix **LAMB 0.9**. La 0.9 és una versió candidata: és a la branca de desenvolupament i no s’ha etiquetat.
+**Versió candidata · 16 de desembre de 2026.** Aquestes guies corresponen a [la versió amb xat natiu](https://github.com/Lamb-Project/lamb/commit/d6c85bdf54a0f55811dae7ba26eebc3315758cd5) de `dev`. Si l’alumnat encara entra a Open WebUI, comprova [la versió](/ca/guides/).
 
-Per a tota la resta, com ara crear, provar i publicar assistents, el coneixement, LAMB LEGATUS, Moodle i l’accés als models, les [guies de la 0.8](/ca/guides/0.8/) continuen sent la referència. On la 0.9 es comporta d’una altra manera, ho diuen les [notes de la versió 0.9](/ca/releases/0.9/).
+[Xat de l’alumnat](/ca/guides/0.9/student-chat/) · [Primer assistent](/ca/guides/0.9/first-assistant/) · [Lliurament d’un PDF](/ca/guides/0.9/supervised-assessment/#submit) · [Primera organització](/ca/guides/0.9/first-administration/)
 
-{{< guide-list >}}
+## Prepara la primera classe {#first}
 
-## La resta de la 0.9 {#the-rest-of-09}
+{{< guide-list min="1" max="60" >}}
 
-Les [notes de la versió 0.9](/ca/releases/0.9/) descriuen cada canvi, amb els motius i les notes d’actualització. LTI 1.3 per a les activitats de curs, el mode Auto de LAMB LEGATUS i l’anàlisi de l’activitat d’un assistent s’hi expliquen i encara no tenen guia pròpia en aquesta edició.
+## Col·labora i prepara variants dels exercicis {#design}
 
-[Totes les versions de la documentació →](/ca/guides/)
+{{< guide-list min="61" max="99" >}}
+
+## Avalua un lliurament {#assessment}
+
+{{< guide-list min="100" max="109" >}}
+
+## Configura LAMB i connecta el campus {#campus}
+
+{{< guide-list min="110" max="169" >}}
+
+## Sobre aquesta edició {#about}
+
+{{< guide-list min="170" >}}
+
+[Notes de la versió](/ca/releases/0.9/) · [Totes les versions](/ca/guides/)

@@ -7,6 +7,8 @@ weight: 1
 
 LAMBek ingurune bat ematen die irakasleei RAG ikaskuntza-laguntzaileak sortzeko, errubriketan oinarritutako aurre-ebaluazioa (PRE) prestatzeko, eta beren jarduerak aztertu eta hobetzeko, LAMB LEGATUSekin eta irakaslearen Moodle ikastaroekiko aukerako konexio batekin. Ikasleek instituzioaren LMStik atzitzen dituzte konfiguratutako tresnak, Moodle edo Canvas barne, LTI bidez. Laguntzaile bat web-interfaze batean presta dezakezu, aplikazio-koderik idatzi gabe.
 
+**0.9 aurrebista erabiltzen ari zara?** [Sortu tutore bat](/eu/guides/0.9/first-assistant/), [probatu](/eu/guides/0.9/testing/), [lan egin taldean](/eu/guides/0.9/teams/) edo [ebaluatu PDF bat](/eu/guides/0.9/supervised-assessment/). Ondorengo adibideek [0.8 edizioa](/eu/guides/0.8/) erakusten dute.
+
 ## Ikastaro-materialetatik sortutako RAG laguntzaileak {#rag-assistants-from-course-materials}
 
 Berreskurapenaz aberastutako sorkuntzak (RAG) hautatutako iturrietako pasarte esanguratsuak ematen dizkio laguntzaile bati, erantzuten duenean. Erabili zure ikastaroko irakurgaien, erreferentzia-dokumentuen edo irakaskuntza-materialen inguruko laguntzaile bat eraikitzeko.

@@ -41,7 +41,7 @@ Creator access is an authoring route. It does not by itself publish an assistant
 
 An institution can configure the LAMB activity tool in its LMS. The first instructor launch sets up the activity; subsequent instructor and learner launches open the corresponding view. A learner cannot complete the instructor's initial setup.
 
-The 0.8 candidate includes chat, file-evaluation and LLM-access activity modules. The options available to a teacher depend on the installation and its configuration. Use the exact instructions your administrator provides for the selected module.
+LAMB 0.8 includes chat, file-evaluation and LLM-access activity modules. The options available to a teacher depend on the installation and its configuration. Use the exact instructions your administrator provides for the selected module.
 
 - **Chat:** select the intended published assistants and review conversation-visibility settings.
 - **File evaluation:** check the task, submission requirements, rubric and instructor review before any grade is returned. **In LAMB 0.9** this activity is called **Supervised Assessment**.

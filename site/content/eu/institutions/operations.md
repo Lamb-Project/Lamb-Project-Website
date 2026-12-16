@@ -18,7 +18,7 @@ Ereduetarako sarbideak kostuak sor ditzake. Kontuan hartu sorkuntza, embeddinga 
 
 ## Erabili hautatutako berrikuspenaren jarraibideak {#use-instructions-for-the-selected-revision}
 
-Hasi [0.8 instalazio-gidarekin](/eu/guides/installation/), hedapen-erreferentzia finkoak eta pilotu-probaren sekuentzia ezagutzeko.
+`v0.8` bertsiorako erabili [0.8ko instalazio-gida](/eu/guides/0.8/installation/). 0.9rako jarraitu [txat integratua hedatzeko eta eguneratzeko gida](/eu/guides/0.9/installation/). Egiaztatu [erakundearen ezarpenak](/eu/guides/0.9/first-administration/) LMSan tresna gehitu aurretik.
 
 [LAMBen biltegi publikoak](https://github.com/Lamb-Project/lamb) tokiko eta ekoizpeneko hedapen-baliabideak ditu. Hautatu hedatu nahi duzun adarra edo etiketa (tag), eta erabili berrikuspen horren README fitxategia eta hedapen-jarraibideak. Ez nahastu lerro bateko dokumentazioa beste baten edukiontziekin.
 

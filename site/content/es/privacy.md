@@ -27,6 +27,8 @@ Algunos de estos puntos son ajustes del producto; otros son políticas instituci
 
 Cuando un asistente usa un proveedor de modelos externo, ese proveedor trata el contenido enviado en la petición. Lo mismo ocurre con las herramientas propias de los estudiantes en una actividad LLM access: sus peticiones pasan por la pasarela de la institución, que con la configuración que incluye LAMB registra la hora, el modelo y los tokens de cada petición, vinculados al estudiante, y no el texto ([la última milla de tu IA](/es/institutions/ai-governance/)). Esto puede incluir el mensaje del estudiante, el contexto de la conversación y pasajes relevantes de los materiales del curso. La preparación de documentos o la recuperación también pueden usar un servicio externo de embeddings. Las funciones de creación pueden tener su propia configuración de modelos.
 
+**Antes de activar 0.9 para una clase**, comprueba el modelo del asistente y el predeterminado de la organización que puede sustituirlo. Comprueba por separado los modelos de LEGATUS y de traducción. Los datos de [Moodle](/es/guides/0.9/moodle/) pueden incluir nombres. El texto de un [PDF entregado](/es/guides/0.9/supervised-assessment/#submit) puede incluir apellidos, documentos de identidad y teléfonos. Esta versión no los sustituye automáticamente por seudónimos. Usa servicios autorizados para esos datos.
+
 Ejecutar LAMB en tu propio servidor no convierte estos servicios externos en locales. Un despliegue con modelos locales debe tener en cuenta igualmente cada servicio que habilita.
 
 ## Quién puede leer las conversaciones {#who-can-read-conversations}

@@ -6,19 +6,19 @@ weight: 8
 aliases: [/guides/installation/]
 ---
 
-**Sistema-administratzaileentzat.** Hasi proba-ingurune isolatu batean. Edizio honek 0.8 hautagaia dokumentatzen du; ez du bertsio egonkorrik iragartzen, ezta zure instituzioaren hedapen-prozesua ordezten ere.
+**Sistema-administratzaileentzat.** Hasi proba-ingurune isolatu batean. Jarraibide hauek 0.8 bertsiorako dira. Txat integraturako, jarraitu [0.9 instalatzeko eta eguneratzeko gida](/eu/guides/0.9/installation/).
 
 ## 1. Hautatu exekutatuko duzun bertsioa {#1-select-the-version-you-will-run}
 
 Erabili [LAMB 0.8 iturburu-lerroa](https://github.com/Lamb-Project/lamb/tree/v0.8). Erregistratu hedatzen duzun berrikuspen zehatza eta erabili bere dokumentazioa. Ez nahastu beste adar bateko jarraibideak hautatutako edukiontziekin.
 
-Beheko erreferentziak edizio honetarako aztertutako hautagaiari lotuta daude, `ee28560e`:
+Erreferentzia hauek `v0.8` (`ab4dafa4`) bertsiora daramate.
 
-- [Docker bidezko instalazio-jarraibideak](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployLocal.md).
-- [Ekoizpeneko hedapena Hetzner Cloud-en](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/Documentation/installation/deployNext.md).
-- [Biltegiaren README fitxategia](https://github.com/Lamb-Project/lamb/blob/ee28560ead5aeb75a9b25395fe60a7fc8da1377a/README.md).
+- [Docker bidezko instalazio-jarraibideak](https://github.com/Lamb-Project/lamb/blob/ab4dafa4f6c6b51b5158f9f79ff1afce97ac419f/Documentation/installation/deployLocal.md).
+- [Ekoizpeneko hedapena Hetzner Cloud-en](https://github.com/Lamb-Project/lamb/blob/ab4dafa4f6c6b51b5158f9f79ff1afce97ac419f/Documentation/installation/deployNext.md).
+- [Biltegiaren README fitxategia](https://github.com/Lamb-Project/lamb/blob/ab4dafa4f6c6b51b5158f9f79ff1afce97ac419f/README.md).
 
-Hedapen-dokumentu batzuek **LAMB NEXT** izena gordetzen dute. Erabili hautatutako berrikuspenaren fitxategiak eta konfigurazioa, izen hori beste bertsio bat balitz bezala hartu gabe. Instalazio-gida orokorraren adar lehenetsiak ez du ordezten 0.8 hautagaia esplizituki hautatzea.
+Dokumentu batzuek **LAMB NEXT** izena erabiltzen dute hedapen honetarako. Jarraitu hautatutako etiketako fitxategiak.
 
 ## 2. Prestatu ingurunea {#2-prepare-the-environment}
 
@@ -31,6 +31,8 @@ Tokiko Docker konfigurazio batek eta ekoizpen-zerbitzu batek eskakizun desberdin
 Erabili berrikuspen horren ingurune-txantiloia eta hedapen-jarraibideak. Ezarri esplizituki aurreikusitako eredu- eta embedding-zerbitzuak. Web-orri batek funtzionatzeak ez du frogatzen ereduetarako sarbidea, berreskurapena edo LMSarekiko konexioa prest daudenik.
 
 Lehendik dagoen instalazio baterako, egin datu iraunkorren babeskopia eta entseatu bertsio-berritzea beste kopia batean. Egiaztatu leheneratze bat, irakasleek edo ikasleek erabiltzen duten zerbitzua aldatu aurretik.
+
+**Hurrengo urratsa** · [Konfiguratu lehen erakundea](/eu/guides/0.8/first-administration/) (0.8) · [0.9](/eu/guides/0.9/first-administration/). Zerbitzuak martxan daudenean, izendatu ikastetxeko administratzailea eta probatu irakasle baten kontua.
 
 ## 4. Egiaztatu irakaskuntza-lan-fluxu txiki bat {#4-verify-a-small-teaching-workflow}
 

@@ -27,6 +27,8 @@ Horietako batzuk produktuaren ezarpenak dira; beste batzuk instituzio-politikak 
 
 Laguntzaile batek kanpoko eredu-hornitzaile bat erabiltzen duenean, eskaera horretan bidalitako edukia hornitzaile horrek tratatzen du. Gauza bera gertatzen da LLM access jarduera bateko ikasleen tresna propioekin: haien eskaerak instituzioaren atebidetik igarotzen dira, eta atebideak, LAMBekin batera datorren konfigurazioarekin, eskaera bakoitzaren ordua, eredua eta tokenak erregistratzen ditu, ikaslearekin lotuta, eta ez testua ([zure AAren azken kilometroa](/eu/institutions/ai-governance/)). Eduki horrek ikaslearen mezua, elkarrizketaren testuingurua eta ikastaro-materialetako pasarte garrantzitsuak izan ditzake. Dokumentuak prestatzeko edo berreskuratzeko kanpoko embedding-zerbitzu bat ere erabil daiteke. Egiletza-funtzioek beren eredu-konfigurazioa izan dezakete.
 
+**Ikasgela batean 0.9 gaitu aurretik**, egiaztatu laguntzailearen eredua eta haren ordez erabil daitekeen erakundeko eredu lehenetsia. Begiratu bereizita LEGATUSen eta itzulpenen ereduak. [Moodleko](/eu/guides/0.9/moodle/) datuek izenak izan ditzakete. [Bidalitako PDF bateko](/eu/guides/0.9/supervised-assessment/#submit) testuak abizenak, nortasun-agirien zenbakiak eta telefono-zenbakiak izan ditzake. Bertsio honek ez ditu automatikoki ezizenez ordezkatzen. Erabili datu horietarako baimendutako zerbitzuak.
+
 LAMB zure zerbitzarian exekutatzeak ez ditu kanpoko zerbitzu horiek tokiko bihurtzen. Tokiko ereduak erabiltzen dituen hedapen batek ere kontuan hartu behar du gaitzen duen zerbitzu bakoitza.
 
 ## Nork irakur ditzakeen elkarrizketak {#who-can-read-conversations}

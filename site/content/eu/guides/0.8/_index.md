@@ -10,7 +10,7 @@ cascade:
 
 Hasi irakaskuntza-zeregin batetik. Gida hauek LAMB 0.8 bertsioa hartzen dute, laguntzaileak argitaratzeko eta Creator sarbiderako lehendik dauden bideak barne. Edizio honetan ez da lehendik dagoen sarbide-biderik zaharkitutzat jotzen. Gida batek LAMB LEGATUS azaltzen du, irakasleentzako agente integratua. Beste batek LAMB eta Moodle konektatzen ditu LTI 1.1 estandarraren eta Moodleren web-zerbitzu estandarren bidez, Moodle-pluginik gabe. Hirugarren batek ikasleei ereduetarako sarbide pertsonala ematen die, erakundearen eta irakaslearen arauen barruan.
 
-Edizio honek **LAMB 0.8 hautagaia** dokumentatzen du. Creator interfazearen pantaila-argazkiak LAMB 0.8 bertsiotik atera ziren 2026ko urriaren 17an; tresna-txantiloiaren irudiek instantzia horrekin duen konexioa erakusten dute, Moodleko irudiak kontu sintetikoak dituen Moodle 4.5 erakustaldi-gune batetik datoz, eta LLM access irudiak 2026ko urriaren 16ko 0.8 exekuzio automatizatu batetik. Egiaztatu zure instalazioaren bertsioa eta [pantaila-argazkiei buruzko oharrak](/eu/guides/0.8/screenshots/) kontrolak desberdinak direnean.
+Edizio honek **LAMB 0.8** (`v0.8`) dokumentatzen du. Creator interfazearen pantaila-argazkiak LAMB 0.8 bertsiotik atera ziren 2026ko urriaren 17an; tresna-txantiloiaren irudiek instantzia horrekin duen konexioa erakusten dute, Moodleko irudiak kontu sintetikoak dituen Moodle 4.5 erakustaldi-gune batetik datoz, eta LLM access irudiak 2026ko urriaren 16ko 0.8 exekuzio automatizatu batetik. Egiaztatu zure instalazioaren bertsioa eta [pantaila-argazkiei buruzko oharrak](/eu/guides/0.8/screenshots/) kontrolak desberdinak direnean.
 
 {{< guide-list >}}
 

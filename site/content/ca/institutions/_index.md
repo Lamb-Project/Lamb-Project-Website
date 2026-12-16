@@ -10,6 +10,8 @@ LAMB porta la IA generativa a l’entorn d’aprenentatge de la institució. Doc
 
 És **programari lliure amb llicència GNU GPL v3**, amb el codi font disponible per inspeccionar-lo, adaptar-lo i compartir-lo d’acord amb la llicència. LTI connecta les activitats amb plataformes LMS com Moodle i Canvas. El connector opcional de Moodle també dona a LAMB LEGATUS, l’agent per als docents, accés al contingut i l’activitat dels cursos que estiguin permesos, mitjançant serveis web estàndard i sense instal·lar cap plugin a Moodle.
 
+**Vols provar LAMB 0.9?** [Configura l’organització](/ca/guides/0.9/first-administration/), [tria l’enllaç de l’LMS](/ca/guides/0.9/lti/) i comprova [qui pot revisar les converses](/ca/guides/0.9/activity-analysis/).
+
 ## Tres maneres de començar {#three-ways-to-begin}
 
 Tria el pas següent que millor s’adapti al teu equip.

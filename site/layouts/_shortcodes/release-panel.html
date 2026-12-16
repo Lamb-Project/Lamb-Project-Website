@@ -1,1 +1,9 @@
-{{ $version := site.Data.documentation.current }}<div class="lamb-release"><div><strong>{{ T "exploreLamb" }} {{ $version }}</strong><p>{{ T "releaseText" }}</p></div><div class="lamb-release-links"><a href="{{ printf "guides/%s/" $version | relLangURL }}">{{ printf (T "browseGuides") $version }}</a><a href="{{ "releases/" | relLangURL }}">{{ T "whatsNewLink" }}</a></div></div>
+<div class="lamb-release">
+  <div><strong>{{ T "guidesVersions" }}</strong><p>{{ T "releaseText" }}</p></div>
+  <div class="lamb-release-links">
+    {{- range site.Data.documentation.versions }}
+    <a href="{{ .path | relLangURL }}">{{ printf (T "browseGuides") .label }}</a>
+    {{- end }}
+    <a href="{{ "releases/" | relLangURL }}">{{ T "whatsNewLink" }}</a>
+  </div>
+</div>

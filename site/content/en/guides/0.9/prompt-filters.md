@@ -2,7 +2,7 @@
 title: "Give each conversation its own values with prompt filters"
 description: "Write markers such as {{RANDOM:25-70}} in an assistant's instructions so that every conversation gets its own numbers: a different client, budget or exercise for each student, fixed for the whole conversation."
 translationKey: v09-prompt-filters
-weight: 2
+weight: 90
 ---
 
 **For teachers.** A prompt filter fills in values in an assistant's instructions when a conversation starts. With the filter that ships with LAMB 0.9, you write `{{RANDOM:25-70}}` in the system prompt and each new conversation gets its own whole number between 25 and 70. The number stays the same for the whole of that conversation.
@@ -36,7 +36,7 @@ The screenshots are real captures of the 0.9 release candidate with an invented 
 
 3. In **Prompt filters**, choose **Add random integers**. The filter appears in the list as **1. Random integers**, ticked.
 4. Choose **Preview sample**. The panel shows the instructions with one possible draw. The preview changes nothing: the instructions you wrote and real conversations stay as they are.
-5. Save the assistant (**Save Changes**, or **Create** for a new one).
+5. Save the assistant and open a new chat.
 
 {{< capture src="/images/guides/0.9/prompt-filters-editor.png" alt="Assistant editor in Advanced Mode: the system prompt of a bakery-owner role-play with three RANDOM markers, and on the right the Prompt filters panel with one Random integers filter and a sample where the markers became 4, 46 and 8" caption="The bakery owner to interview. The sample on the right is one possible draw. LAMB 0.9, invented data." >}}
 
@@ -70,11 +70,10 @@ The screenshots are real captures of the 0.9 release candidate with an invented 
   lamb assistant preview-filters 42
   ```
 
-## What it does not do yet {#limits}
+## Other filters and limits {#limits}
 
-- **Random whole numbers are the only filter** in 0.9. The list is built to hold other kinds later.
-- **You cannot see which values a student got.** No screen shows the values of a conversation.
-- **Two settings of the student chat must be off.** Temporary chats and a personal system prompt set by the student end in an error with assistants. Your administrator switches both permissions off in the student chat's administration ([release notes](/en/releases/0.9/#upgrade-notes)).
+- For a whole exercise, [choose a Notepad page](/en/guides/0.9/notepads/) by title, position or random draw. The activity dashboard records the page and revision.
+- A draw is fixed for one conversation. Two students can draw the same value. Avoid using it to allocate unique graded questions.
 - **Programs that call LAMB directly** must keep the conversation, or the settled instructions, from one message to the next ([release notes](/en/releases/0.9/#prompt-lifecycle)).
 
 **Expected result:** your assistant gives each new conversation its own values, the values stay the same within a conversation, and you have checked that every draw gives an acceptable case.

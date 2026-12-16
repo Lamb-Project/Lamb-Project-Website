@@ -15,17 +15,19 @@ El teu docent o la teva institució et proporciona l’enllaç a la teva activit
 
 No cal que creïs un compte a cap empresa d’IA per fer servir una activitat de LAMB. Hi entres des del teu curs.
 
+**Fas servir LAMB 0.9?** [Obre el xat del curs](/ca/guides/0.9/student-chat/), [lliura un PDF](/ca/guides/0.9/supervised-assessment/#submit) o [uneix-te a un equip](/ca/guides/0.9/teams/).
+
 ## Què vol oferir-te LAMB {#what-lamb-is-designed-to-give-you}
 
 LAMB es va dissenyar a partir del [Safe AI in Education Manifesto](/ca/safe-ai/) (Manifest per a una IA segura en l’educació), escrit per les persones que construeixen LAMB. Aquests són els punts que més t’afecten. Alguns depenen de com la teva institució fa funcionar LAMB, i ho indiquem quan és així.
 
-**El teu docent continua sent el responsable.** El docent configura l’assistent i decideix per a què serveix. Quan una IA ajuda a avaluar la teva feina en una activitat d’avaluació de fitxers, només proposa una qualificació. El teu docent posa la qualificació final, no veus res fins que el docent la publica, i aleshores veus la proposta de la IA i la qualificació del teu docent en dues línies separades. Un assistent de xat també et pot donar un retorn o una puntuació; pren-t’ho com a pràctica, no com la teva qualificació.
+**El docent decideix la nota.** En l’avaluació supervisada el model proposa una qualificació i uns comentaris. El docent revisa la proposta i publica el resultat. Una puntuació en un xat ordinari et serveix per practicar.
 
-**A partir de LAMB 0.8, se t’avisa quan el teu docent pot llegir els teus xats amb el teu nom.** Si el teu docent ha triat revisar les transcripcions dels xats, apareix un avís la primera vegada que obres l’activitat, abans que comenci el xat. Diu que els teus docents poden llegir el que escrius i les respostes de l’assistent, amb el teu nom. Entrar al xat vol dir que ho acceptes. Si no hi estàs d’acord, no hi entris i parla amb el teu docent. Fins i tot sense aquesta opció, el docent que ha creat l’assistent pot llegir les converses que s’hi han mantingut a les analítiques de LAMB, on els estudiants apareixen com a usuaris numerats i no pel seu nom. Alguna cosa que escriguis encara et pot identificar.
+**Comprova qui pot llegir el xat.** En les noves activitats de xat de LAMB 0.9, el professorat pot llegir les teves preguntes i les respostes. Llegeix l’avís per saber si també hi veu el teu nom d’usuari. A la 0.8 l’avís es refereix a la revisió amb noms. Alguns enllaços antics obren el xat directament. Si tens dubtes o no hi estàs d’acord, parla amb el docent abans d’escriure.
 
 **Pots saber què ha escrit la IA.** Cada resposta del xat apareix amb el nom de l’assistent. Les respostes de la IA poden ser incompletes o errònies, fins i tot quan semblen segures. Contrasta les afirmacions importants amb els materials del curs i pregunta al teu docent quan alguna cosa no estigui clara.
 
-**L’empresa d’IA no rep el teu nom a través dels teus xats.** LAMB no envia el teu nom ni el teu correu electrònic al servei de models amb els teus xats o lliuraments. Si el teu docent fa servir LAMB LEGATUS amb el seu curs de Moodle, la informació del curs que llegeix, com ara noms, missatges dels fòrums i qualificacions, sí que arriba al servei de models que ha triat la teva institució. El que escrius a la conversa, i el text de qualsevol fitxer que lliuris per a una avaluació amb IA, sí que arriba al model, inclòs qualsevol nom que hi hagi escrit. Si la teva institució executa el model ella mateixa, aquest text es queda a la teva institució; si fa servir un proveïdor extern, el proveïdor el rep amb el compte de la institució. Si el teu curs et dona una clau LLM personal, la pàgina d’accés t’explica què es registra abans que l’obtinguis.
+**Revisa el missatge i el PDF mateix.** El model pot rebre el teu nom, cognoms, telèfon o número de matrícula si apareixen al text que processa. Revisa la portada, les capçaleres i la signatura. Omet les dades personals que la tasca no demani, encara que el curs amagui el teu nom d’usuari.
 
 ## Qui pot veure el que escric? {#who-can-see-what-i-write}
 

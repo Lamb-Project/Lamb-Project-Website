@@ -2,7 +2,7 @@
 title: "Da a los docentes su cuenta con un código de creador"
 description: "Crea códigos de creador para tu organización y escribe el texto que leen los docentes. Como docente, introduce un código la primera vez que abres una actividad de LAMB desde el LMS y muévete entre la actividad y LAMB Creator."
 translationKey: v09-creator-codes
-weight: 1
+weight: 5
 ---
 
 **Para administradores de organización y docentes.** En LAMB 0.9, un docente que abre una actividad de LAMB desde el LMS y no tiene cuenta en LAMB Creator puede crearla en ese momento, con un **código de creador** de su institución. El administrador crea los códigos y los reparte. El docente escribe uno, una sola vez.
@@ -11,7 +11,7 @@ Las capturas son reales, de la versión candidata 0.9, con organizaciones, perso
 
 ## Antes de empezar {#before-you-start}
 
-- Tu institución usa **LAMB 0.9** y su LMS tiene la herramienta de actividades de LAMB. [Conecta LAMB y Moodle](/es/guides/0.8/moodle/) muestra la configuración con LTI 1.1; las [notas de la versión 0.9](/es/releases/0.9/#lti-13) tratan LTI 1.3.
+- Tu institución usa **LAMB 0.9** y su LMS tiene la herramienta de actividades de LAMB. [Conecta LAMB y Moodle](/es/guides/0.9/moodle/) muestra la configuración con LTI 1.1; las [notas de la versión 0.9](/es/releases/0.9/#lti-13) tratan LTI 1.3.
 - Los códigos son de una **organización**. La organización del sistema también puede tener códigos, lo que sirve a una instalación que no tiene ninguna otra. Una cuenta creada con uno de sus códigos es un usuario normal, no un administrador.
 - Los administradores necesitan el rol de administrador en esa organización. Los docentes necesitan el rol de profesor en el curso del LMS.
 
@@ -22,7 +22,7 @@ Un código solo sirve a una persona que el LMS presenta como docente, y solo en 
 1. Inicia sesión en LAMB Creator y abre **Admin Org → Settings → LTI Creator**. Baja hasta **Códigos de creador**.
 2. En **Nuevo código**, escribe una **Etiqueta**, por ejemplo el cuatrimestre o la facultad. La etiqueta es para ti: los docentes no la ven. Añade una **Fecha de caducidad**, un **Límite de usos**, las dos cosas o ninguna.
 
-   {{< capture src="/images/guides/0.9/creator-codes-admin-new.png" alt="La sección Creator codes de una organización que todavía no tiene códigos: el formulario New code con la etiqueta Autumn term 2026 y el límite de usos 30 y, debajo, el texto para docentes sin cuenta" caption="Un primer código para el cuatrimestre de otoño, para treinta docentes como máximo. Datos de demostración." details="#screenshots" >}}
+   {{< capture src="/en/guides/0.9/img/codes-form.png" alt="Formulario de código de Creator con etiqueta Field course y límite de 30 usos." caption="Cada docente obtiene su propia cuenta. Volver a entrar no consume otro uso." >}}
 
 3. Pulsa **Crear código**. LAMB muestra el código una sola vez: tres grupos de cuatro caracteres. Pulsa **Copiar**, pásalo a tus docentes y después pulsa **Ya lo he guardado**.
 4. A partir de ese momento, la lista muestra los cuatro últimos caracteres del código, su estado, cuántos docentes lo han usado y cuándo caduca. LAMB no conserva el código, así que no puede volver a mostrarlo. Si se pierde un código, crea otro.
@@ -51,12 +51,12 @@ Dónde aparece el texto depende de cómo esté conectado el LMS:
 
    {{< capture src="/images/guides/0.9/creator-codes-in-creator.png" alt="LAMB Creator, página Learning Assistants, para Robin Vale en Tutorial University: Engineering; una barra dice You came from the activity in Databases 101, con el botón Back to the activity" caption="Directamente en LAMB Creator, con el camino de vuelta a la actividad. Datos de demostración." details="#screenshots" >}}
 
-4. [Crea un asistente](/es/guides/0.8/first-assistant/) y publícalo. Una actividad con asistentes necesita al menos uno publicado.
-5. Pulsa **Volver a la actividad**. La página ofrece ahora los tipos de actividad que puedes crear en tu organización. Elige uno, marca los asistentes y guarda. [Conecta LAMB y Moodle](/es/guides/0.8/moodle/) recorre la página de configuración.
+4. [Crea un asistente](/es/guides/0.9/first-assistant/) y publícalo. Una actividad con asistentes necesita al menos uno publicado.
+5. Pulsa **Volver a la actividad**. La página ofrece ahora los tipos de actividad que puedes crear en tu organización. Elige uno, marca los asistentes y guarda. [Conecta LAMB y Moodle](/es/guides/0.9/moodle/) recorre la página de configuración.
 
    {{< capture src="/images/guides/0.9/creator-codes-activity.png" alt="LAMB Activity Setup del curso Databases 101: la organización Tutorial University: Engineering con un asistente publicado, el enlace Add an organization with a creator code, el botón Open LAMB Creator, un tipo de actividad, AI Chat Activity, y el asistente databases_tutor marcado" caption="De vuelta en la actividad, con un asistente publicado: se puede crear una actividad de chat. Datos de demostración." details="#screenshots" >}}
 
-La página muestra solo lo que puedes crear, y oculta el resto. Mientras no publiques un asistente, dice que todavía no se puede crear nada en la organización. **Supervised Assessment** (Evaluación supervisada; File Evaluation en LAMB 0.8) aparece cuando uno de tus asistentes publicados tiene una rúbrica. **LLM access** aparece cuando tu organización lo ha configurado y tu asignación deja margen.
+Las actividades dependen de la organización y de tus permisos. El chat usa asistentes publicados. [Evaluación supervisada](/es/guides/0.9/supervised-assessment/) necesita un evaluador con rúbrica. [Acceso a modelos](/es/guides/0.9/llm-access/) y [Taller de RAG en equipo](/es/guides/0.9/teams/#workshop) pueden ofrecerse sin un asistente publicado.
 
 El código se pide una sola vez. Desde entonces, abrir esta o cualquier otra actividad de LAMB desde el mismo LMS te lleva a la actividad.
 
@@ -116,10 +116,10 @@ Solo necesitas un código cuando LAMB no tiene ninguna cuenta tuya que venga del
 - No convierte a nadie en administrador. Un administrador del sistema puede promover una cuenta después.
 - No da una contraseña. Una cuenta que entra en LAMB con un correo y una contraseña es una cuenta aparte: se usa en la página de inicio de sesión de LAMB y no interviene en las actividades que se abren desde el LMS, aunque su correo sea el que envía el LMS.
 - No es la clave de registro de la organización, que pertenece al formulario de registro de la página de inicio de sesión de LAMB. Cada una se rechaza en el lugar de la otra.
-- Es independiente de la herramienta LTI Creator de la organización, descrita en "Acceso de los docentes a Creator" de [Elige tu vía de entrada desde el LMS](/es/guides/0.8/lti/). Esa herramienta da una cuenta a quien la abre desde el LMS; un código de creador sirve a los docentes que llegan a través de una actividad.
+- El [enlace específico de Creator](/es/guides/0.9/lti/) abre el espacio docente. Las invitaciones de equipo y los códigos de clase dan acceso a [un equipo](/es/guides/0.9/teams/).
 
 **Resultado esperado:** como administrador, tienes un código activo, sabes cuántos docentes lo han usado, y los docentes sin código leen a quién pedirlo. Como docente, tienes una cuenta de LAMB Creator en tu organización, has creado y publicado un asistente y tu actividad está configurada, sin pedir a nadie que te cree la cuenta.
 
 ## Sobre las capturas {#screenshots}
 
-Las imágenes son capturas reales de LAMB 0.9 (etiqueta de versión `v0.9-dev.1`), tomadas el 15 de noviembre de 2026 en un despliegue de pruebas con la versión candidata. Las organizaciones, las personas, el curso y las direcciones son inventados, y los lanzamientos desde el LMS los firmó un script de pruebas igual que los firma un LMS. Ninguna imagen muestra un código de creador: el panel que muestra una vez un código nuevo no se fotografió. El asistente de la docente se creó y se publicó a través de la API de LAMB con su propia sesión.
+El formulario Field course se capturó el 16 de diciembre en `d6c85bdf`. Dos docentes de prueba usaron el mismo código y obtuvieron cuentas distintas. Las otras imágenes muestran la versión preliminar del 15 de noviembre. Algunas etiquetas han cambiado. Los datos son ficticios.

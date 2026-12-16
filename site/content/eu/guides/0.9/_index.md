@@ -1,6 +1,6 @@
 ---
 title: "LAMB 0.9 gidak"
-description: "LAMB 0.9 bertsioak gehitzen duenaren gidak. Sortzaile-kodeak, LMStik datozen irakasleei LAMB Creator kontua ematen dietenak, eta prompt-iragazkiak, elkarrizketa bakoitzari bere balioak ematen dizkiotenak."
+description: "Sortu eta probatu tutorea, erabili berezko txata, antolatu taldeko tailerra, berrikusi PDFa eta konfiguratu LAMB ikastetxerako."
 translationKey: v09-guides
 weight: 2
 cascade:
@@ -8,14 +8,28 @@ cascade:
     documentationVersion: "0.9"
 ---
 
-Gida hauek **LAMB 0.9** bertsioak gehitzen duena azaltzen dute. 0.9 hautagai-bertsioa da: garapen-adarrean dago eta ez da etiketatu.
+**Bertsio hautagaia · 2026ko abenduaren 16a.** Gida hauek `dev` adarreko [berezko txata duen bertsioari](https://github.com/Lamb-Project/lamb/commit/d6c85bdf54a0f55811dae7ba26eebc3315758cd5) dagozkio. Ikasleek oraindik Open WebUI irekitzen badute, egiaztatu [bertsioa](/eu/guides/).
 
-Gainerako guztirako, hala nola laguntzaileak sortu, probatu eta argitaratzeko, ezagutzarako, LAMB LEGATUSerako, Moodlerako eta ereduetarako sarbiderako, [0.8 bertsioko gidak](/eu/guides/0.8/) dira erreferentzia. 0.9 bertsioak beste era batera jokatzen duenean, [0.9 bertsioaren oharrek](/eu/releases/0.9/) esaten dute.
+[Ikasleen txata](/eu/guides/0.9/student-chat/) · [Lehen laguntzailea](/eu/guides/0.9/first-assistant/) · [PDF bat entregatu](/eu/guides/0.9/supervised-assessment/#submit) · [Lehen erakundea](/eu/guides/0.9/first-administration/)
 
-{{< guide-list >}}
+## Prestatu lehen eskola {#first}
 
-## 0.9 bertsioaren gainerakoa {#the-rest-of-09}
+{{< guide-list min="1" max="60" >}}
 
-[0.9 bertsioaren oharrek](/eu/releases/0.9/) aldaketa bakoitza deskribatzen dute, arrazoiekin eta eguneratze-oharrekin. Ikastaroko jardueretarako LTI 1.3, LAMB LEGATUSen Auto modua eta laguntzaile baten jardueraren analisia han azaltzen dira, eta oraindik ez dute gida propiorik edizio honetan.
+## Lan egin taldean eta prestatu ariketen aldaerak {#design}
 
-[Dokumentazioaren bertsio guztiak →](/eu/guides/)
+{{< guide-list min="61" max="99" >}}
+
+## Ebaluatu entrega bat {#assessment}
+
+{{< guide-list min="100" max="109" >}}
+
+## Konfiguratu LAMB eta konektatu plataforma {#campus}
+
+{{< guide-list min="110" max="169" >}}
+
+## Edizio honi buruz {#about}
+
+{{< guide-list min="170" >}}
+
+[Bertsioaren oharrak](/eu/releases/0.9/) · [Bertsio guztiak](/eu/guides/)

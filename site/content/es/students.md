@@ -15,17 +15,19 @@ Tu docente o tu institución te proporciona el enlace a tu actividad, normalment
 
 No necesitas crear una cuenta en ninguna empresa de IA para usar una actividad de LAMB. Entras a través de tu curso.
 
+**¿Usas LAMB 0.9?** [Abre el chat del curso](/es/guides/0.9/student-chat/), [entrega un PDF](/es/guides/0.9/supervised-assessment/#submit) o [únete a un equipo](/es/guides/0.9/teams/).
+
 ## Lo que LAMB está diseñado para darte {#what-lamb-is-designed-to-give-you}
 
 LAMB se diseñó en torno al [Safe AI in Education Manifesto](/es/safe-ai/) (Manifiesto para una IA Segura en la Educación), escrito por las personas que construyen LAMB. Estas son las partes que más te afectan. Algunas dependen de cómo opera LAMB tu institución, y lo indicamos donde es así.
 
-**Tu docente sigue siendo responsable.** El docente configura el asistente y decide para qué sirve. Cuando una IA ayuda a evaluar tu trabajo en una actividad de evaluación de archivos, solo propone una calificación. Tu docente fija la calificación final, no ves nada hasta que el docente la publica, y entonces ves la propuesta de la IA y la calificación de tu docente como dos líneas separadas. Un asistente de chat también puede darte comentarios o una puntuación; tómalo como práctica, no como tu calificación.
+**Tu docente decide la nota.** En la evaluación supervisada el modelo propone una calificación y unos comentarios. Tu docente revisa la propuesta y publica el resultado. Una puntuación en un chat normal sirve para practicar.
 
-**Desde LAMB 0.8, se te avisa cuando tu docente puede leer tus chats con tu nombre.** Si tu docente ha elegido revisar las transcripciones de los chats, aparece un aviso la primera vez que abres la actividad, antes de que empiece el chat. Dice que tus docentes pueden leer lo que escribes y las respuestas del asistente, con tu nombre. Entrar en el chat significa que lo aceptas. Si no estás de acuerdo, no entres y habla con tu docente. Incluso sin esa opción, el docente que creó el asistente puede leer las conversaciones mantenidas con él en las analíticas de LAMB, donde los estudiantes aparecen como usuarios numerados y no por su nombre. Algo que escribas puede igualmente identificarte.
+**Comprueba quién puede leer el chat.** En las nuevas actividades de chat de LAMB 0.9, el profesorado puede leer tus preguntas y las respuestas. Lee el aviso para saber si también ve tu nombre de usuario. En 0.8 el aviso se refiere a la revisión con nombres. Algunos enlaces antiguos abren el chat directamente. Si tienes dudas o no estás de acuerdo, habla con tu docente antes de escribir.
 
 **Puedes saber qué ha escrito la IA.** Cada respuesta del chat aparece bajo el nombre del asistente. Las respuestas de la IA pueden ser incompletas o erróneas, aunque suenen seguras. Contrasta las afirmaciones importantes con los materiales del curso y pregunta a tu docente cuando algo no esté claro.
 
-**La empresa de IA no recibe tu nombre a partir de tus chats.** LAMB no envía tu nombre ni tu correo electrónico al servicio de modelos junto con tus chats o tus entregas. Si tu docente usa LAMB LEGATUS con su curso de Moodle, la información del curso que lee, como nombres, mensajes de los foros y calificaciones, sí llega al servicio de modelos que haya elegido tu institución. Lo que escribes en la conversación, y el texto de cualquier archivo que entregues para que lo evalúe la IA, sí llega al modelo, incluido cualquier nombre que aparezca escrito en él. Si tu institución ejecuta el modelo por su cuenta, ese texto se queda en tu institución; si usa un proveedor externo, el proveedor lo recibe a nombre de la cuenta de la institución. Si tu curso te da una clave LLM personal, la página de acceso te explica qué se registra antes de que la obtengas.
+**Revisa el mensaje y el propio PDF.** El modelo puede recibir tu nombre, apellidos, teléfono o número de matrícula si aparecen en el texto que procesa. Revisa la portada, los encabezados y la firma. Omite los datos personales que la tarea no exija, aunque el curso oculte tu nombre de usuario.
 
 ## ¿Quién puede ver lo que escribo? {#who-can-see-what-i-write}
 

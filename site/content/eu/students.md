@@ -15,17 +15,19 @@ Zure irakasleak edo instituzioak ematen dizu zure jarduerarako esteka, normalean
 
 Ez duzu AA enpresa batean konturik sortu behar LAMB jarduera bat erabiltzeko. Zure ikastarotik sartzen zara.
 
+**LAMB 0.9 erabiltzen duzu?** [Ireki ikastaroko txata](/eu/guides/0.9/student-chat/), [bidali PDF bat](/eu/guides/0.9/supervised-assessment/#submit) edo [sartu talde batean](/eu/guides/0.9/teams/).
+
 ## Zer emateko diseinatu den LAMB {#what-lamb-is-designed-to-give-you}
 
 LAMB [Safe AI in Education Manifesto](/eu/safe-ai/) (Hezkuntzan AA Segururako Manifestua) oinarri hartuta diseinatu zen; LAMB eraikitzen duten pertsonek idatzi zuten manifestua. Hauek dira zuri gehien dagozkizun atalak. Batzuk zure instituzioak LAMB nola kudeatzen duen araberakoak dira, eta hala denean esaten dugu.
 
-**Zure irakasleak jarraitzen du arduradun.** Irakasleak konfiguratzen du laguntzailea eta erabakitzen du zertarako den. AA batek zure lana ebaluatzen laguntzen duenean fitxategien ebaluazioko jarduera batean, kalifikazio bat proposatu besterik ez du egiten. Zure irakasleak ezartzen du azken kalifikazioa, ez duzu ezer ikusten irakasleak argitaratu arte, eta orduan AAren proposamena eta zure irakaslearen kalifikazioa ikusten dituzu, bi lerro bereizitan. Txat-laguntzaile batek ere atzeraelikadura edo puntuazio bat eman diezazuke; hartu hori praktika gisa, ez zure kalifikazio gisa.
+**Irakasleak erabakitzen du nota.** Gainbegiratutako ebaluazioan, ereduak nota eta iruzkinak proposatzen ditu. Irakasleak proposamena berrikusi eta emaitza argitaratzen du. Txat arrunt batean jasotako puntuazioak praktikatzeko balio du.
 
-**LAMB 0.8 bertsiotik aurrera, zure irakasleak zure txatak zure izenarekin irakur ditzakeenean, jakinarazi egiten zaizu.** Zure irakasleak txat-transkripzioak berrikustea aukeratu badu, ohar bat agertzen da jarduera irekitzen duzun lehen aldian, txata hasi aurretik. Oharrak dio zure irakasleek irakur ditzaketela zuk idazten duzuna eta laguntzailearen erantzunak, zure izenarekin. Txatean sartzeak esan nahi du hori onartzen duzula. Ados ez bazaude, ez sartu, eta hitz egin zure irakaslearekin. Aukera hori gabe ere, laguntzailea sortu zuen irakasleak harekin izandako elkarrizketak irakur ditzake LAMBen analitiketan, non ikasleak zenbakidun erabiltzaile gisa agertzen diren, ez izenez. Idazten duzun zerbaitek, hala ere, identifika zaitzake.
+**Begiratu nork irakur dezakeen txata.** LAMB 0.9ko ikastaroetako txat-jarduera berrietan, irakasleek zure galderak eta erantzunak irakur ditzakete. Irakurri oharra zure kontuko izena ere ikusten duten jakiteko. 0.8an oharrak izenekin egindako berrikuspena aipatzen du. Esteka zahar batzuek zuzenean irekitzen dute txata. Zalantzak badituzu edo ados ez bazaude, hitz egin irakaslearekin idatzi aurretik.
 
 **Bereiz dezakezu zer idatzi duen AAk.** Txateko erantzun bakoitza laguntzailearen izenpean agertzen da. AAren erantzunak osatugabeak edo okerrak izan daitezke, ziur dirudienean ere. Egiaztatu baieztapen garrantzitsuak zure ikastaroko materialekin, eta galdetu zure irakasleari zerbait argi ez dagoenean.
 
-**AA enpresak ez du zure izena jasotzen zure txatetatik.** LAMBek ez ditu zure izena edo helbide elektronikoa eredu-zerbitzura bidaltzen zure txatekin edo bidalketekin batera. Zure irakasleak LAMB LEGATUS bere Moodle ikastaroarekin erabiltzen badu, LAMB LEGATUSek irakurtzen duen ikastaroko informazioa (hala nola izenak, foroetako mezuak eta kalifikazioak) zure instituzioak aukeratutako eredu-zerbitzura iristen da. Elkarrizketan idazten duzuna, eta AA bidezko ebaluaziorako bidaltzen duzun edozein fitxategiren testua, eredura iristen dira, bertan idatzitako edozein izen barne. Zure instituzioak eredua berak exekutatzen badu, testu hori zure instituzioan geratzen da; kanpoko hornitzaile bat erabiltzen badu, hornitzaileak instituzioaren kontuaren bidez jasotzen du. Zure ikastaroak LLM gako pertsonal bat ematen badizu, sarbide-orriak azaltzen du zer erregistratzen den, hura hartu aurretik.
+**Begiratu mezua eta PDFa bera.** Ereduak zure izena, abizenak, telefono-zenbakia edo ikasle-zenbakia jaso ditzake prozesatzen duen testuan agertzen badira. Begiratu azala, goiburuak eta sinadura. Kendu lanerako behar ez diren datu pertsonalak, nahiz eta ikastaroak zure kontuko izena ezkutatu.
 
 ## Nork ikus dezake nik idazten dudana? {#who-can-see-what-i-write}
 

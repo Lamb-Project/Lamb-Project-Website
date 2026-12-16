@@ -19,7 +19,7 @@ Usa este sitio web para explicar LAMB y ayudar a una persona a encontrar el sigu
 
 ## Elige la versión de la documentación {#choose-the-documentation-version}
 
-Usa el [índice de versiones](/es/guides/) antes de dar instrucciones de procedimiento. La edición actual de la documentación es la 0.8, en `/es/guides/0.8/`. Las vías LTI existentes siguen dentro del alcance. Una guía histórica no implica que su funcionalidad esté obsoleta.
+Consulta el [índice de versiones](/es/guides/). Usa [0.8](/es/guides/0.8/) para la versión etiquetada y [0.9](/es/guides/0.9/) para la preliminar con chat integrado. Usa la misma edición para la instalación, los enlaces del curso y las capturas.
 
 ## Servicios y contacto {#services-and-contact}
 

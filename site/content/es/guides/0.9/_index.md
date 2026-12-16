@@ -1,6 +1,6 @@
 ---
 title: "Guías de LAMB 0.9"
-description: "Guías de lo que añade LAMB 0.9. Los códigos de creador, que dan su cuenta de LAMB Creator a los docentes que llegan desde el LMS, y los filtros del prompt, que dan a cada conversación sus propios valores."
+description: "Crea y prueba un tutor, usa el chat nativo, organiza un taller en equipo, revisa un PDF y configura LAMB para tu centro."
 translationKey: v09-guides
 weight: 2
 cascade:
@@ -8,14 +8,28 @@ cascade:
     documentationVersion: "0.9"
 ---
 
-Estas guías cubren lo que añade **LAMB 0.9**. La 0.9 es una versión candidata: está en la rama de desarrollo y no se ha etiquetado.
+**Versión candidata · 16 de diciembre de 2026.** Estas guías corresponden a [la versión con chat nativo](https://github.com/Lamb-Project/lamb/commit/d6c85bdf54a0f55811dae7ba26eebc3315758cd5) de `dev`. Si el alumnado aún entra en Open WebUI, consulta [tu versión](/es/guides/).
 
-Para todo lo demás, como crear, probar y publicar asistentes, el conocimiento, LAMB LEGATUS, Moodle y el acceso a modelos, las [guías de la 0.8](/es/guides/0.8/) siguen siendo la referencia. Donde la 0.9 se comporta de otra manera, lo dicen las [notas de la versión 0.9](/es/releases/0.9/).
+[Chat del alumnado](/es/guides/0.9/student-chat/) · [Primer asistente](/es/guides/0.9/first-assistant/) · [Entrega de un PDF](/es/guides/0.9/supervised-assessment/#submit) · [Primera organización](/es/guides/0.9/first-administration/)
 
-{{< guide-list >}}
+## Prepara tu primera clase {#first}
 
-## El resto de la 0.9 {#the-rest-of-09}
+{{< guide-list min="1" max="60" >}}
 
-Las [notas de la versión 0.9](/es/releases/0.9/) describen cada cambio, con sus motivos y las notas de actualización. LTI 1.3 para las actividades de curso, el modo Auto de LAMB LEGATUS y el análisis de la actividad de un asistente se explican allí y todavía no tienen guía propia en esta edición.
+## Colabora y prepara variantes de los ejercicios {#design}
 
-[Todas las versiones de la documentación →](/es/guides/)
+{{< guide-list min="61" max="99" >}}
+
+## Evalúa una entrega {#assessment}
+
+{{< guide-list min="100" max="109" >}}
+
+## Configura LAMB y conecta el campus {#campus}
+
+{{< guide-list min="110" max="169" >}}
+
+## Sobre esta edición {#about}
+
+{{< guide-list min="170" >}}
+
+[Notas de la versión](/es/releases/0.9/) · [Todas las versiones](/es/guides/)

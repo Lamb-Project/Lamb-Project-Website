@@ -2,7 +2,7 @@
 title: "Da a cada conversación sus propios valores con los filtros del prompt"
 description: "Escribe marcadores como {{RANDOM:25-70}} en las instrucciones de un asistente para que cada conversación reciba sus propios números: otro cliente, otro presupuesto u otro ejercicio para cada estudiante, fijo durante toda la conversación."
 translationKey: v09-prompt-filters
-weight: 2
+weight: 90
 ---
 
 **Para docentes.** Un filtro del prompt rellena valores en las instrucciones de un asistente cuando empieza una conversación. Con el filtro que incluye LAMB 0.9, escribes `{{RANDOM:25-70}}` en el prompt del sistema y cada conversación nueva recibe su propio número entero entre 25 y 70. El número se mantiene durante toda esa conversación.
@@ -36,7 +36,7 @@ Las capturas son reales, de la versión candidata 0.9, con una organización y u
 
 3. En **Filtros del prompt**, elige **Añadir enteros aleatorios**. El filtro aparece en la lista como **1. Enteros aleatorios**, marcado.
 4. Elige **Ver ejemplo**. El panel muestra las instrucciones con un sorteo posible. La vista previa no cambia nada: las instrucciones que escribiste y las conversaciones reales quedan igual.
-5. Guarda el asistente (**Guardar Cambios**, o el botón de creación si es nuevo).
+5. Guarda el asistente y abre un chat nuevo.
 
 {{< capture src="/images/guides/0.9/prompt-filters-editor.png" alt="Editor del asistente en Advanced Mode: el prompt del sistema de un juego de rol con la propietaria de una panadería, con tres marcadores RANDOM, y a la derecha el panel Prompt filters con un filtro Random integers y una muestra en la que los marcadores pasaron a 4, 46 y 8" caption="La propietaria de la panadería a la que entrevistar. La muestra de la derecha es un sorteo posible. LAMB 0.9, datos inventados." >}}
 
@@ -70,11 +70,10 @@ Las capturas son reales, de la versión candidata 0.9, con una organización y u
   lamb assistant preview-filters 42
   ```
 
-## Lo que todavía no hace {#limits}
+## Otros filtros y límites {#limits}
 
-- **Los números enteros aleatorios son el único filtro** en la 0.9. La lista está pensada para admitir otros tipos más adelante.
-- **No puedes ver qué valores le tocaron a un estudiante.** Ninguna pantalla muestra los valores de una conversación.
-- **Dos opciones del chat de los estudiantes deben estar desactivadas.** Los chats temporales y un prompt del sistema personal definido por el estudiante acaban en un error con los asistentes. Tu administrador desactiva los dos permisos en la administración del chat de los estudiantes ([notas de la versión](/es/releases/0.9/#upgrade-notes)).
+- Para un ejercicio completo, [elige una página del bloc de notas](/es/guides/0.9/notepads/) por título, posición o sorteo. El panel registra la página y su revisión.
+- El sorteo se fija para una conversación. Dos estudiantes pueden obtener el mismo valor. Evita usarlo para repartir preguntas evaluables únicas.
 - **Los programas que llaman directamente a LAMB** deben conservar la conversación, o las instrucciones ya fijadas, de un mensaje al siguiente ([notas de la versión](/es/releases/0.9/#prompt-lifecycle)).
 
 **Resultado esperado:** tu asistente da a cada conversación nueva sus propios valores, los valores se mantienen dentro de una conversación y has comprobado que cada sorteo da un caso aceptable.

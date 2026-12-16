@@ -1,27 +1,22 @@
 ---
-title: Guides and versions
-description: Choose the LAMB documentation that matches your installation.
+title: "Guides and versions"
+description: "Choose the documentation for your installation, then follow a teacher, student or administrator task."
 translationKey: guides
 weight: 4
 aliases: [/manual/]
 ---
 
-Choose the version used by your institution. Documentation starts with **LAMB 0.8** and covers the existing workflows as well as the new activity paths. The **LAMB 0.9** edition adds guides for what that release candidate introduces; for everything else it relies on the 0.8 guides.
+Check the version beside the LAMB logo in Creator. **0.9** includes student chat inside LAMB. **0.8** is the tagged release. The course links and screens can differ between versions.
 
 {{< documentation-versions >}}
 
-## Find your next task
+## Start with LAMB 0.9 {#find-your-next-task}
 
-- [Create your first assistant](/en/guides/0.8/first-assistant/).
-- [Add course materials](/en/guides/0.8/knowledge/) and [test responses](/en/guides/0.8/testing/).
-- [Choose an LMS entry path](/en/guides/0.8/lti/) and [publish for your course](/en/guides/0.8/publishing/).
-- [Build an educational tool](/en/guides/0.8/learning-tool/).
-- [Prepare a 0.8 installation](/en/guides/0.8/installation/).
-- With LAMB 0.9: [give teachers their account with a creator code](/en/guides/0.9/creator-codes/).
-- [Read what changed in 0.8 and in the 0.9 release candidate](/en/releases/).
+- **Teachers** · [Build a tutor](/en/guides/0.9/first-assistant/) · [Course materials](/en/guides/0.9/knowledge/) · [Tests](/en/guides/0.9/testing/) · [Publish](/en/guides/0.9/publishing/)
+- **Students** · [Course chat](/en/guides/0.9/student-chat/) · [Submit a PDF](/en/guides/0.9/supervised-assessment/#submit) · [Join a workshop](/en/guides/0.9/teams/#workshop)
+- **Assessment** · [Create a rubric](/en/guides/0.9/rubrics/) · [Supervised Assessment](/en/guides/0.9/supervised-assessment/)
+- **Administrators** · [Install or upgrade](/en/guides/0.9/installation/) · [First organization](/en/guides/0.9/first-administration/) · [LTI](/en/guides/0.9/lti/) · [Moodle](/en/guides/0.9/moodle/)
 
-## Earlier documentation
+## Using LAMB 0.8? {#earlier-documentation}
 
-There are no archived editions in this collection yet. The 0.8 guides are the current edition and stay at their version-specific addresses when a newer edition takes their place. An archived guide does not, by itself, mean that the feature it describes has been deprecated.
-
-The version label identifies the guide's scope. Availability still depends on your institution's installed revision and configuration. [Read the availability notes](/en/availability/).
+[All 0.8 guides](/en/guides/0.8/) · [First organization](/en/guides/0.8/first-administration/) · [First assistant](/en/guides/0.8/first-assistant/) · [Release notes](/en/releases/)
