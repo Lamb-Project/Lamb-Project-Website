@@ -1,35 +1,57 @@
 ---
-title: "Guies de LAMB 0.9"
-description: "Crea i prova un tutor, fes servir el xat natiu, organitza un taller en equip, revisa un PDF i configura LAMB per al centre."
+title: "Manual de LAMB 0.9"
+description: "Segueix una primera classe des dels apunts fins a la revisió, busca una tasca concreta o configura LAMB per al teu centre."
 translationKey: v09-guides
 weight: 2
+type: handbook
 cascade:
+  type: handbook
   params:
     documentationVersion: "0.9"
 ---
 
-**Versió candidata · 16 de desembre de 2026.** Aquestes guies corresponen a [la versió amb xat natiu](https://github.com/Lamb-Project/lamb/commit/d6c85bdf54a0f55811dae7ba26eebc3315758cd5) de `dev`. Si l’alumnat encara entra a Open WebUI, comprova [la versió](/ca/guides/).
+**[Comença la primera classe](/ca/guides/0.9/start-here/)** · [Índex general](#contents) · [Índex alfabètic](/ca/guides/0.9/topic-index/) · [Resolució de problemes](/ca/guides/0.9/troubleshooting/)
 
-[Xat de l’alumnat](/ca/guides/0.9/student-chat/) · [Primer assistent](/ca/guides/0.9/first-assistant/) · [Lliurament d’un PDF](/ca/guides/0.9/supervised-assessment/#submit) · [Primera organització](/ca/guides/0.9/first-administration/)
+Una estudiant recull aigua a les 10. Quan ha d’arribar la mostra al laboratori? Segueix els set primers capítols per crear un tutor que respongui a partir dels apunts i comprovar el resultat al curs. Per a una altra tasca, tria el teu perfil.
 
-## Prepara la primera classe {#first}
+{{< handbook-paths >}}
 
-{{< guide-list min="1" max="60" >}}
+**Versió preliminar 0.9** · [Revisió `d6c85bdf`](https://github.com/Lamb-Project/lamb/commit/d6c85bdf54a0f55811dae7ba26eebc3315758cd5) · 16 de desembre de 2026. Si l’alumnat fa servir el xat d’Open WebUI, consulta les [guies de la 0.8](/ca/guides/0.8/).
 
-## Col·labora i prepara variants dels exercicis {#design}
+## Índex general {#contents}
 
-{{< guide-list min="61" max="99" >}}
+{{< handbook-parts >}}
 
-## Avalua un lliurament {#assessment}
+## 1. Fes la primera classe {#first}
 
-{{< guide-list min="100" max="109" >}}
+{{< handbook-list "first" >}}
 
-## Configura LAMB i connecta el campus {#campus}
+## 2. Organitza els materials del curs {#sources}
 
-{{< guide-list min="110" max="169" >}}
+{{< handbook-list "sources" >}}
 
-## Sobre aquesta edició {#about}
+## 3. Dissenya exercicis i treballa amb LEGATUS {#design}
 
-{{< guide-list min="170" >}}
+{{< handbook-list "design" >}}
 
-[Notes de la versió](/ca/releases/0.9/) · [Totes les versions](/ca/guides/)
+## 4. Col·labora amb altres persones {#collaborate}
+
+{{< handbook-list "collaborate" >}}
+
+## 5. Avalua un lliurament {#assessment}
+
+{{< handbook-list "assessment" >}}
+
+## 6. Gestiona LAMB a la teva institució {#campus}
+
+{{< handbook-list "campus" >}}
+
+## 7. Connecta altres eines {#tools}
+
+{{< handbook-list "tools" >}}
+
+## 8. Resol problemes i consulta termes {#about}
+
+{{< handbook-list "about" >}}
+
+[Notes de versió](/ca/releases/0.9/) · [Totes les versions](/ca/guides/)

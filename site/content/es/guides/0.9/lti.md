@@ -2,7 +2,7 @@
 title: "Elige el enlace correcto para el campus virtual"
 description: "Registra una actividad de curso, un acceso docente a Creator o un asistente publicado mediante LTI 1.1 o 1.3."
 translationKey: v09-lti
-weight: 110
+weight: 270
 ---
 
 Para una clase nueva, empieza con la **actividad de curso**. Un docente la configura una vez. Cada estudiante usa el mismo enlace con su identidad del campus. Usa los demás enlaces cuando necesites sus destinos específicos.

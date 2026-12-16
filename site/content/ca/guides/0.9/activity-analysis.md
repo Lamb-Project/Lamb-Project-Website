@@ -2,7 +2,7 @@
 title: "Revisa una classe i comprova l’anàlisi"
 description: "Consulta el tauler del curs com a docent i, si ets propietari de l’assistent, verifica les evidències de l’informe de LEGATUS."
 translationKey: v09-activity-analysis
-weight: 60
+weight: 70
 ---
 
 ## Què veu el professorat del curs {#dashboard}

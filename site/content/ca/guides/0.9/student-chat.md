@@ -2,7 +2,7 @@
 title: "Fes servir el xat del curs com a estudiant"
 description: "Llegeix l’avís, fes una pregunta, adjunta un fitxer i recupera la conversa."
 translationKey: v09-student-chat
-weight: 50
+weight: 60
 ---
 
 ## Obre l’enllaç del curs {#enter}

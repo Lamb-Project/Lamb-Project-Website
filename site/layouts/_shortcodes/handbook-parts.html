@@ -1,0 +1,6 @@
+{{- $book := partialCached "handbook/book.html" .Page .Page.Language.Lang -}}
+<nav class="lamb-book-parts" aria-label="{{ T "manualContents" }}">
+  {{- range $book.parts }}
+    <a href="#{{ .id }}"><span>{{ printf "%02d" .number }}</span> {{ .name }}</a>
+  {{- end }}
+</nav>

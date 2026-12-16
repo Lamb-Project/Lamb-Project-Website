@@ -2,7 +2,7 @@
 title: "Pantaila-argazkiei buruz"
 description: "Egiaztatu adibideetako bertsioa, datak eta probaren baldintzak."
 translationKey: v09-screenshots
-weight: 180
+weight: 350
 ---
 
 ## Zer bertsio ageri da? {#build}

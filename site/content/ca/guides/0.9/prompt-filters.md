@@ -2,7 +2,7 @@
 title: "Dona a cada conversa els seus propis valors amb els filtres del prompt"
 description: "Escriu marcadors com {{RANDOM:25-70}} a les instruccions d’un assistent perquè cada conversa rebi els seus propis números: un altre client, un altre pressupost o un altre exercici per a cada estudiant, fix durant tota la conversa."
 translationKey: v09-prompt-filters
-weight: 90
+weight: 130
 ---
 
 **Per a docents.** Un filtre del prompt omple valors a les instruccions d’un assistent quan comença una conversa. Amb el filtre que inclou LAMB 0.9, escrius `{{RANDOM:25-70}}` al prompt del sistema i cada conversa nova rep el seu propi nombre enter entre 25 i 70. El nombre es manté durant tota aquella conversa.

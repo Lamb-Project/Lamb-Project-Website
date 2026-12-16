@@ -2,7 +2,7 @@
 title: "Erabili ikastaroko txata ikasle gisa"
 description: "Irakurri oharra, egin galdera bat, erantsi fitxategia eta aurkitu berriro elkarrizketa."
 translationKey: v09-student-chat
-weight: 50
+weight: 60
 ---
 
 ## Ireki ikastaroko esteka {#enter}

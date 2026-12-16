@@ -1,12 +1,15 @@
 # LAMB public reading index
 
-> LAMB is free software (GNU GPL v3) for institution-managed generative AI in the LMS. It supports RAG assistants, rubric-based pre-assessment (PRE), LAMB LEGATUS (an agent for teachers), a Moodle connection without a Moodle plugin, governed model access for students, evaluation tools and local or cloud inference. Official website in English, Spanish, Catalan and Basque, editorial update 2026-10-19.
+> LAMB is free software (GNU GPL v3) for institution-managed generative AI in the LMS. It supports RAG assistants, rubric-based pre-assessment (PRE), LAMB LEGATUS (an agent for teachers), a Moodle connection without a Moodle plugin, governed model access for students, evaluation tools and local or cloud inference. Official website in English, Spanish, Catalan and Basque, manual updated 2026-12-16.
 
 ## By user purpose
-- [Teaching](/en/teaching/): RAG, PRE, assistant evaluation, LAMB LEGATUS (the agent for teachers, a harness that asks before it acts) and the Moodle connection (LTI 1.1 activities and the optional connector; no Moodle plugin).
+- [Teaching](/en/teaching/): RAG, PRE, assistant evaluation, LAMB LEGATUS (the agent for teachers, which can read authorized information and request approval for changes) and the Moodle connection (LTI 1.1 activities and the optional connector; no Moodle plugin).
 - [Guides and versions](/en/guides/) lists the tagged 0.8 release and the native 0.9 preview. Match the user's installation before giving instructions.
 - [0.8 guides](/en/guides/0.8/): illustrated user tasks and expected results.
-- [0.9 guides](/en/guides/0.9/) cover the native preview at d6c85bdf. Start with [installation and migration](/en/guides/0.9/installation/) or [first administration](/en/guides/0.9/first-administration/).
+- The [0.9 manual](/en/guides/0.9/) covers the native preview at d6c85bdf. Use its [contents](/en/guides/0.9/#contents), [A–Z index](/en/guides/0.9/topic-index/) and [troubleshooting](/en/guides/0.9/troubleshooting/). Local editions are available in [Spanish](/es/guides/0.9/), [Catalan](/ca/guides/0.9/) and [Basque](/eu/guides/0.9/).
+- [Installation and migration](/en/guides/0.9/installation/), [first administration](/en/guides/0.9/first-administration/), [model and organization settings](/en/guides/0.9/org-settings/), [service log and usage](/en/guides/0.9/operations/).
+- [Files](/en/guides/0.9/files/), [libraries](/en/guides/0.9/libraries/), [PDF import and retrieval checks](/en/guides/0.9/managing-knowledge/) and [transcription](/en/guides/0.9/transcription/).
+- [Templates](/en/guides/0.9/templates/), [learning scenarios](/en/guides/0.9/scenarios/), [Moodle tasks](/en/guides/0.9/moodle-tasks/), [sharing](/en/guides/0.9/sharing/), [evaluator calibration](/en/guides/0.9/evaluator/) and the [command line](/en/guides/0.9/cli/).
 - [Build an assistant](/en/guides/0.9/first-assistant/), [connect sources](/en/guides/0.9/knowledge/), [test](/en/guides/0.9/testing/) and [publish](/en/guides/0.9/publishing/).
 - [Course chat](/en/guides/0.9/student-chat/), [activity analysis](/en/guides/0.9/activity-analysis/), [Teams](/en/guides/0.9/teams/) and [Notepads](/en/guides/0.9/notepads/).
 - [Rubrics](/en/guides/0.9/rubrics/) and [Supervised Assessment](/en/guides/0.9/supervised-assessment/) cover the PDF, human review and grade return.

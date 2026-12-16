@@ -2,7 +2,7 @@
 title: "Connect LAMB and Moodle"
 description: "Set up a course link and decide separately whether teachers can use Moodle data with LEGATUS."
 translationKey: v09-moodle
-weight: 120
+weight: 280
 ---
 
 Use Moodle’s standard external tool for courses. The optional connector gives LEGATUS access to a teacher’s Moodle account. An ordinary LTI activity works without that connector. Neither route requires a custom Moodle plugin.

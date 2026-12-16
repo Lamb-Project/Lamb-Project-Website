@@ -2,7 +2,7 @@
 title: "Publica un assistent i obre el curs"
 description: "Publica a Creator, configura l’activitat del campus virtual i comprova el mateix enllaç com a docent i com a estudiant."
 translationKey: v09-publishing
-weight: 40
+weight: 50
 ---
 
 ## 1. Deixa l’assistent disponible {#publish}

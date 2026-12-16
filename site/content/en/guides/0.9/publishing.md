@@ -2,7 +2,7 @@
 title: "Publish an assistant and open the course"
 description: "Publish in Creator, configure the LMS activity and check the same link as teacher and student."
 translationKey: v09-publishing
-weight: 40
+weight: 50
 ---
 
 ## 1. Make the assistant available {#publish}

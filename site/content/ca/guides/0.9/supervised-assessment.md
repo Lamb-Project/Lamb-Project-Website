@@ -2,7 +2,7 @@
 title: "Organitza una avaluació supervisada"
 description: "Recull un PDF des del curs, revisa la nota i els comentaris de l'assistent i envia la qualificació del docent al Moodle."
 translationKey: v09-supervised-assessment
-weight: 105
+weight: 220
 ---
 
 **Avanç del LAMB 0.9 · Professorat i alumnat.** L'estudiant lliura un PDF en una activitat del campus virtual. El docent decideix quan avaluar, quins comentaris fer i quan enviar la nota. La proposta del model queda en mans de l'equip docent.

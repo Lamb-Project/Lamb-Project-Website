@@ -2,7 +2,7 @@
 title: "Sobre les captures"
 description: "Comprova la versió, les dates i les condicions de les proves."
 translationKey: v09-screenshots
-weight: 180
+weight: 350
 ---
 
 ## Quina versió s’hi mostra? {#build}

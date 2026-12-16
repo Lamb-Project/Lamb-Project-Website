@@ -2,7 +2,7 @@
   <div><strong>{{ T "guidesVersions" }}</strong><p>{{ T "releaseText" }}</p></div>
   <div class="lamb-release-links">
     {{- range site.Data.documentation.versions }}
-    <a href="{{ .path | relLangURL }}">{{ printf (T "browseGuides") .label }}</a>
+    <a href="{{ .path | relLangURL }}">{{ if eq .path "guides/0.9/" }}{{ T "manualLabel" }} ↗{{ else }}{{ printf (T "browseGuides") .label }}{{ end }}</a>
     {{- end }}
     <a href="{{ "releases/" | relLangURL }}">{{ T "whatsNewLink" }}</a>
   </div>

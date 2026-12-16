@@ -2,7 +2,7 @@
 title: "Eman ikasleei ereduetarako sarbidea beren tresnetatik"
 description: "Ezarri ikasgelako aurrekontua, eman banakako gakoak eta bereizi sarbidea blokeatzea eta gakoa baliogabetzea."
 translationKey: v09-llm-access
-weight: 130
+weight: 290
 ---
 
 Ikasleek beren editorea erabiltzen duten programazio-praktiketarako, aukeratu ereduetarako sarbide-jarduera. Ikasle bakoitzak erakundearen pasabiderako gako pertsonala jasoko du. Aukerako pasabidea eta irakaslearentzako esleipena behar dira. Laguntzailerik argitaratu gabe konfigura dezakezu.

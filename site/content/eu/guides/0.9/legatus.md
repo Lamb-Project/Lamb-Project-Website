@@ -2,7 +2,7 @@
 title: "Lan egin LAMB LEGATUSekin"
 description: "Eskatu irakaskuntza-zeregin bat, berrikusi Auto moduko plana eta egiaztatu emaitza Creator aplikazioan."
 translationKey: v09-legatus
-weight: 80
+weight: 160
 ---
 
 ## Hasi galdera batekin {#start}

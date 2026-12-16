@@ -2,7 +2,7 @@
 title: "Trabaja con LAMB LEGATUS"
 description: "Pide una tarea docente, revisa un plan en modo Auto y comprueba el resultado en Creator."
 translationKey: v09-legatus
-weight: 80
+weight: 160
 ---
 
 ## Empieza con una pregunta {#start}

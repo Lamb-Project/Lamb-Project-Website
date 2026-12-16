@@ -2,7 +2,7 @@
 title: "Crea asistentes en equipo"
 description: "Invita a otro docente, comprueba los permisos y organiza un taller práctico de RAG para el alumnado."
 translationKey: v09-teams
-weight: 70
+weight: 190
 ---
 
 Un equipo pertenece a una organización, que aporta los modelos y asume el coste. Cada persona entra con su propia identidad. Crea un equipo aparte para el taller del alumnado y evitarás que los experimentos modifiquen los asistentes de tus cursos.

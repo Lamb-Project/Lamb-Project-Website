@@ -2,7 +2,7 @@
 title: "Sobre las capturas"
 description: "Comprueba la versión, las fechas y las condiciones de las pruebas."
 translationKey: v09-screenshots
-weight: 180
+weight: 350
 ---
 
 ## ¿Qué versión se muestra? {#build}

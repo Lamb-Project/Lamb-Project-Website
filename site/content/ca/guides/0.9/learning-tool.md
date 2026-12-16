@@ -2,7 +2,7 @@
 title: "Connecta una eina educativa a un assistent"
 description: "Limita una clau de l’API de Creator als assistents previstos, prova la connexió i comprova el llançament des del campus."
 translationKey: v09-learning-tool
-weight: 140
+weight: 310
 ---
 
 Per a un xat de curs, [publica l’assistent](/ca/guides/0.9/publishing/) i configura l’activitat. Segueix aquesta guia si crees una aplicació amb interfície pròpia, per exemple un tutor seguit d’un formulari de reflexió.

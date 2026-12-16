@@ -2,7 +2,7 @@
 title: "Prueba el asistente antes de publicarlo"
 description: "Guarda tres preguntas, revisa los fragmentos recuperados y anota qué hay que corregir."
 translationKey: v09-testing
-weight: 30
+weight: 40
 ---
 
 Abre [Field_tutor](/es/guides/0.9/first-assistant/) con la [nota de campo](/es/guides/0.9/knowledge/) vinculada. Prueba cada pregunta en un chat nuevo para que la respuesta anterior no dé la pista.

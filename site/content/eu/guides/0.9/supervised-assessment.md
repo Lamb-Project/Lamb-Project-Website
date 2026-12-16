@@ -2,7 +2,7 @@
 title: "Antolatu ebaluazio gainbegiratua"
 description: "Jaso PDFa ikastarotik, berrikusi laguntzailearen nota eta iruzkinak, eta bidali irakaslearen kalifikazioa Moodlera."
 translationKey: v09-supervised-assessment
-weight: 105
+weight: 220
 ---
 
 **LAMB 0.9ren aurrebista · Irakasle eta ikasleentzat.** Ikasleak PDF bat entregatzen du campus birtualeko jarduera batean. Irakasleak erabakitzen du noiz ebaluatu, zer iruzkin egin eta noiz bidali nota. Irakasle-taldeak bakarrik ikus dezake ereduaren proposamena.

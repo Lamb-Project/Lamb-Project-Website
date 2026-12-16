@@ -2,7 +2,7 @@
 title: "Prepara una rúbrica per a una avaluació supervisada"
 description: "Defineix dos criteris, comprova una nota a mà i vincula la rúbrica a l'assistent que revisarà el PDF."
 translationKey: v09-rubrics
-weight: 100
+weight: 200
 ---
 
 **Avanç del LAMB 0.9 · Professorat.** En aquest exercici l'alumnat executa un tokenitzador i lliura l'ordre, el resultat i una explicació del recompte de tokens. Un informe que només mostra el resultat es mereix una part dels punts. Decideix quants abans de configurar l'assistent.

@@ -2,7 +2,7 @@
 title: "Create your first learning assistant"
 description: "Build a fieldwork tutor, choose who manages its model and check what it does before a student uses it."
 translationKey: v09-first-assistant
-weight: 10
+weight: 30
 ---
 
 A student collects water at 10 am. When must the sample reach the lab? Build an assistant that helps the student work it out using the course notes.

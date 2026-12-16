@@ -2,7 +2,7 @@
 title: "Argitaratu laguntzailea eta ireki ikastaroa"
 description: "Argitaratu Creator aplikazioan, konfiguratu ikastaroko jarduera eta egiaztatu esteka bera irakasle eta ikasle gisa."
 translationKey: v09-publishing
-weight: 40
+weight: 50
 ---
 
 ## 1. Jarri laguntzailea erabilgarri {#publish}

@@ -2,7 +2,7 @@
 title: "Sortu laguntzaileak taldean"
 description: "Gonbidatu beste irakasle bat, egiaztatu baimenak eta antolatu RAG tailer praktikoa ikasleentzat."
 translationKey: v09-teams
-weight: 70
+weight: 190
 ---
 
 Taldea erakunde bati dagokio. Erakundeak ereduak eskaintzen ditu eta erabilera ordaintzen du. Bakoitza bere identitatearekin sartzen da. Sortu aparteko talde bat ikasleen tailerrerako, esperimentuek eskoletan erabiltzen dituzun laguntzaileak alda ez ditzaten.

@@ -2,7 +2,7 @@
 title: "Crea tu primer asistente de aprendizaje"
 description: "Prepara un tutor para una salida de campo, elige quién gestiona el modelo y pruébalo antes de llevarlo al aula."
 translationKey: v09-first-assistant
-weight: 10
+weight: 30
 ---
 
 Una alumna recoge agua a las 10. ¿A qué hora debe llegar la muestra al laboratorio? Crea un asistente que la ayude a deducirlo a partir de los apuntes.

@@ -1,0 +1,13 @@
+{{- $book := partialCached "handbook/book.html" .Page .Page.Language.Lang -}}
+{{- $part := .Get 0 -}}
+{{- $group := index (where $book.parts "id" $part) 0 -}}
+<ol class="lamb-guide-list lamb-book-list" start="{{ (index $group.chapters 0).number }}">
+  {{- range $group.chapters }}
+    <li><a href="{{ .page.RelPermalink }}">
+      <span class="lamb-book-number">{{ printf "%02d" .number }}</span>
+      <span><strong>{{ .page.Title }}</strong><span>{{ .page.Description }}</span></span>
+      <span aria-hidden="true">→</span>
+    </a></li>
+  {{- end }}
+</ol>
+<a class="lamb-book-up" href="#contents">↑ {{ T "manualTop" }}</a>

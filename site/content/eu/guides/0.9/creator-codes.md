@@ -2,7 +2,7 @@
 title: "Eman irakasleei beren kontua sortzaile-kode batekin"
 description: "Sortu sortzaile-kodeak zure erakunderako eta idatzi irakasleek irakurtzen duten testua. Irakasle gisa, sartu kode bat LAMB jarduera bat LMStik lehen aldiz irekitzean, eta mugitu jardueraren eta LAMB Creatorren artean."
 translationKey: v09-creator-codes
-weight: 5
+weight: 250
 ---
 
 **Erakundeko administratzaileentzat eta irakasleentzat.** LAMB 0.9 bertsioan, LAMB jarduera bat LMStik irekitzen duen eta LAMB Creatorren konturik ez duen irakasleak une horretan bertan sor dezake kontua, bere erakundearen **sortzaile-kode** batekin. Administratzaileak kodeak sortzen eta banatzen ditu. Irakasleak bat idazten du, behin bakarrik.

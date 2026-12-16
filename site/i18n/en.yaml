@@ -25,7 +25,7 @@ mascotCredit: Mascot and logo designed without AI by
 openFullSize: 'Open full-size screenshot:'
 privacyControl: Privacy & control
 readingIndex: Public reading index
-releaseText: 0.9 adds native course chat, Teams and Supervised Assessment. Choose the guide for your installation.
+releaseText: Follow a first lesson in the 0.9 manual or choose the 0.8 guides for the tagged release.
 reviewEdition: Review copy
 officialEdition: Documentation
 safeAI: Safe AI principles
@@ -42,3 +42,33 @@ previousVersion: Previous version
 nextVersion: Next version
 allReleaseNotes: All release notes
 whatsNewLink: "What's new in each version ↗"
+
+# Native 0.9 manual
+manualContents: "Table of contents"
+manualIndex: "A–Z index"
+manualOpen: "Browse the manual"
+manualLabel: "LAMB 0.9 manual"
+manualPart: "Part"
+manualNext: "Next"
+manualPrevious: "Previous"
+manualRelated: "Related how-tos"
+manualHere: "On this page"
+manualStart: "Start here"
+manualRoles: "Find a task"
+manualChapter: "Chapter %d of %d"
+manualTop: "Back to the contents"
+manualFirst: "Start the first lesson"
+manualSections: "Sections"
+manualRoleTeach: "I teach"
+manualRoleLearn: "I study"
+manualRoleAdmin: "I administer LAMB"
+manualRoleBuilder: "I develop tools"
+manualTools: "Quick links"
+manualGroup_first: "Teach your first lesson"
+manualGroup_sources: "Organize course materials"
+manualGroup_design: "Design exercises and work with LEGATUS"
+manualGroup_collaborate: "Work with others"
+manualGroup_assessment: "Assess a submission"
+manualGroup_campus: "Run LAMB at your institution"
+manualGroup_tools: "Connect other tools"
+manualGroup_about: "Solve problems and look up terms"

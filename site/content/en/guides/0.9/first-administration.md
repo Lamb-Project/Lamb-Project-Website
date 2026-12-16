@@ -2,7 +2,7 @@
 title: "Set up your first organization"
 description: "Sign in as the site administrator, appoint the person who will run the school, connect a model and test a course with two different accounts."
 translationKey: v09-first-administration
-weight: 160
+weight: 240
 ---
 
 **LAMB 0.9 preview · system and organization administrators.** Start here after installation. The example uses Campus Nord and a test course. If you run [0.8, use its instructions](/en/guides/0.8/first-administration/).

@@ -2,7 +2,7 @@
 title: "Berrikusi ikasgela eta egiaztatu analisia"
 description: "Ikusi ikastaroko kontrol-panela irakasle gisa eta, laguntzailearen jabea bazara, egiaztatu LEGATUSen txostenaren ebidentziak."
 translationKey: v09-activity-analysis
-weight: 60
+weight: 70
 ---
 
 ## Zer ikus dezakete ikastaroko irakasleek? {#dashboard}

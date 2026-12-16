@@ -2,7 +2,7 @@
 title: "Da a los docentes su cuenta con un código de creador"
 description: "Crea códigos de creador para tu organización y escribe el texto que leen los docentes. Como docente, introduce un código la primera vez que abres una actividad de LAMB desde el LMS y muévete entre la actividad y LAMB Creator."
 translationKey: v09-creator-codes
-weight: 5
+weight: 250
 ---
 
 **Para administradores de organización y docentes.** En LAMB 0.9, un docente que abre una actividad de LAMB desde el LMS y no tiene cuenta en LAMB Creator puede crearla en ese momento, con un **código de creador** de su institución. El administrador crea los códigos y los reparte. El docente escribe uno, una sola vez.

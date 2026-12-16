@@ -2,7 +2,7 @@
 title: "Konektatu ikaskuntza-tresna laguntzaile bati"
 description: "Mugatu Creator APIaren gakoa nahi dituzun laguntzaileetara, probatu konexioa eta egiaztatu plataformatik abiarazten dela."
 translationKey: v09-learning-tool
-weight: 140
+weight: 310
 ---
 
 Ikastaroko txat arrunt baterako, [argitaratu laguntzailea](/eu/guides/0.9/publishing/) eta konfiguratu jarduera. Jarraitu gida honi interfaze propioa duen aplikazio bat sortzeko, adibidez tutore bat eta ondoren hausnarketa-inprimaki bat.

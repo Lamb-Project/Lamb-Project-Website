@@ -2,7 +2,7 @@
 title: "Configura tu primera organización"
 description: "Entra en la administración del sitio, elige a la persona que gestionará el centro, conecta un modelo y prueba el curso con dos cuentas distintas."
 translationKey: v09-first-administration
-weight: 160
+weight: 240
 ---
 
 **Avance de LAMB 0.9 · Administración del sitio y del centro.** Después de la instalación, sigue el ejemplo del Campus Nord con un curso de prueba. Si usas [0.8, consulta su guía](/es/guides/0.8/first-administration/).

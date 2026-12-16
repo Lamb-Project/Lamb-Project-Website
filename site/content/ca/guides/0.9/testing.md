@@ -2,7 +2,7 @@
 title: "Prova l’assistent abans de publicar-lo"
 description: "Desa tres preguntes, revisa els fragments recuperats i anota què cal corregir."
 translationKey: v09-testing
-weight: 30
+weight: 40
 ---
 
 Obre [Field_tutor](/ca/guides/0.9/first-assistant/) amb la [nota de camp](/ca/guides/0.9/knowledge/) vinculada. Prova cada pregunta en un xat nou perquè la resposta anterior no doni la pista.

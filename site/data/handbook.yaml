@@ -1,0 +1,88 @@
+# The order here determines all three navigation views. Related links point to stable heading IDs.
+parts:
+  - id: first
+    chapters:
+      - slug: start-here
+        related: ["creator-codes#enter-the-code", "first-assistant#create", "student-chat#enter"]
+      - slug: knowledge
+        related: ["files#choose", "managing-knowledge#update", "first-assistant#create"]
+      - slug: first-assistant
+        related: ["templates#placeholders", "org-settings#models", "testing#questions"]
+      - slug: testing
+        related: ["knowledge#query", "activity-analysis#report", "troubleshooting#answers"]
+      - slug: publishing
+        related: ["sharing#compare", "lti#routes", "moodle#check"]
+      - slug: student-chat
+        related: ["supervised-assessment#submit", "teams#workshop", "troubleshooting#entry"]
+      - slug: activity-analysis
+        related: ["student-chat#return", "legatus#plan", "moodle-tasks#evidence"]
+  - id: sources
+    chapters:
+      - slug: files
+        related: ["first-assistant#model", "knowledge#ingest", "transcription#export"]
+      - slug: managing-knowledge
+        related: ["libraries#use", "testing#repeat", "teams#roles"]
+      - slug: libraries
+        related: ["managing-knowledge#update", "knowledge#query", "org-settings#tools"]
+      - slug: transcription
+        related: ["files#manage", "knowledge#ingest", "org-settings#tools"]
+  - id: design
+    chapters:
+      - slug: templates
+        related: ["first-assistant#create", "prompt-filters#add", "scenarios#plan"]
+      - slug: prompt-filters
+        related: ["notepads#draw", "templates#placeholders", "testing#repeat"]
+      - slug: notepads
+        related: ["prompt-filters#rules", "activity-analysis#dashboard", "teams#roles"]
+      - slug: scenarios
+        related: ["legatus#start", "testing#questions", "activity-analysis#report"]
+      - slug: legatus
+        related: ["moodle-tasks#plan", "scenarios#plan", "evaluator#policy"]
+      - slug: moodle-tasks
+        related: ["moodle#connector", "managing-knowledge#sources", "legatus#data"]
+  - id: collaborate
+    chapters:
+      - slug: sharing
+        related: ["teams#roles", "publishing#publish", "creator-codes#several-organizations"]
+      - slug: teams
+        related: ["sharing#compare", "knowledge#query", "org-settings#tools"]
+  - id: assessment
+    chapters:
+      - slug: rubrics
+        related: ["evaluator#calibrate", "supervised-assessment#setup", "templates#placeholders"]
+      - slug: evaluator
+        related: ["rubrics#score", "supervised-assessment#review", "testing#save"]
+      - slug: supervised-assessment
+        related: ["rubrics#select", "evaluator#calibrate", "moodle#grade-return"]
+  - id: campus
+    chapters:
+      - slug: installation
+        related: ["first-administration#sign-in", "operations#upgrade", "lti#register"]
+      - slug: first-administration
+        related: ["org-settings#models", "creator-codes#create-a-code", "installation#upgrade"]
+      - slug: creator-codes
+        related: ["first-administration#teachers", "teams#workshop", "lti#routes"]
+      - slug: org-settings
+        related: ["legatus#data", "llm-access#teacher", "operations#usage"]
+      - slug: lti
+        related: ["first-administration#activity", "moodle#activity", "publishing#setup"]
+      - slug: moodle
+        related: ["lti#register", "moodle-tasks#plan", "supervised-assessment#return"]
+      - slug: llm-access
+        related: ["org-settings#models", "operations#usage", "learning-tool#key"]
+      - slug: operations
+        related: ["installation#upgrade", "org-settings#tools", "troubleshooting#support"]
+  - id: tools
+    chapters:
+      - slug: learning-tool
+        related: ["llm-access#learner", "cli#choose", "lti#routes"]
+      - slug: cli
+        related: ["learning-tool#verify", "testing#repeat", "templates#reuse"]
+  - id: about
+    chapters:
+      - slug: troubleshooting
+        related: ["student-chat#enter", "supervised-assessment#help", "operations#log"]
+      - slug: topic-index
+        related: ["start-here#roles", "troubleshooting#support", "screenshots#build"]
+      - slug: screenshots
+        related: ["testing#questions", "installation#fresh", "start-here#roles"]

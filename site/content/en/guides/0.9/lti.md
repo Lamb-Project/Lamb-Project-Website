@@ -2,7 +2,7 @@
 title: "Choose the right LMS link"
 description: "Register a course activity, a staff link to Creator or one published assistant with LTI 1.1 or 1.3."
 translationKey: v09-lti
-weight: 110
+weight: 270
 ---
 
 For a new class, start with the **course activity**. A teacher configures it once. Each student uses the same link with their own LMS identity. Use the other links only when you want the destination they open.

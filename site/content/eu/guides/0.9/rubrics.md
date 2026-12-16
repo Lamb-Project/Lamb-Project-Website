@@ -2,7 +2,7 @@
 title: "Prestatu errubrika bat ebaluazio gainbegiraturako"
 description: "Zehaztu bi irizpide, egiaztatu nota bat eskuz eta lotu errubrika PDFa berrikusiko duen laguntzaileari."
 translationKey: v09-rubrics
-weight: 100
+weight: 200
 ---
 
 **LAMB 0.9ren aurrebista · Irakasleentzat.** Ariketa honetan ikasleek tokenizatzaile bat exekutatu eta hiru gauza entregatuko dituzte, komandoa, emaitza eta token kopuruaren azalpena. Emaitza bakarrik erakusten duen txostenak puntuen zati bat merezi du. Erabaki zenbat, laguntzailea konfiguratu aurretik.

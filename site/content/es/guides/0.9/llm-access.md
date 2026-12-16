@@ -2,7 +2,7 @@
 title: "Da acceso a modelos desde las herramientas del alumnado"
 description: "Define el presupuesto de la clase, entrega claves individuales y distingue entre bloquear el acceso y revocar una clave."
 translationKey: v09-llm-access
-weight: 130
+weight: 290
 ---
 
 Para una práctica de programación con el editor de cada estudiante, elige la actividad de acceso a modelos. Cada participante obtiene una clave personal de la pasarela de la institución. Requiere la pasarela opcional y una asignación para el docente. Puedes configurarla sin publicar un asistente.

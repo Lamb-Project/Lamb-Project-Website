@@ -2,7 +2,7 @@
 title: "Konektatu LAMB eta Moodle"
 description: "Konfiguratu ikastaroko esteka eta erabaki bereizita irakasleek Moodleko datuak LEGATUSekin erabil ditzaketen."
 translationKey: v09-moodle
-weight: 120
+weight: 280
 ---
 
 Erabili Moodleko kanpoko tresna estandarra ikastarorako. Aukerako konektoreak irakaslearen Moodle kontua erabiltzeko aukera ematen dio LEGATUSi. LTI jarduerak konektorerik gabe funtzionatzen du. Ez da aparteko pluginik instalatu behar Moodlen.

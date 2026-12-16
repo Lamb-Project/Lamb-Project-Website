@@ -2,7 +2,7 @@
 title: "Connecta LAMB i Moodle"
 description: "Configura l’enllaç del curs i decideix per separat si el professorat pot fer servir dades de Moodle amb LEGATUS."
 translationKey: v09-moodle
-weight: 120
+weight: 280
 ---
 
 Per al curs fes servir l’eina externa estàndard de Moodle. El connector opcional permet a LEGATUS accedir al compte de Moodle del docent. Una activitat LTI funciona sense connector. Cap de les dues vies requereix instal·lar cap connector propi a Moodle.

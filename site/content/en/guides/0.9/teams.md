@@ -2,7 +2,7 @@
 title: "Build assistants together in a Team"
 description: "Invite a colleague, check permissions and run a practical RAG workshop for students."
 translationKey: v09-teams
-weight: 70
+weight: 190
 ---
 
 A Team belongs to one organization. The organization provides the models and pays for usage. Each person enters with their own identity. Choose a separate Team for a student workshop so that experiments cannot change your teaching assistants.

@@ -2,7 +2,7 @@
 title: "Usa el chat del curso como estudiante"
 description: "Lee el aviso, haz una pregunta, adjunta un archivo y recupera la conversación."
 translationKey: v09-student-chat
-weight: 50
+weight: 60
 ---
 
 ## Abre el enlace del curso {#enter}

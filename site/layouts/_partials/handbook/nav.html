@@ -1,0 +1,19 @@
+{{- $book := .book -}}
+{{- $current := .current -}}
+<nav class="lamb-book-nav" aria-label="{{ T "manualLabel" }}">
+  <a class="lamb-book-name" href="{{ $book.home.RelPermalink }}">{{ T "manualLabel" }}</a>
+  <div class="lamb-book-links">
+    <a href="{{ $book.home.RelPermalink }}#contents">{{ T "manualContents" }}</a>
+    <a href="{{ (index $book.lookup "topic-index").page.RelPermalink }}">{{ T "manualIndex" }}</a>
+  </div>
+  {{- range $book.parts }}
+    <details class="lamb-book-group"{{ if eq $current.part .id }} open{{ end }}>
+      <summary><span>{{ .number }}</span> {{ .name }}</summary>
+      <ol start="{{ (index .chapters 0).number }}">
+        {{- range .chapters }}
+          <li><a href="{{ .page.RelPermalink }}"{{ if eq .slug $current.slug }} aria-current="page"{{ end }}><span>{{ .number }}</span> {{ .page.Title }}</a></li>
+        {{- end }}
+      </ol>
+    </details>
+  {{- end }}
+</nav>

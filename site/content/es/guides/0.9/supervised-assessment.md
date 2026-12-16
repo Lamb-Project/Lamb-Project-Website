@@ -2,7 +2,7 @@
 title: "Organiza una evaluación supervisada"
 description: "Recoge un PDF desde el curso, revisa la nota y los comentarios del asistente y envía la calificación del docente a Moodle."
 translationKey: v09-supervised-assessment
-weight: 105
+weight: 220
 ---
 
 **Avance de LAMB 0.9 · Profesorado y alumnado.** El estudiante entrega un PDF en una actividad del campus virtual. El docente decide cuándo evaluar, qué comentarios dar y cuándo enviar la nota. La propuesta del modelo queda en manos del equipo docente.

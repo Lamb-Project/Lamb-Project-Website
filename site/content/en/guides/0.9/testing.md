@@ -2,7 +2,7 @@
 title: "Test before you publish"
 description: "Save three questions, inspect the retrieved evidence and record what needs fixing."
 translationKey: v09-testing
-weight: 30
+weight: 40
 ---
 
 Open [Field_tutor](/en/guides/0.9/first-assistant/) with the [field note](/en/guides/0.9/knowledge/) attached. Try each question in a new chat. Otherwise the previous answer might give away the rule.

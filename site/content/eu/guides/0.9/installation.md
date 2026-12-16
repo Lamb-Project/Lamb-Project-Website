@@ -2,7 +2,7 @@
 title: "Instalatu 0.9 edo probatu eguneratzea"
 description: "Exekutatu berezko txata duen bertsioa instalazio garbi batean edo egiaztatu migrazioa leheneratutako kopian zerbitzua aldatu aurretik."
 translationKey: v09-installation
-weight: 150
+weight: 230
 ---
 
 Gida hau [0.9 bertsio hautagaiaren `d6c85bdf` berrikuspenari](https://github.com/Lamb-Project/lamb/tree/d6c85bdf54a0f55811dae7ba26eebc3315758cd5) dagokio. Creatorrek, ikasleen txatak eta gainbegiratutako ebaluazioak helbide publiko bera dute. Ez da aparteko Open WebUI zerbitzurik behar. **LAMB badarabilzu, [probatu eguneratzea](#upgrade) lehenik.**

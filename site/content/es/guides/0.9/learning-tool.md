@@ -2,7 +2,7 @@
 title: "Conecta una herramienta educativa a un asistente"
 description: "Limita una clave de la API de Creator a los asistentes previstos, prueba la conexión y comprueba el lanzamiento desde el campus."
 translationKey: v09-learning-tool
-weight: 140
+weight: 310
 ---
 
 Para un chat de curso, [publica el asistente](/es/guides/0.9/publishing/) y configura la actividad. Sigue esta guía si estás creando una aplicación con interfaz propia, por ejemplo un tutor seguido de un formulario de reflexión.

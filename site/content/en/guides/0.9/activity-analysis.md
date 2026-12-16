@@ -2,7 +2,7 @@
 title: "Review a class and check an analysis"
 description: "Use the course dashboard as an instructor and check the evidence behind a saved LEGATUS report as the assistant owner."
 translationKey: v09-activity-analysis
-weight: 60
+weight: 70
 ---
 
 ## What a course teacher can see {#dashboard}
